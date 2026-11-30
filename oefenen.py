@@ -888,7 +888,7 @@ print(split_long_words(
 #2
 def valley_positions(values: list[int]) -> list[int]:
     lijst = []
-    for i in range(1, len(values)):
+    for i in range(1, len(values), -1):
         if values[i] < values[i+1] and values[i] < values[i-1]:
             lijst.append((i))
         laatste = values[-1]
