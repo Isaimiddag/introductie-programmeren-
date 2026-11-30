@@ -812,6 +812,7 @@ def remove_digits(s: str) -> str:
     string = ""
     for char in s:
         
+        
 
 
         
