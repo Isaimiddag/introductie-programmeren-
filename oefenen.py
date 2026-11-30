@@ -864,7 +864,7 @@ def count_words(s: str) -> int:
             count += 1
             huidig_woord += letter
         if len(huidig_woord) > 4:
-                    aantal_woorden += 1
+                aantal_woorden += 1
     return aantal_woorden
             
 print(count_words("hallo ik ben isai"))    
