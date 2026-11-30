@@ -894,9 +894,9 @@ def valley_positions(values: list[int]) -> list[int]:
         laatste = values[-1]
     if laatste < values[-2]:
         lijst.append(laatste)
-        eerste = values[0]
+    eerste = values[0]
     if eerste < values[1]:
-            lijst.append(eerste)
+        lijst.append(eerste)
     return lijst
 print(valley_positions([10, 3, 8, 2, 9]))
         
