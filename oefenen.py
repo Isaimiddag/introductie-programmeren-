@@ -789,7 +789,8 @@
 #         for char in word:
 #             if char in letters: 
                 
-
+def lowercase_words(words: list[str]) -> list[str]:
+    for 
 
         
         
