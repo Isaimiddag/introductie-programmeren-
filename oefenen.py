@@ -842,7 +842,7 @@ def multiply_values(values: list[int], factors: list[int]) -> list[int]:
 print(multiply_values([2,4,5,7,9], [2,2,2,1]))
 
 #6
-
+def shorten_words(sentence: str) -> str:
         
 
 
