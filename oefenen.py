@@ -892,7 +892,7 @@ def valley_positions(values: list[int]) -> list[int]:
         if values[i] < values[i+1] and values[i] < values[i-1]:
             lijst.append(i)
         laatste = values[-1]
-        
+        if laatste 
         
  
          
