@@ -794,7 +794,7 @@
 def lowercase_words(words: list[str]) -> list[str]:
     lijst = []
     for word in words:
-            if word.islower() and word not in lijst:
+            if word[0.islower() and word not in lijst:
                 lijst.append(word)
     return lijst
 print(lowercase_words(["Appel", "banaan"]))
