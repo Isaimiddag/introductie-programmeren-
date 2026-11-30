@@ -806,6 +806,7 @@ def even_positions(numbers: list[int]) -> list[int]:
 print(even_positions([1,2,3,4,8,2,1]))
                 
 
+
         
         
 
