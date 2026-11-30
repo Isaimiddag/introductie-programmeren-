@@ -820,7 +820,7 @@ print(remove_digits("hallo121"))
 #4 
 def count_long_words(sentence: str) -> int:
     count_letter = 0
-    aantal_woorden
+    aantal_woorden = 0
     for word in sentence:
         huidig_woord = ""
         for letter in sentence:
