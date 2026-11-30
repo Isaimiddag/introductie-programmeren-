@@ -823,7 +823,7 @@ def count_long_words(sentence: str) -> int:
     aantal_woorden
     for word in sentence:
         for letter in sentence:
-            if 
+            count_l
             count += 1
     return count
 print(count_long_words("Hallo"))
