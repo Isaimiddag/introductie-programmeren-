@@ -854,7 +854,8 @@ def shorten_words(sentence: str) -> str:
 print(shorten_words("ik studeer kunstmatige intelligentie"))
         
         
-def def count_words(s: str) -> int:
+def count_words(s: str) -> int:
+    
         
         
 
