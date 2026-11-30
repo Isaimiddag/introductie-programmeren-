@@ -873,7 +873,7 @@ def split_long_words(words: list[str], n: int) -> list[list[str]]:
     lang = []
     rest = []
     for word in words:
-        if len(word) >= n:
+        if len(word) > n:
             lang.append(word)
         else:
             rest.append(word)
