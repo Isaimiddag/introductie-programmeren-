@@ -868,6 +868,8 @@ def count_words(s: str) -> int:
             huidig_woord = ""
     return aantal_woorden
 print(count_words("hallo allemaal ik ben isai"))    
+
+
             
         
         
