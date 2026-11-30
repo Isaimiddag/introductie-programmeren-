@@ -862,7 +862,7 @@ def count_words(s: str) -> int:
         for letter in word:
             count += 1
             if letter = " ":
-                huidig_word = word
+                huidig_woord = word
                 if huidig_woord 
             
             
