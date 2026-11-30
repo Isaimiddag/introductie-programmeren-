@@ -845,7 +845,8 @@ print(multiply_values([2,4,5,7,9], [2,2,2,1]))
 def shorten_words(sentence: str) -> str:
     string = ""
     for word in sentence:
-        if len(word) =
+        if len(word) > 4:
+            
         
 
 
