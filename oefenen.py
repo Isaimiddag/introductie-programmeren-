@@ -797,7 +797,7 @@ def lowercase_words(words: list[str]) -> list[str]:
     return lijst
 print(lowercase_words(["Appel", "banaan"]))
 
-def def even_positions(numbers: list[int]) -> list[int]:
+def even_positions(numbers: list[int]) -> list[int]:
                 
 
         
