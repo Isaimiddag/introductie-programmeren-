@@ -836,8 +836,7 @@ def count_long_words(sentence: str) -> int:
 def multiply_values(values: list[int], factors: list[int]) -> list[int]:
     lijst = []
     for i in range(len(values)):
-        for i in range(len(factors)):
-            antwoord = values[i] * factors[i]
+        antwoord = values[i] * factors[i]
     lijst.append(antwoord)
     return lijst
 print(multiply_values([2,4,5], [2,2,2]))
