@@ -825,7 +825,8 @@ def count_long_words(sentence: str) -> int:
         huidig_woord = ""
         for letter in sentence:
             count_letter +=1
-        if count_letter 
+        if count_letter >= 5:
+            aantal_woorden +=1
     return count
 print(count_long_words("Hallo"))
 
