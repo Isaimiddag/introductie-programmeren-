@@ -902,7 +902,7 @@ print(valley_positions([10, 3, 8, 2, 9]))
         
 #3
 duplicate_chars(s: str, counts: list[int]) -> str:
-    
+    string = ""
  
          
         
