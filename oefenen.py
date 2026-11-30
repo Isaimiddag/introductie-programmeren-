@@ -857,8 +857,9 @@ print(shorten_words("ik studeer kunstmatige intelligentie"))
 def count_words(s: str) -> int:
     count = 0 
     aantal_woorden = 0
-        huidig_woord = ""
+        
         for letter in s:
+            huidig_woord = ""
             if letter != " ":
                 count += 1
                 huidig_woord += letter
