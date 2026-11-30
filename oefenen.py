@@ -817,6 +817,8 @@ def remove_digits(s: str) -> str:
     return string
 print(remove_digits("hallo121"))
 
+#4 
+def 
 
         
         
