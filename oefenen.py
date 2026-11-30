@@ -803,6 +803,7 @@ def even_positions(numbers: list[int]) -> list[int]:
         if numbers[i] % 2 = 0:
             lijst.append(numbers(i))
     return lijst
+print(even_positions([1,2,3,4,8,2,1]))
                 
 
         
