@@ -836,7 +836,7 @@ print(count_long_words("Hallo ik voetbal"))
 def multiply_values(values: list[int], factors: list[int]) -> list[int]:
     lijst = []
     for value in values:
-        
+        for factor in facort
         
 
 
