@@ -837,7 +837,7 @@ def multiply_values(values: list[int], factors: list[int]) -> list[int]:
     lijst = []
     for value in values:
         for factor in factors:
-            
+            value
         
 
 
