@@ -846,7 +846,7 @@ def shorten_words(sentence: str) -> str:
     string = ""
     for word in sentence:
         if len(word) > 4:
-            
+            new_word = 
         
 
 
