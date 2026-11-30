@@ -815,7 +815,7 @@ def remove_digits(s: str) -> str:
         if char is in alfabet:
             string += char
     return string
-print
+print(remove_digits())
 
 
         
