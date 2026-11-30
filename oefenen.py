@@ -826,8 +826,8 @@ def count_long_words(sentence: str) -> int:
     return count
 print(count_long_words("Hallo"))
 
+#5
 
-        
         
 
 
