@@ -877,6 +877,10 @@ split_long_words(words: list[str], n: int) -> list[list[str]]:
             lang.append(word)
         else rest.append(word)
     return lang, rest
+print(split_long_words(
+    ['fiets', 'kat', 'universiteit', 'boek'],
+    4
+))
             
         
         
