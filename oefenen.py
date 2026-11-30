@@ -851,7 +851,7 @@ def shorten_words(sentence: str) -> str:
             string += new_word
         string+= new_word
     return string
-
+print(shorten_words("ik studeer kunstmatige intelligentie"))
         
         
         
