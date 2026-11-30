@@ -697,97 +697,97 @@
 # [20, 25, 18]
 # ))
 #1
-def lange_woorden(woorden):
-    lijst = []
-    for i in range(len(woorden)):
-        if len(woorden[i]) >= 5:
-            lijst.append(i)
-    return lijst
-#2
-def woorden_met_beginletter(woorden, letter):
-    lijst = []
-    for woord in woorden:
-        if woord[0] == letter:
-            lijst.append(woord)
-    return lijst
-#3
-def dubbele_letters(woord): 
-    lijst = []
-    for letter in woord:
-        for letter in range(len(woord)):
-            if woord[letter] == woord[letter +1]:
-                lijst.append(letter[i])
-    return lijst
+# def lange_woorden(woorden):
+#     lijst = []
+#     for i in range(len(woorden)):
+#         if len(woorden[i]) >= 5:
+#             lijst.append(i)
+#     return lijst
+# #2
+# def woorden_met_beginletter(woorden, letter):
+#     lijst = []
+#     for woord in woorden:
+#         if woord[0] == letter:
+#             lijst.append(woord)
+#     return lijst
+# #3
+# def dubbele_letters(woord): 
+#     lijst = []
+#     for letter in woord:
+#         for letter in range(len(woord)):
+#             if woord[letter] == woord[letter +1]:
+#                 lijst.append(letter[i])
+#     return lijst
 
-#4
-def woorden_met_klinker(woorden):
-    lijst = []
-    klinkers = "aeiou"
-    for woord in woorden:
-        for letter in woord:
-            if letter in klinkers and woord not in lijst:
-                huidig = woord
-                lijst.append(woord)
+# #4
+# def woorden_met_klinker(woorden):
+#     lijst = []
+#     klinkers = "aeiou"
+#     for woord in woorden:
+#         for letter in woord:
+#             if letter in klinkers and woord not in lijst:
+#                 huidig = woord
+#                 lijst.append(woord)
                 
-    return lijst
-print(woorden_met_klinker(["rhythm", "fiets", "auto", "sky"]))
+#     return lijst
+# print(woorden_met_klinker(["rhythm", "fiets", "auto", "sky"]))
 
-#5
-def rapport(namen, cijfers):
-    lijst = []
-    for naam in namen:
-        lijst.append(naam)
-    for cijfer in cijfers:
-        lijst.append(cijfer)
-    return lijst
-print(rapport(["Jan", "Piet", "Klaas"],[7.5, 4.5, 8.0]))
+# #5
+# def rapport(namen, cijfers):
+#     lijst = []
+#     for naam in namen:
+#         lijst.append(naam)
+#     for cijfer in cijfers:
+#         lijst.append(cijfer)
+#     return lijst
+# print(rapport(["Jan", "Piet", "Klaas"],[7.5, 4.5, 8.0]))
 
-#6
-def lokale_pieken(getallen):
-    lijst = []
-    for i in range(len(getallen)):
-        if getallen[i] > getallen[i-1] and getallen[i] > getallen[i+1]:
-            lijst.append(i)
-    return lijst
-print(lokale_pieken([1, 5, 2, 8, 3]))
+# #6
+# def lokale_pieken(getallen):
+#     lijst = []
+#     for i in range(len(getallen)):
+#         if getallen[i] > getallen[i-1] and getallen[i] > getallen[i+1]:
+#             lijst.append(i)
+#     return lijst
+# print(lokale_pieken([1, 5, 2, 8, 3]))
 
-#7 
-def herhaal(woord, aantallen):
-    string = ""
-    for i in range(len(woord)):
-        for i in range(len(aantallen)):
-            new_string = woord[i] * aantallen[i]
-            string += new_string
-        break
-    return string
-print(herhaal("abc", [2, 1, 3]))
+# #7 
+# def herhaal(woord, aantallen):
+#     string = ""
+#     for i in range(len(woord)):
+#         for i in range(len(aantallen)):
+#             new_string = woord[i] * aantallen[i]
+#             string += new_string
+#         break
+#     return string
+# print(herhaal("abc", [2, 1, 3]))
 
-#8
-def hoofdletter_posities(woorden):
-    lijst = []
-    for woord in woorden:
-        huidig_woord = ""
-        if woord[0] in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
-            huidig_woord = woord
-            if len(huidig_woord) > 5:
-                lijst.append(huidig_woord)
-    return lijst
-print(hoofdletter_posities(["Amsterdam", "fiets", "Utrecht", "Kat"]))
+# #8
+# def hoofdletter_posities(woorden):
+#     lijst = []
+#     for woord in woorden:
+#         huidig_woord = ""
+#         if woord[0] in "ABCDEFGHIJKLMNOPQRSTUVWXYZ":
+#             huidig_woord = woord
+#             if len(huidig_woord) > 5:
+#                 lijst.append(huidig_woord)
+#     return lijst
+# print(hoofdletter_posities(["Amsterdam", "fiets", "Utrecht", "Kat"]))
        
-#9
-def tussen_a(woord):
-    lijst = []
-    for i in range(len(woord)):
-        if woord[i] == woord[i-1] and woord[i] == woord[i+1] and woord[i] is not woord[-1] or woord[0]:
-            lijst.append(woord[i])
-    return lijst
-print(tussen_a("baard"))
+# #9
+# def tussen_a(woord):
+#     lijst = []
+#     for i in range(len(woord)):
+#         if woord[i] == woord[i-1] and woord[i] == woord[i+1] and woord[i] is not woord[-1] or woord[0]:
+#             lijst.append(woord[i])
+#     return lijst
+# print(tussen_a("baard"))
 
-#10
-def select_containing(words, letters):
-    for word in words:
-        for char in word:
-            if char in letters: 
+# #10
+# def select_containing(words, letters):
+#     for word in words:
+#         for char in word:
+#             if char in letters: 
                 
 
 
