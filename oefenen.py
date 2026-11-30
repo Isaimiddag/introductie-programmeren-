@@ -810,7 +810,7 @@ print(even_positions([1,2,3,4,8,2,1]))
 #3
 def remove_digits(s: str) -> str:
     string = ""
-    alfabet = 
+    alfabet = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
     for char in s:
         if char is in alfabet:
             string += char
