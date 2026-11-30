@@ -821,7 +821,8 @@ print(remove_digits("hallo121"))
 def count_long_words(sentence: str) -> int:
     count = 0
     for word in sentence:
-        if len(word) 
+        if len(word) >= 5:
+            
 
         
         
