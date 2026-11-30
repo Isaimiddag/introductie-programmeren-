@@ -812,7 +812,7 @@ def remove_digits(s: str) -> str:
     string = ""
     alfabet = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
     for char in s:
-        if char is in alfabet:
+        if char.isalpha:
             string += char
     return string
 print(remove_digits("hallo121"))
