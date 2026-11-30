@@ -893,6 +893,7 @@ def valley_positions(values: list[int]) -> list[int]:
             lijst.append(i)
         laatste = values[-1]
         
+        
  
          
         
