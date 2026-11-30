@@ -827,7 +827,7 @@ def count_long_words(sentence: str) -> int:
     if count_letter >= 5:
         aantal_woorden +=1
     return aantal_woorden
-print(count_long_words("Hallo", "ik", "))
+print(count_long_words("Hallo", "ik", "voetbal"))
 
 #5
 
