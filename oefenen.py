@@ -820,6 +820,7 @@ print(remove_digits("hallo121"))
 #4 
 def count_long_words(sentence: str) -> int:
     count = 0
+    aantal_woorden
     for word in sentence:
         if len(word) >= 5:
             count += 1
