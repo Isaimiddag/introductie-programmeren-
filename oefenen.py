@@ -839,7 +839,7 @@ def multiply_values(values: list[int], factors: list[int]) -> list[int]:
         for i in range(len(factors)):
             antwoord = values[i] * factors[i]
     lijst.append(antwoord)
-
+print(multiply_values())
         
 
 
