@@ -838,8 +838,6 @@ def multiply_values(values: list[int], factors: list[int]) -> list[int]:
     for i in range(len(values)):
         antwoord = values[i] * factors[i]
         lijst.append(antwoord)
-        if len(values) > len(factors):
-            
     return lijst
 print(multiply_values([2,4,5,7,9], [2,2,2,1]))
         
