@@ -818,7 +818,7 @@ def remove_digits(s: str) -> str:
 print(remove_digits("hallo121"))
 
 #4 
-def lo(sentence: str) -> int:
+
     count = 0
     for word in sentence:
         if len(word) >= 5:
