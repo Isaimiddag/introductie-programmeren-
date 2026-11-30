@@ -800,7 +800,7 @@ print(lowercase_words(["Appel", "banaan"]))
 def even_positions(numbers: list[int]) -> list[int]:
     lijst = []
     for i in range(len(numbers)):
-        if numbers[i] % 2 = 0:
+        if numbers[i] % 2 == 0:
             lijst.append(numbers(i))
     return lijst
 print(even_positions([1,2,3,4,8,2,1]))
