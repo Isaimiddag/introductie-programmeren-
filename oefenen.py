@@ -858,10 +858,11 @@ def count_words(s: str) -> int:
     count = 0 
     aantal_woorden = 0
     for word in s:
+        huidig_woord = ""
         for letter in word:
             if letter != " ":
                 count += 1
-                huidig_woord += 
+                huidig_woord += letter
             if len(huidig_woord) > 4:
                     aantal_woorden += 1
     return aantal_woorden
