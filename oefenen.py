@@ -869,6 +869,8 @@ def count_words(s: str) -> int:
     return aantal_woorden
 print(count_words("hallo allemaal ik ben isai"))    
 
+#oefentoets
+#1
 def split_long_words(words: list[str], n: int) -> list[list[str]]:
     lang = []
     rest = []
