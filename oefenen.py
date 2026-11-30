@@ -872,7 +872,8 @@ print(count_words("hallo allemaal ik ben isai"))
 split_long_words(words: list[str], n: int) -> list[list[str]]:
     lang = []
     rest = []
-    for word in 
+    for word in words:
+        
             
         
         
