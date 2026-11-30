@@ -822,6 +822,7 @@ def count_long_words(sentence: str) -> int:
     count_letter = 0
     aantal_woorden = 0
     for word in sentence:
+        huidig_woord
         for letter in word:
             count_letter += 1
             if letter == " ":
