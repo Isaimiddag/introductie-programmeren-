@@ -824,7 +824,7 @@ def count_long_words(sentence: str) -> int:
         if len(word) >= 5:
             count += 1
     return count
-print(count_long_words)
+print(count_long_words("Hallo"))
 
 
         
