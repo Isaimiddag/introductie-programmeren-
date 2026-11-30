@@ -833,7 +833,7 @@ def count_long_words(sentence: str) -> int:
 print(count_long_words("Hallo ik voetbal"))
 
 #5
-
+def multiply_values(values: list[int], factors: list[int]) -> list[int]:
 
         
 
