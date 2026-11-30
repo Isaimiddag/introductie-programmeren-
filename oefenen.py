@@ -866,7 +866,7 @@ def count_words(s: str) -> int:
         else:
             if len(huidig_woord) >= 5:
                 aantal_woorden += 1
-            huidig_woord = " "
+            huidig_woord = ""
         
     return aantal_woorden
             
