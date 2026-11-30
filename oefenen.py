@@ -792,7 +792,7 @@
 def lowercase_words(words: list[str]) -> list[str]:
     lijst = []
     for word in words:
-        for letter in :
+        for letter in word:
             if letter.islower():
                 lijst.append(woord)
     return lijst
