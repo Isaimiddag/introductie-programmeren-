@@ -973,7 +973,6 @@ print(klinkers_na_medeklinker("fiets"))
 def woorden_tussen_5_en_8(woorden):
     lijst = []
     count = 0
-    huidig_woord = ""
     for i in range(len(woorden)):
         if woorden[i] != " ":
             count += 1
