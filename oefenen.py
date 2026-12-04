@@ -1012,7 +1012,9 @@ print(local_peaks([1, 5, 2, 8, 3]))
 def repeat_chars(s, counts):
     string = ""
     for i in range(len(s)):
-        string += s[i] * counts
+        string += s[i] * counts[i]
+    return string
+print()
 
 
 
