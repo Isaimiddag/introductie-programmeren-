@@ -954,7 +954,8 @@ print(pieken([1, 5, 2, 8, 3]))
         
 #6
 def herhaal(woord, aantallen):
-    string = 
+    string = ""
+    
 
 
 
