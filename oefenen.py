@@ -1057,7 +1057,7 @@ def capatalize_positions(words):
         if word[i][0].isupper() and len(word[i])> 5:
             lijst.append(i)
     return lijst
-
+print()
     
             
         
