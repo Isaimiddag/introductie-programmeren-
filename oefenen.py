@@ -930,7 +930,7 @@ def dubbele_letters(woord):
 print(dubbele_letters("kaassouffle"))
 
 #4
-def 
+def bevat_alle_letters(words, letters)
         
         
         
