@@ -935,7 +935,8 @@ def bevat_alle_letters(words, letters):
     for word in words:
         alles_aanwezig = True
         
-        for letter in letters in word:
+        for letter in letters:
+            
             lijst.append(word)
     return lijst
 print(bevat_alle_letters(["appel", "vla", "kaas", "fiets"], "la"))
