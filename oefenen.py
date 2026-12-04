@@ -1067,7 +1067,8 @@ def double_letters(word):
             lijst.append(i)
     return lijst
 print(double_letters("kaassouffle"))
-        
+
+
             
             
                 
