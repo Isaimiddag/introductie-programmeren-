@@ -999,6 +999,7 @@ def positions_of_char(s, char):
     return lijst
 print(positions_of_char("aardappel", "a"))
 
+#3
 
 
 
