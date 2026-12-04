@@ -1068,6 +1068,7 @@ def double_letters(word):
     return lijst
 print(double_letters("kaassouffle"))
 
+#10
 
             
             
