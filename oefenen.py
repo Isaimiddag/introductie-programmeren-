@@ -988,7 +988,8 @@ def split_uppercase(words):
         else:
             lijst_overig.append(word)
     return lijst_hoofd, lijst_overig
-print()
+print(split_uppercase(["Amsterdam", "fiets", "Utrecht", "boot"]
+... ))
     
 
 
