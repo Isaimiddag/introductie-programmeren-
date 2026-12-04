@@ -985,7 +985,8 @@ def precies_een_hoofdletter(woorden):
     for i in range(len(woorden)):
         if woorden[i].isupper():
             count +=1 
-            if count == 1
+        if count == 1:
+            
         
 
 
