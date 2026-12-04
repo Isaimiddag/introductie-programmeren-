@@ -1049,6 +1049,8 @@ def valleys(values):
             lijst.append(i)
     return lijst
 print(valleys([5, 1, 4, 2, 8]))
+
+
         
     
             
