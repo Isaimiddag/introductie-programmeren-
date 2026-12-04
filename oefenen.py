@@ -906,7 +906,8 @@ print(valley_positions([10, 3, 8, 2, 9]))
 #1
 def hoofdletters(woorden):
     lijst = []
-    
+    for woord in woorden:
+        
          
         
         
