@@ -978,6 +978,7 @@ print(valley_positions([10, 3, 8, 2, 9]))
 # print(woorden_tussen_5_en_8(["kat", "fiets", "programmeren", "auto", "treinen"]))
 
 #oefentoets
+#1
 
 
 
