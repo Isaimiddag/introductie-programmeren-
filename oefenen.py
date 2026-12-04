@@ -1026,7 +1026,7 @@ def reverse_long_words(words):
         else:
             lijst.append(word)
     return lijst
-
+print()
 
             
             
