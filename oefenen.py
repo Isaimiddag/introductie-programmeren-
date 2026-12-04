@@ -938,7 +938,8 @@ def bevat_alle_letters(words, letters):
         for letter in letters:
             if letter not in word:
                 alles_aanwezig = False
-            if letter in word:
+            if alles_aanwezig:
+                
                 
             lijst.append(word)
     return lijst
