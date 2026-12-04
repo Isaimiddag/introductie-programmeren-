@@ -1028,6 +1028,8 @@ def reverse_long_words(words):
     return lijst
 print(reverse_long_words(["fiets", "kat", "programmeren"]))
 
+#6
+
             
             
         
