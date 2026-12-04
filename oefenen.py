@@ -909,6 +909,7 @@ def hoofdletters(woorden):
     for i in range(len(woorden)):
         if i[0] == isupper():
             lijst.append(i)
+            
         
          
         
