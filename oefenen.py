@@ -952,7 +952,8 @@ def pieken(getallen):
     return lijst
 print(pieken([1, 5, 2, 8, 3]))
         
-        
+#6
+def herhaal()
 
 
 
