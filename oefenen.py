@@ -969,7 +969,8 @@ def klinkers_na_medeklinker(woord):
     return lijst
 print(klinkers_na_medeklinker("fiets"))
         
-        
+#8
+def 
 
 
 
