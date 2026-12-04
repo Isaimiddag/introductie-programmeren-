@@ -960,7 +960,7 @@ def herhaal(woord, aantallen):
     return string
 
 #7 
-def klinkers_na_medeklinkers(woord):
+def klinkers_na_medeklinker(woord):
     klinkers = "aeiouAEIOU"
     lijst = []
     for i in range(len(woord)-1):
