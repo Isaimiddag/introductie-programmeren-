@@ -1048,8 +1048,7 @@ def valleys(values):
         if values[i] > values[i+1] and if values[i] >values[i-1]:
             lijst.append(i)
     return lijst
-print(>>> valleys([5, 1, 4, 2, 8])
-)
+print(valleys([5, 1, 4, 2, 8]))
         
     
             
