@@ -918,7 +918,7 @@ def studenten_en_cijfers(namen, cijfers):
     for i in range(len(namen)):
         lijst.append(namen[i] + ":" + str(cijfers[i]))
     return lijst
-
+print(studenten_en_cijfers(["Jan", "Piet", "Klaas"],[7.5, 4.5, 8.0]))
     
     
         
