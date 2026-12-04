@@ -1045,7 +1045,7 @@ print(select_containing(["appel", "vla", "kaas", "fiets"],"la"))
 def valleys(values):
     lijst = []
     for i in range(1, len(values) -1 ):
-        if values[i] > values[i+1] and if values[i] >values[i-1]:
+        if values[i] > values[i+1] and values[i] >values[i-1]:
             lijst.append(i)
     return lijst
 print(valleys([5, 1, 4, 2, 8]))
