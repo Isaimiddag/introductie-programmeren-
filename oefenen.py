@@ -1037,7 +1037,7 @@ def select_containing(words, letters):
             if letter is not in word:
                 alles_aanwezig = False
         if alles_aanwezig = True:
-            lijst.append
+            lijst.append(word)
         
             
             
