@@ -966,7 +966,8 @@ def klinkers_na_medeklinkers(woord):
     for i in range(len(woord)-1):
         if woord[i] in klinkers and woord[i-1] is not in klinkers:
             lijst.append(i)
-        
+    return lijst
+
         
         
 
