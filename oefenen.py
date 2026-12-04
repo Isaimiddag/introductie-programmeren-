@@ -989,7 +989,9 @@ def precies_een_hoofdletter(woorden):
             lijst.append(woorden(i))
     return lijst
 print(precies_een_hoofdletter(["Amsterdam", "FIETS", "Utrecht", "PyThon"]))
-        
+   
+#2
+
 
 
 
