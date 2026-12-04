@@ -902,80 +902,80 @@ print(valley_positions([10, 3, 8, 2, 9]))
         
 
 
-#oefentoets
-#1
-def hoofdletters(woorden):
-    lijst = []
-    for i in range(len(woorden)):
-        if woorden[i][0].isupper():
-            lijst.append(i)
-    return lijst 
-print(hoofdletters(["Amsterdam", "fiets", "Utrecht", "boot"]))
+# #oefentoets
+# #1
+# def hoofdletters(woorden):
+#     lijst = []
+#     for i in range(len(woorden)):
+#         if woorden[i][0].isupper():
+#             lijst.append(i)
+#     return lijst 
+# print(hoofdletters(["Amsterdam", "fiets", "Utrecht", "boot"]))
         
-#2
-def studenten_en_cijfers(namen, cijfers):
-    lijst = []
-    for i in range(len(namen)):
-        lijst.append(namen[i] + ":" + str(cijfers[i]))
-    return lijst
-print(studenten_en_cijfers(["Jan", "Piet", "Klaas"],[7.5, 4.5, 8.0]))
+# #2
+# def studenten_en_cijfers(namen, cijfers):
+#     lijst = []
+#     for i in range(len(namen)):
+#         lijst.append(namen[i] + ":" + str(cijfers[i]))
+#     return lijst
+# print(studenten_en_cijfers(["Jan", "Piet", "Klaas"],[7.5, 4.5, 8.0]))
 
-#3
-def dubbele_letters(woord):
-    lijst = []
-    for i in range(len(woord)-1):
-        if woord[i] == woord[i+1]:
-            lijst.append(i)
-    return lijst
-print(dubbele_letters("kaassouffle"))
+# #3
+# def dubbele_letters(woord):
+#     lijst = []
+#     for i in range(len(woord)-1):
+#         if woord[i] == woord[i+1]:
+#             lijst.append(i)
+#     return lijst
+# print(dubbele_letters("kaassouffle"))
 
-#4
-def bevat_alle_letters(words, letters):
-    lijst = []
-    for word in words:
-        alles_aanwezig = True
-        for letter in letters:
-            if letter not in word:
-                alles_aanwezig = False
-        if alles_aanwezig:
-            lijst.append(word)
-    return lijst
-print(bevat_alle_letters(["appel", "vla", "kaas", "fiets"], "la"))
+# #4
+# def bevat_alle_letters(words, letters):
+#     lijst = []
+#     for word in words:
+#         alles_aanwezig = True
+#         for letter in letters:
+#             if letter not in word:
+#                 alles_aanwezig = False
+#         if alles_aanwezig:
+#             lijst.append(word)
+#     return lijst
+# print(bevat_alle_letters(["appel", "vla", "kaas", "fiets"], "la"))
 
-#5
-def pieken(getallen):
-    lijst =[]
-    for i in range(1, len(getallen)-1):
-        if getallen[i] > getallen[i+1] and getallen[i] > getallen[i-1]:
-            lijst.append(i)
-    return lijst
-print(pieken([1, 5, 2, 8, 3]))
+# #5
+# def pieken(getallen):
+#     lijst =[]
+#     for i in range(1, len(getallen)-1):
+#         if getallen[i] > getallen[i+1] and getallen[i] > getallen[i-1]:
+#             lijst.append(i)
+#     return lijst
+# print(pieken([1, 5, 2, 8, 3]))
         
-#6
-def herhaal(woord, aantallen):
-    string = ""
-    for i in range(len(woord)):
-        string += woord[i] * aantallen[i]
-    return string
+# #6
+# def herhaal(woord, aantallen):
+#     string = ""
+#     for i in range(len(woord)):
+#         string += woord[i] * aantallen[i]
+#     return string
 
-#7 
-def klinkers_na_medeklinker(woord):
-    klinkers = "aeiouAEIOU"
-    lijst = []
-    for i in range(1, len(woord)):
-        if woord[i] in klinkers and woord[i-1] not in klinkers:
-            lijst.append(i)
-    return lijst
-print(klinkers_na_medeklinker("fiets"))
+# #7 
+# def klinkers_na_medeklinker(woord):
+#     klinkers = "aeiouAEIOU"
+#     lijst = []
+#     for i in range(1, len(woord)):
+#         if woord[i] in klinkers and woord[i-1] not in klinkers:
+#             lijst.append(i)
+#     return lijst
+# print(klinkers_na_medeklinker("fiets"))
         
-#8
-def woorden_tussen_5_en_8(woorden):
-    lijst = []
-    for i in range(len(woorden)):
-        if len(woorden[i]) >= 5 and len(woorden[i]) <= 8:
-                lijst.append(i)
-    return lijst
-print(woorden_tussen_5_en_8(["kat", "fiets", "programmeren", "auto", "treinen"]))
+# #8
+# def woorden_tussen_5_en_8(woorden):
+#     lijst = []
+#     for i in range(len(woorden)):
+#         if len(woorden[i]) >= 5 and len(woorden[i]) <= 8:
+#                 lijst.append(i)
+#     return lijst
+# print(woorden_tussen_5_en_8(["kat", "fiets", "programmeren", "auto", "treinen"]))
 
 
 
