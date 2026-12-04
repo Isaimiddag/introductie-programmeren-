@@ -988,6 +988,9 @@ def precies_een_hoofdletter(woorden):
         if count == 1:
             lijst.append(woorden(i))
     return lijst
+print(precies_een_hoofdletter(
+... ["Amsterdam", "FIETS", "Utrecht", "PyThon"]
+... ))
         
 
 
