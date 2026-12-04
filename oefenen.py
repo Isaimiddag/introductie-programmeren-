@@ -933,6 +933,7 @@ print(dubbele_letters("kaassouffle"))
 def bevat_alle_letters(words, letters):
     lijst = []
     for word in words:
+        
         if letters in word:
             lijst.append(word)
     return lijst
