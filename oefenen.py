@@ -923,7 +923,8 @@ print(studenten_en_cijfers(["Jan", "Piet", "Klaas"],[7.5, 4.5, 8.0]))
 #3
 def dubbele_letter(woord):
     lijst = []
-    for i in    
+    for i in range(len(woord)):
+        if woord[i] == 
         
         
         
