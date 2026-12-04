@@ -1041,7 +1041,8 @@ def select_containing(words, letters):
     return lijst
 print(select_containing(["appel", "vla", "kaas", "fiets"],"la"))
         
-            
+#7
+
             
         
     
