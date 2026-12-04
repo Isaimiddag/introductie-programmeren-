@@ -984,9 +984,10 @@ def split_uppercase(words):
     lijst_overig = []
     for word in words:
         if word[0].isupper():
-            lijst.append(word)
+            lijst_hoofd.append(word)
         else:
             lijst_overig.append(word)
+    return lijst
     
 
 
