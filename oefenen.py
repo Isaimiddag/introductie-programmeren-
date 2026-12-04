@@ -943,8 +943,7 @@ print(bevat_alle_letters(["appel", "vla", "kaas", "fiets"], "la"))
 #     for i in range(1, len(getallen)-1):
 #         if getallen[i] > getallen[i+1] and getallen[i] > getallen[i-1]:
 #             lijst.append(i)
-#         laatste_getal = getallen(i-1)
-#         if laatste_getal > getallen(i-2):
+#         l
 #             lijst.append(laatste_getal)
 #         eerste_getal = getallen[0]
 #         if eerste_getal > getallen[0+1]:
