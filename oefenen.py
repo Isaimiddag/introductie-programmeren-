@@ -991,7 +991,7 @@ def split_uppercase(words):
 print(split_uppercase(["Amsterdam", "fiets", "Utrecht", "boot"]))
     
 #2
-
+def positions_of_char(s, char)
 
 
 
