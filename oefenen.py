@@ -1038,6 +1038,7 @@ def select_containing(words, letters):
                 alles_aanwezig = False
         if alles_aanwezig:
             lijst.append(word)
+        
 print(select_containing(["appel", "vla", "kaas", "fiets"],"la"))
         
             
