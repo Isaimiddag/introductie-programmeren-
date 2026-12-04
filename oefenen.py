@@ -990,6 +990,7 @@ def split_uppercase(words):
     return lijst_hoofd, lijst_overig
 print(split_uppercase(["Amsterdam", "fiets", "Utrecht", "boot"]))
     
+#2
 
 
 
