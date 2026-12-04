@@ -927,7 +927,8 @@ def dubbele_letter(woord):
         if woord[i] == woord[i+1]:
             lijst.append(i)
     return lijst
-print()
+print(dubbele_letters("appel")
+[1])
         
         
         
