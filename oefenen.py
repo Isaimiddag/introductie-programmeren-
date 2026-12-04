@@ -908,8 +908,8 @@ def hoofdletters(woorden):
     lijst = []
     for woord in woorden
         for i in range(len(woorden)):
-        if i[0] == isupper():
-            lijst.append(i)
+            if i[0] == isupper():
+                lijst.append(i)
     return lijst 
 print(hoofdletters(["Amsterdam", "fiets", "Utrecht", "boot"]))
         
