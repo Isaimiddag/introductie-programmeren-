@@ -1033,7 +1033,7 @@ def select_containing(words, letters):
     lijst = []
     for word in words:
         alles_aanwezig = True
-        for letter in word:
+        for letter in letters:
             if letter not in word:
                 alles_aanwezig = False
         if alles_aanwezig:
