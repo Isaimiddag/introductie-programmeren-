@@ -912,7 +912,8 @@ def hoofdletters(woorden):
     return lijst 
 print(hoofdletters(["Amsterdam", "fiets", "Utrecht", "boot"]))
         
-         
+#2
+
         
         
 
