@@ -1051,7 +1051,7 @@ def valleys(values):
 print(valleys([5, 1, 4, 2, 8]))
 
 #8
-
+def capatalize_positions(words)
         
     
             
