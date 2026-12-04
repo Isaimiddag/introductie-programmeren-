@@ -905,7 +905,8 @@ print(valley_positions([10, 3, 8, 2, 9]))
 #oefentoets
 #1
 def hoofdletters(woorden):
-    
+    lijst = []
+    for i in range(len(woorden))
     return lijst 
 print(hoofdletters(["Amsterdam", "fiets", "Utrecht", "boot"]))
         
