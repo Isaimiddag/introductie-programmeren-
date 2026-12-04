@@ -1038,10 +1038,7 @@ def select_containing(words, letters):
                 alles_aanwezig = False
         if alles_aanwezig = True:
             lijst.append(word)
-print(select_containing(
-... ["appel", "vla", "kaas", "fiets"],
-... "la"
-... ))
+print(select_containing(["appel", "vla", "kaas", "fiets"],"la"))
         
             
             
