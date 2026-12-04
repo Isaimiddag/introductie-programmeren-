@@ -1022,7 +1022,7 @@ def reverse_long_words(words):
         if len(word) >= 5:
             word.reverse()
         else:
-            
+            lijst.append(word)
 
 
 
