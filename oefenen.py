@@ -940,8 +940,6 @@ def bevat_alle_letters(words, letters):
                 alles_aanwezig = False
             if alles_aanwezig:
                 lijst.append(word)
-                
-            lijst.append(word)
     return lijst
 print(bevat_alle_letters(["appel", "vla", "kaas", "fiets"], "la"))
 
