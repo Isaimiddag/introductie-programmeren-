@@ -1059,6 +1059,7 @@ def capatalize_positions(words):
     return lijst
 print(capatalize_positions(["Amsterdam", "Kat", "Utrecht", "boom"]))
 
+#9
 
             
         
