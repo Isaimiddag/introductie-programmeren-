@@ -1080,9 +1080,7 @@ def words_with_exactly_two_vowels(words):
         if count == 2:
             lijst.append(word)
     return lijst
-print9 words_with_exactly_two_vowels(
-... ["fiets", "kat", "boom", "trein"]
-... )
+print9 words_with_exactly_two_vowels(["fiets", "kat", "boom", "trein"]))
             
                 
             
