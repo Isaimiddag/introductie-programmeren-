@@ -931,7 +931,6 @@ print(dubbele_letters("appel"))
         
         
         
-        
 
 
 
