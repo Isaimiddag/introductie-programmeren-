@@ -956,7 +956,8 @@ print(pieken([1, 5, 2, 8, 3]))
 def herhaal(woord, aantallen):
     string = ""
     for i in range(len(woord)):
-        letter[i] * aanta
+        letter[i] * aantallen[i]
+        
         
         
 
