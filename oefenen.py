@@ -1021,7 +1021,7 @@ def reverse_long_words(words):
     lijst = []
     for word in words:
         if len(word) >= 5:
-            word(::-1)
+            word[::-1]
             lijst.append(word)
         else:
             lijst.append(word)
