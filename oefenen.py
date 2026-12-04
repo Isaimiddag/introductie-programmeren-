@@ -1047,8 +1047,8 @@ def valleys(values):
     for i in range(1, len(values) -1 ):
         if values[i] > values[i+1] and if values[i] >values[i-1]:
             lijst.append(i)
-            
-    
+    return lijst
+print()
         
     
             
