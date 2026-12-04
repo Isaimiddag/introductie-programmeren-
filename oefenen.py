@@ -1070,6 +1070,7 @@ print(double_letters("kaassouffle"))
 
 #10
 def words_with_exactly_two_vowels(words):
+    klinkers = "aeiouAEIOU"
     
             
             
