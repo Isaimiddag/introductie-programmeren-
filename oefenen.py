@@ -1003,7 +1003,7 @@ print(positions_of_char("aardappel", "a"))
 def local_peaks(values):
     lijst = []
     for i in range(len(values)):
-        if values[i]
+        if values[i] >
 
 
 
