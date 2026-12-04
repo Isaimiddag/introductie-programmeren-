@@ -900,10 +900,11 @@ def valley_positions(values: list[int]) -> list[int]:
     return lijst
 print(valley_positions([10, 3, 8, 2, 9]))
         
-#3
-duplicate_chars(s: str, counts: list[int]) -> str:
-    string = ""
- 
+
+
+#oefentoets
+#1
+
          
         
         
