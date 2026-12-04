@@ -934,7 +934,6 @@ def bevat_alle_letters(words, letters):
     lijst = []
     for word in words:
         alles_aanwezig = True
-        
         for letter in letters:
             if letter not in word:
                 alles_aanwezig = False
