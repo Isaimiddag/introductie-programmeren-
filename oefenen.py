@@ -986,7 +986,7 @@ def precies_een_hoofdletter(woorden):
         for letter in woorden[i]:
             if letter.isupper():
                 count += 1
-        if count == 1:
+        if count == 2:
             lijst.append(i)
     return lijst
 print(precies_een_hoofdletter(["Amsterdam", "FIETS", "Utrecht", "PyThon"]))
