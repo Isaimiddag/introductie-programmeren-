@@ -963,7 +963,7 @@ def herhaal(woord, aantallen):
 def klinkers_na_medeklinkers(woord):
     klinkers = "aeiouAEIOU"
     lijst = []
-    for i in range(len(woord)):
+    for i in range(len(woord)-1):
         if woord[i] in klinkers and woord[i-1] is not in klinkers:
             lijst.append(i)
         
