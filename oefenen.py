@@ -992,7 +992,8 @@ def precies_een_hoofdletter(woorden):
 print(precies_een_hoofdletter(["Amsterdam", "FIETS", "Utrecht", "PyThon"]))
    
 #2
-
+def pieken_en_dalen(getallen):
+    
 
 
 
