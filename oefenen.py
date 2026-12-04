@@ -995,7 +995,7 @@ def positions_of_char(s, char):
     lijst =[]
     for i in range(len(s)):
         if char == s[i]:
-            lijst.append(s(i))
+            lijst.append((i))
     return lijst
 print(positions_of_char("aardappel", "a"))
 
