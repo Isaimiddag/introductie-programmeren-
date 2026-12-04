@@ -920,6 +920,7 @@ def studenten_en_cijfers(namen, cijfers):
     return lijst
 print(studenten_en_cijfers(["Jan", "Piet", "Klaas"],[7.5, 4.5, 8.0]))
 
+#3
 
     
         
