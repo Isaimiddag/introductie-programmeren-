@@ -943,7 +943,7 @@ def pieken(getallen):
     for i in range(len(getallen) -1):
         if getallen[i] > getallen[i+1] and > getallen[i-1]:
             lijst.append(i)
-    laatste_getal = getallen()
+    laatste_getal = getallen(i-1)
     if getallen(-1) > getallen[-2]:
         lijst.append(getallen(i))
         
