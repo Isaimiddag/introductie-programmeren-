@@ -1073,7 +1073,8 @@ def words_with_exactly_two_vowels(words):
     klinkers = "aeiouAEIOU"
     for word in words:
         count = 0
-        for word
+        for letter in word:
+            if letter 
             
             
                 
