@@ -959,6 +959,7 @@ def herhaal(woord, aantallen):
         string += letter[i] * aantallen[i]
     return string
 
+#7 
 
         
         
