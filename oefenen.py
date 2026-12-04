@@ -1050,6 +1050,7 @@ def valleys(values):
     return lijst
 print(valleys([5, 1, 4, 2, 8]))
 
+#8
 
         
     
