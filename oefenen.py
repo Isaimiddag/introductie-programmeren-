@@ -964,7 +964,7 @@ def klinkers_na_medeklinkers(woord):
     klinkers = "aeiouAEIOU"
     lijst = []
     for i in range(len(woord)-1):
-        if woord[i] in klinkers and woord[i-1] is not in klinkers:
+        if woord[i] in klinkers and woord[i-1] not in klinkers:
             lijst.append(i)
     return lijst
 print(klinkers_na_medeklinker("fiets"))
