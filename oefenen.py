@@ -1066,7 +1066,7 @@ def double_letters(word):
         if word[i] == word[i+1]:
             lijst.append(i)
     return lijst
-
+print(double_letters("kaassouffle"))
         
             
             
