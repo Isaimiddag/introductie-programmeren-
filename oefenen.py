@@ -1074,7 +1074,8 @@ def words_with_exactly_two_vowels(words):
     for word in words:
         count = 0
         for letter in word:
-            if letter 
+            if letter in klinkers:
+                
             
             
                 
