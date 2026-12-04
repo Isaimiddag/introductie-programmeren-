@@ -970,7 +970,8 @@ def klinkers_na_medeklinker(woord):
 print(klinkers_na_medeklinker("fiets"))
         
 #8
-def woorden_tussen_5_en_8(woorden)
+def woorden_tussen_5_en_8(woorden):
+    
 
 
 
