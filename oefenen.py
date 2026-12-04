@@ -1026,8 +1026,7 @@ def reverse_long_words(words):
         else:
             lijst.append(word)
     return lijst
-print(reverse_long_words(["fiets", "kat", "programmeren"]
-... ))
+print(reverse_long_words(["fiets", "kat", "programmeren"]))
 
             
             
