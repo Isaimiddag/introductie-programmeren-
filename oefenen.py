@@ -1016,6 +1016,7 @@ def repeat_chars(s, counts):
     return string
 print(repeat_chars("abc", [2, 1, 3]))
 
+#5
 
 
 
