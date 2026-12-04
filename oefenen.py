@@ -1009,7 +1009,8 @@ def local_peaks(values):
 print(local_peaks([1, 5, 2, 8, 3]))
 
 #4
-
+def repeat_chars(s, counts):
+    
 
 
 
