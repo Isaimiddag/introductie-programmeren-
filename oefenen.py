@@ -931,7 +931,7 @@ print(dubbele_letters("kaassouffle"))
 
 #4
 def bevat_alle_letters(words, letters):
-    
+    for 
         
         
         
