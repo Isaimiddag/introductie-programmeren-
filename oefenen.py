@@ -987,7 +987,7 @@ def split_uppercase(words):
             lijst_hoofd.append(word)
         else:
             lijst_overig.append(word)
-    return lijst
+    return lijst_hoofd
     
 
 
