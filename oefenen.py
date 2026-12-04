@@ -948,6 +948,7 @@ def pieken(getallen):
         if laatste_getal > getallen(i-2):
             lijst.append(laatste_getal)
         lijst.append(getallen(laatste_getal))
+        
         laatste_getal = getallen(i-1)
         if laatste_getal > getallen(i-2):
             lijst.append(laatste_getal)
