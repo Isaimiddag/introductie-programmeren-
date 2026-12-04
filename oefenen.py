@@ -1020,7 +1020,7 @@ print(repeat_chars("abc", [2, 1, 3]))
 def reverse_long_words(words):
     for word in words:
         if len(word) >= 5:
-            word.reverse
+            word.reverse()
 
 
 
