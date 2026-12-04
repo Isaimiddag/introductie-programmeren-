@@ -958,7 +958,8 @@ def herhaal(woord, aantallen):
     for i in range(len(woord)):
         string += letter[i] * aantallen[i]
     return string
-        
+
+
         
         
 
