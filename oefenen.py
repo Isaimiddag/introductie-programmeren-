@@ -953,7 +953,8 @@ def pieken(getallen):
 print(pieken([1, 5, 2, 8, 3]))
         
 #6
-def herhaal(woord, aantallen)
+def herhaal(woord, aantallen):
+    
 
 
 
