@@ -1042,7 +1042,8 @@ def select_containing(words, letters):
 print(select_containing(["appel", "vla", "kaas", "fiets"],"la"))
         
 #7
-
+def valleys(values):
+    
             
         
     
