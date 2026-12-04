@@ -1014,7 +1014,7 @@ def repeat_chars(s, counts):
     for i in range(len(s)):
         string += s[i] * counts[i]
     return string
-print()
+print(repeat_chars("abc", [2, 1, 3]))
 
 
 
