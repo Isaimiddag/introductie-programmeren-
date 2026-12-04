@@ -914,7 +914,7 @@ print(hoofdletters(["Amsterdam", "fiets", "Utrecht", "boot"]))
         
 #2
 def studenten_en_cijfers(namen, cijfers):
-    for naam in namen:
+    for i in namen:
         naam
         
         
