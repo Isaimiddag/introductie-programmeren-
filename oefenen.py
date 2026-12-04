@@ -907,7 +907,7 @@ print(valley_positions([10, 3, 8, 2, 9]))
 def hoofdletters(woorden):
     lijst = []
     for i in range(len(woorden)):
-        if woorden[0] == 
+        if woorden[0] == is
     
     return lijst 
 print(hoofdletters(["Amsterdam", "fiets", "Utrecht", "boot"]))
