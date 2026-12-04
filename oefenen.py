@@ -918,6 +918,7 @@ def studenten_en_cijfers(namen, cijfers):
     for i in range(len(namen)):
         namen[i] + ":" + str(cijfers[i])
     
+    
         
         
         
