@@ -928,6 +928,9 @@ def dubbele_letters(woord):
             lijst.append(i)
     return lijst
 print(dubbele_letters("kaassouffle"))
+
+#4
+def 
         
         
         
