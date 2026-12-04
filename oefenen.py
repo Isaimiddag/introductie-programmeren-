@@ -1018,7 +1018,8 @@ print(repeat_chars("abc", [2, 1, 3]))
 
 #5
 def reverse_long_words(words):
-    
+    for word in words:
+        for 
 
 
 
