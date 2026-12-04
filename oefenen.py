@@ -939,18 +939,18 @@ def bevat_alle_letters(words, letters):
 print(bevat_alle_letters(["appel", "vla", "kaas", "fiets"], "la"))
 
 #5
-def pieken(getallen):
-    for i in range(len(getallen)):
-        if getallen[i] > getallen[i+1] and > getallen[i-1]:
-            lijst.append(i)
-        laatste_getal = getallen(i-1)
-        if laatste_getal > getallen(i-2):
-            lijst.append(laatste_getal)
-        eerste_getal = getallen[0]
-        if eerste_getal > getallen[0+1]:
-            lijst.append(eerste_getal)
-    return lijst
-print(pieken([1, 5, 2, 8, 3]))
+# def pieken(getallen):
+#     for i in range(len(getallen)):
+#         if getallen[i] > getallen[i+1] and > getallen[i-1]:
+#             lijst.append(i)
+#         laatste_getal = getallen(i-1)
+#         if laatste_getal > getallen(i-2):
+#             lijst.append(laatste_getal)
+#         eerste_getal = getallen[0]
+#         if eerste_getal > getallen[0+1]:
+#             lijst.append(eerste_getal)
+#     return lijst
+# print(pieken([1, 5, 2, 8, 3]))
         
 #6
 def herhaal(woord, aantallen):
