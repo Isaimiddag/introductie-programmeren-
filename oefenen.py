@@ -936,8 +936,7 @@ def bevat_alle_letters(words, letters):
         if letters in word:
             lijst.append(word)
     return lijst
-print(bevat_alle_letters(
-... ["appel", "vla", "kaas", "fiets"], "la")
+print(bevat_alle_letters(["appel", "vla", "kaas", "fiets"], "la")
         
         
         
