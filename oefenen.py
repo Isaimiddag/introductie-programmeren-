@@ -969,7 +969,6 @@ def woorden_tussen_5_en_8(woorden):
     lijst = []
     for i in range(len(woorden)):
         if woorden[i] != " ":
-            count += 1
             if count >= 5 and count <= 8:
                 lijst.append(i)
     return lijst
