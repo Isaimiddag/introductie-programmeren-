@@ -1053,7 +1053,7 @@ print(valleys([5, 1, 4, 2, 8]))
 #8
 def capatalize_positions(words):
     for i in range(len(words)):
-        if word[0].isupper() and len(word)> 5:
+        if word[i].isupper() and len(word)> 5:
             lijst.append(i)
         
     
