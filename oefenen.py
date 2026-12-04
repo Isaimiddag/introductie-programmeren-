@@ -963,6 +963,7 @@ def herhaal(woord, aantallen):
 def klinkers_na_medeklinkers(woord):
     klinkers = "aeiouAEIOU"
     lijst =[]
+    if 
         
         
 
