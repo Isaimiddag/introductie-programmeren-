@@ -907,7 +907,7 @@ print(valley_positions([10, 3, 8, 2, 9]))
 def hoofdletters(woorden):
     lijst = []
     for woord in woorden:
-        if woorden[0] == upper():
+        if woord[0] == upper():
             lijst.append(woorden)
     
     return lijst 
