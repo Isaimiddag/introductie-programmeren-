@@ -1034,7 +1034,9 @@ def select_containing(words, letters):
     for word in words:
         alles_aanwezig = True
         for letter in word:
-            if letter is not in
+            if letter is not in word:
+                alles_aanwezig = False
+            
         
             
             
