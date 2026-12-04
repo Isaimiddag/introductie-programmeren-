@@ -982,7 +982,8 @@ print(valley_positions([10, 3, 8, 2, 9]))
 def split_uppercase(words):
     lijst_hoofd = []
     lijst_overig = []
-    for 
+    for word in words:
+        if word
     
 
 
