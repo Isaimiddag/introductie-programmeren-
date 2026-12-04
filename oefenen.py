@@ -1065,7 +1065,8 @@ def double_letters(word):
     for i in range(len(word)):
         if word[i] == word[i+1]:
             lijst.append(i)
-            
+    return lijst
+
         
             
             
