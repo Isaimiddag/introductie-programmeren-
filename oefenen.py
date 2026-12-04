@@ -1006,7 +1006,7 @@ def local_peaks(values):
         if values[i] > values[i+1] and values[i] > values[i-1]:
             lijst.append(i)
     return lijst
-
+print(local_peaks([1, 5, 2, 8, 3]))
 
 
 
