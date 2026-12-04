@@ -979,7 +979,7 @@ print(valley_positions([10, 3, 8, 2, 9]))
 
 #oefentoets
 #1
-def precies_een_hoofdletter()
+def precies_een_hoofdletter(woorden)
 
 
 
