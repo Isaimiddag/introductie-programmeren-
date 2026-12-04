@@ -1030,7 +1030,7 @@ print(reverse_long_words(["fiets", "kat", "programmeren"]))
 
 #6
 def select_containing(words, letters):
-    
+    lijst = []
             
             
         
