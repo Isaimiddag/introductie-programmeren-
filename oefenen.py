@@ -983,7 +983,7 @@ def split_uppercase(words):
     lijst_hoofd = []
     lijst_overig = []
     for word in words:
-        if word[]
+        if word[0]
     
 
 
