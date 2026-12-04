@@ -1032,7 +1032,8 @@ print(reverse_long_words(["fiets", "kat", "programmeren"]))
 def select_containing(words, letters):
     lijst = []
     for word in words:
-        if 
+        alles_aanwezig = True
+        
             
             
         
