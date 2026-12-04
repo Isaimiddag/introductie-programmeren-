@@ -1061,8 +1061,10 @@ print(capatalize_positions(["Amsterdam", "Kat", "Utrecht", "boom"]))
 
 #9
 def double_letters(word):
+    lijst = []
     for i in range(len(word)):
-        if word[i]
+        if word[i] == word[i+1]:
+            lijst.append(i)
             
         
             
