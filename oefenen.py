@@ -948,7 +948,7 @@ def pieken(getallen):
     for i in range(1, len(getallen)-1):
         if getallen[i] > getallen[i+1] and getallen[i] > getallen[i-1]:
             lijst.append(i)
-        
+    return lijst
 print(pieken([1, 5, 2, 8, 3]))
         
 #6
