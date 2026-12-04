@@ -975,8 +975,8 @@ def woorden_tussen_5_en_8(woorden):
     huidig_woord
     for i in range(len(woorden)):
         if woorden[i] != " ":
-        count += 1
-        if count >= 5 and >= 8:
+            count += 1
+            if count >= 5 and >= 8:
             lijst.append(i)
     return lijst
 print(woorden_tussen_5_en_8(["kat", "fiets", "programmeren", "auto", "treinen"]))
