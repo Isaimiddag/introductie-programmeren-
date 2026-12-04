@@ -979,18 +979,6 @@ print(valley_positions([10, 3, 8, 2, 9]))
 
 #oefentoets
 #1
-def precies_een_hoofdletter(woorden):
-    lijst = []
-    for i in range(len(woorden)):
-        count = 0
-        for letter in woorden[i]:
-            if letter.isupper():
-                count += 1
-        if count == 2:
-            lijst.append(i)
-    return lijst
-print(precies_een_hoofdletter(["Amsterdam", "FIETS", "Utrecht", "PyThon"]))
-   
 
     
 
