@@ -993,7 +993,8 @@ print(split_uppercase(["Amsterdam", "fiets", "Utrecht", "boot"]))
 #2
 def positions_of_char(s, char):
     for i in range(len(s)):
-        if char == s[i]
+        if char == s[i]:
+            
         
 
 
