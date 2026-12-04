@@ -941,7 +941,7 @@ print(bevat_alle_letters(["appel", "vla", "kaas", "fiets"], "la"))
 #5
 def pieken(getallen):
     for i in range(len(getallen)):
-        if 
+        if getallen[i]
         
         
 
