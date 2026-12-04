@@ -939,8 +939,8 @@ def bevat_alle_letters(words, letters):
 print(bevat_alle_letters(["appel", "vla", "kaas", "fiets"], "la"))
 
 #5
- def pieken(getallen):
-     for i in range(1, len(getallen)-1):
+def pieken(getallen):
+    for i in range(1, len(getallen)-1):
          if getallen[i] > getallen[i+1] and getallen[i] > getallen[i-1]:
              lijst.append(i)
         
