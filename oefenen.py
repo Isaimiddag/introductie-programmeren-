@@ -939,7 +939,7 @@ def bevat_alle_letters(words, letters):
             if letter not in word:
                 alles_aanwezig = False
             if alles_aanwezig:
-                lijst.append
+                lijst.append(word)
                 
             lijst.append(word)
     return lijst
