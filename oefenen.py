@@ -1000,7 +1000,7 @@ def positions_of_char(s, char):
 print(positions_of_char("aardappel", "a"))
 
 #3
-
+def local_peaks
 
 
 
