@@ -913,7 +913,7 @@ def hoofdletters(woorden):
 print(hoofdletters(["Amsterdam", "fiets", "Utrecht", "boot"]))
         
 #2
-def 
+def studenten_en_cijfers()
         
         
 
