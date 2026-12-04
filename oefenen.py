@@ -956,7 +956,7 @@ print(bevat_alle_letters(["appel", "vla", "kaas", "fiets"], "la"))
 def herhaal(woord, aantallen):
     string = ""
     for i in range(len(woord)):
-        string += letter[i] * aantallen[i]
+        string += woord[i] * aantallen[i]
     return string
 
 #7 
