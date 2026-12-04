@@ -964,7 +964,7 @@ def klinkers_na_medeklinkers(woord):
     klinkers = "aeiouAEIOU"
     lijst = []
     for i in range(len(woord)):
-        if 
+        if woord[i] in klinkers and woord[i+1]
         
         
 
