@@ -960,7 +960,8 @@ def herhaal(woord, aantallen):
     return string
 
 #7 
-def klinkers_na_medeklinkers(woord)
+def klinkers_na_medeklinkers(woord):
+    
         
         
 
