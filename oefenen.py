@@ -982,7 +982,7 @@ print(valley_positions([10, 3, 8, 2, 9]))
 def precies_een_hoofdletter(woorden):
     lijst =[]
     for i in range(len(woorden)):
-        if woorden[i] 
+        if woorden[i].isupper
 
 
 
