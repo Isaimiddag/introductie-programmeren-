@@ -1001,6 +1001,7 @@ print(positions_of_char("aardappel", "a"))
 
 #3
 def local_peaks(values):
+    lijst = []
     
 
 
