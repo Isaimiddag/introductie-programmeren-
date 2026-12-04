@@ -926,6 +926,8 @@ def dubbele_letter(woord):
     for i in range(len(woord)):
         if woord[i] == woord[i+1]:
             lijst.append(i)
+    return lijst
+print()
         
         
         
