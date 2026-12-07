@@ -1120,7 +1120,7 @@ print(expand_numbers([8, 1, 0, 2]))
 def remove_consecutive_duplicates(s: str) ->:
     string = ""
     for char in s:
-        
+        if char
       
             
     
