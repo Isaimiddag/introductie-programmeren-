@@ -1190,9 +1190,7 @@ def build_stairs(numbers):
     for i in range(len(numbers)):
         str(number[i]) +
         
-        
-                
-        
+def
                 
         
             
