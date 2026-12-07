@@ -1134,7 +1134,8 @@ words_with_exactly(words: list[str], letter: str, n: int) -> list[str]:
         count = 0 
         for char in word:
             if char == letter:
-                count 
+                count += 1
+                if 
         
             
         
