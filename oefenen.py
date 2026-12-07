@@ -1188,7 +1188,7 @@ print(peak_positions([12, 8, 5, 10, 11]))
 # def build_stairs(numbers):
 #     string = ""
 #     for i in range(len(numbers)):
-#         str(number[i]) +
+         str(number[i]) +
         
 def keep_first_occurence(s: str) -> str:
     string = ""
