@@ -1113,7 +1113,7 @@ print(valley_positions([10, 4, 9, 2, 7]))
 def expand_numbers(numbers: list[int]) -> str:
     string = ""
     for i in range(len(numbers)):
-        numbers(i) * numbers[i]
+        string += numbers(i) * numbers[i]
     
             
             
