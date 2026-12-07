@@ -1199,7 +1199,7 @@ def keep_first_occurence(s: str) -> str:
 print(keep_first_occurence('bananen'))
                 
 def words_longer_than(words, n):
-    
+    lijst = []
     for word in words:        
             
 
