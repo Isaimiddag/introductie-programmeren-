@@ -1153,7 +1153,7 @@ def mirror_digits(values: list[int]) -> list[int]:
 print(mirror_digits([21, 704, 8]))
 
 #bonus 2
-
+def common_letters(a)
       
             
     
