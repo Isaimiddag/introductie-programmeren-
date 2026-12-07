@@ -1096,7 +1096,7 @@ print(group_by_length(['kat', 'fiets', 'boom', 'aardbei']))
 
 def valley_positions(values: list[int]) -> list[int]:
     for i in values:
-        if values[i] < 
+        if values[i] < values[i-1]
         
 
 
