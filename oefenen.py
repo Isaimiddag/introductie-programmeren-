@@ -1196,7 +1196,7 @@ print(build_stairs([1, 3, 2]))
 def keep_first_occurence(s: str) -> str:
     string = ""
     for letter in s:
-        if letter
+        if letter not in 
     return string
 print(keep_first_occurence('bananen'))
                 
