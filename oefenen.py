@@ -1190,6 +1190,8 @@ def build_stairs(numbers):
     for number in numbers:
         for i in range(number):
         string += str(number)
+    return string
+
         
 def keep_first_occurence(s: str) -> str:
     string = ""
