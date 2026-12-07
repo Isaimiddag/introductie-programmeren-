@@ -947,140 +947,140 @@ print(valley_positions([10, 3, 8, 2, 9]))
 #     lijst =[]
 #     for i in range(1, len(getallen)-1):
 #         if getallen[i] > getallen[i+1] and getallen[i] > getallen[i-1]:
+# #             lijst.append(i)
+# #     return lijst
+# # print(pieken([1, 5, 2, 8, 3]))
+        
+# # #6
+# # def herhaal(woord, aantallen):
+# #     string = ""
+# #     for i in range(len(woord)):
+# #         string += woord[i] * aantallen[i]
+# #     return string
+
+# # #7 
+# # def klinkers_na_medeklinker(woord):
+# #     klinkers = "aeiouAEIOU"
+# #     lijst = []
+# #     for i in range(1, len(woord)):
+# #         if woord[i] in klinkers and woord[i-1] not in klinkers:
+# #             lijst.append(i)
+# #     return lijst
+# # print(klinkers_na_medeklinker("fiets"))
+        
+# # #8
+# # def woorden_tussen_5_en_8(woorden):
+# #     lijst = []
+# #     for i in range(len(woorden)):
+# #         if len(woorden[i]) >= 5 and len(woorden[i]) <= 8:
+# #                 lijst.append(i)
+# #     return lijst
+# # print(woorden_tussen_5_en_8(["kat", "fiets", "programmeren", "auto", "treinen"]))
+
+# #oefentoets
+# #1
+# def split_uppercase(words):
+#     lijst_hoofd = []
+#     lijst_overig = []
+#     for word in words:
+#         if word[0].isupper():
+#             lijst_hoofd.append(word)
+#         else:
+#             lijst_overig.append(word)
+#     return lijst_hoofd, lijst_overig
+# print(split_uppercase(["Amsterdam", "fiets", "Utrecht", "boot"]))
+    
+# #2
+# def positions_of_char(s, char):
+#     lijst =[]
+#     for i in range(len(s)):
+#         if char == s[i]:
+#             lijst.append((i))
+#     return lijst
+# print(positions_of_char("aardappel", "a"))
+
+# #3
+# def local_peaks(values):
+#     lijst = []
+#     for i in range(1, len(values) -1):
+#         if values[i] > values[i+1] and values[i] > values[i-1]:
 #             lijst.append(i)
 #     return lijst
-# print(pieken([1, 5, 2, 8, 3]))
-        
-# #6
-# def herhaal(woord, aantallen):
-#     string = ""
-#     for i in range(len(woord)):
-#         string += woord[i] * aantallen[i]
-#     return string
+# print(local_peaks([1, 5, 2, 8, 3]))
 
-# #7 
-# def klinkers_na_medeklinker(woord):
+# #4
+# def repeat_chars(s, counts):
+#     string = ""
+#     for i in range(len(s)):
+#         string += s[i] * counts[i]
+#     return string
+# print(repeat_chars("abc", [2, 1, 3]))
+
+# #5
+# def reverse_long_words(words):
+#     lijst = []
+#     for word in words:
+#         if len(word) >= 5:
+#             word = word[::-1]
+#             lijst.append(word)
+#         else:
+#             lijst.append(word)
+#     return lijst
+# print(reverse_long_words(["fiets", "kat", "programmeren"]))
+
+# #6
+# def select_containing(words, letters):
+#     lijst = []
+#     for word in words:
+#         alles_aanwezig = True
+#         for letter in letters:
+#             if letter not in word:
+#                 alles_aanwezig = False
+#         if alles_aanwezig:
+#             lijst.append(word)
+#     return lijst
+# print(select_containing(["appel", "vla", "kaas", "fiets"],"la"))
+        
+# #7
+# def valleys(values):
+#     lijst = []
+#     for i in range(1, len(values) -1 ):
+#         if values[i] < values[i+1] and values[i] < values[i-1]:
+#             lijst.append(i)
+#     return lijst
+# print(valleys([5, 1, 4, 2, 8]))
+
+# #8
+# def capatalize_positions(words):
+#     lijst = []
+#     for i in range(len(words)):
+#         if words[i][0].isupper() and len(words[i])> 5:
+#             lijst.append(i)
+#     return lijst
+# print(capatalize_positions(["Amsterdam", "Kat", "Utrecht", "boom"]))
+
+# #9
+# def double_letters(word):
+#     lijst = []
+#     for i in range(len(word)-1):
+#         if word[i] == word[i+1]:
+#             lijst.append(i)
+#     return lijst
+# print(double_letters("kaassouffle"))
+
+# #10
+# def words_with_exactly_two_vowels(words):
 #     klinkers = "aeiouAEIOU"
 #     lijst = []
-#     for i in range(1, len(woord)):
-#         if woord[i] in klinkers and woord[i-1] not in klinkers:
-#             lijst.append(i)
+#     for word in words:
+#         count = 0
+#         for letter in word:
+#             if letter in klinkers:
+#                 count += 1
+#         if count == 2:
+#             lijst.append(word)
 #     return lijst
-# print(klinkers_na_medeklinker("fiets"))
-        
-# #8
-# def woorden_tussen_5_en_8(woorden):
-#     lijst = []
-#     for i in range(len(woorden)):
-#         if len(woorden[i]) >= 5 and len(woorden[i]) <= 8:
-#                 lijst.append(i)
-#     return lijst
-# print(woorden_tussen_5_en_8(["kat", "fiets", "programmeren", "auto", "treinen"]))
-
-#oefentoets
-#1
-def split_uppercase(words):
-    lijst_hoofd = []
-    lijst_overig = []
-    for word in words:
-        if word[0].isupper():
-            lijst_hoofd.append(word)
-        else:
-            lijst_overig.append(word)
-    return lijst_hoofd, lijst_overig
-print(split_uppercase(["Amsterdam", "fiets", "Utrecht", "boot"]))
-    
-#2
-def positions_of_char(s, char):
-    lijst =[]
-    for i in range(len(s)):
-        if char == s[i]:
-            lijst.append((i))
-    return lijst
-print(positions_of_char("aardappel", "a"))
-
-#3
-def local_peaks(values):
-    lijst = []
-    for i in range(1, len(values) -1):
-        if values[i] > values[i+1] and values[i] > values[i-1]:
-            lijst.append(i)
-    return lijst
-print(local_peaks([1, 5, 2, 8, 3]))
-
-#4
-def repeat_chars(s, counts):
-    string = ""
-    for i in range(len(s)):
-        string += s[i] * counts[i]
-    return string
-print(repeat_chars("abc", [2, 1, 3]))
-
-#5
-def reverse_long_words(words):
-    lijst = []
-    for word in words:
-        if len(word) >= 5:
-            word = word[::-1]
-            lijst.append(word)
-        else:
-            lijst.append(word)
-    return lijst
-print(reverse_long_words(["fiets", "kat", "programmeren"]))
-
-#6
-def select_containing(words, letters):
-    lijst = []
-    for word in words:
-        alles_aanwezig = True
-        for letter in letters:
-            if letter not in word:
-                alles_aanwezig = False
-        if alles_aanwezig:
-            lijst.append(word)
-    return lijst
-print(select_containing(["appel", "vla", "kaas", "fiets"],"la"))
-        
-#7
-def valleys(values):
-    lijst = []
-    for i in range(1, len(values) -1 ):
-        if values[i] < values[i+1] and values[i] < values[i-1]:
-            lijst.append(i)
-    return lijst
-print(valleys([5, 1, 4, 2, 8]))
-
-#8
-def capatalize_positions(words):
-    lijst = []
-    for i in range(len(words)):
-        if words[i][0].isupper() and len(words[i])> 5:
-            lijst.append(i)
-    return lijst
-print(capatalize_positions(["Amsterdam", "Kat", "Utrecht", "boom"]))
-
-#9
-def double_letters(word):
-    lijst = []
-    for i in range(len(word)-1):
-        if word[i] == word[i+1]:
-            lijst.append(i)
-    return lijst
-print(double_letters("kaassouffle"))
-
-#10
-def words_with_exactly_two_vowels(words):
-    klinkers = "aeiouAEIOU"
-    lijst = []
-    for word in words:
-        count = 0
-        for letter in word:
-            if letter in klinkers:
-                count += 1
-        if count == 2:
-            lijst.append(word)
-    return lijst
-print(words_with_exactly_two_vowels(["fiets", "kat", "boom", "trein"]))
+# print(words_with_exactly_two_vowels(["fiets", "kat", "boom", "trein"]))
             
                 
             
