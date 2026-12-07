@@ -1169,7 +1169,8 @@ def ends_with_same(words):
     lijst = []
     for word in words:
         if word[0] == word[-1]:
-            
+            lijst.append(word)
+    return lijst
       
             
     
