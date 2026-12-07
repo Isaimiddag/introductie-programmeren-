@@ -1174,7 +1174,7 @@ def ends_with_same(words):
 print(ends_with_same(['lepel', 'kat', 'kok', 'boom']))
       
 def peak_positions(values):
-    for 
+    for i in range(len(values)):
                 
             
                 
