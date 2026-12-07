@@ -1143,7 +1143,8 @@ print(words_with_exactly(['appel', 'peer', 'banaan', 'druif'], 'e', 2))
         
 #bonus
 def mirror_digits(values: list[int]) -> list[int]:
-    for 
+    for value in values:
+        if 
         
       
             
