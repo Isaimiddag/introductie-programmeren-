@@ -1129,6 +1129,7 @@ def remove_consecutive_duplicates(s: str) ->str:
 print(remove_consecutive_duplicates('aaabbbcca'))
 
 words_with_exactly(words: list[str], letter: str, n: int) -> list[str]:
+    lijst = []
     
             
         
