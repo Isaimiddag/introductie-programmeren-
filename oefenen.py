@@ -1197,7 +1197,7 @@ def keep_first_occurence(s: str) -> str:
     string = ""
     for letter in s:
         if letter not in string:
-            
+            string += letter
     return string
 print(keep_first_occurence('bananen'))
                 
