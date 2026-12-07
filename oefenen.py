@@ -1212,6 +1212,7 @@ def reverse_word(words):
         for i in range(len(word)-1,-1,-1,):
             lijst.append(word[i])
     return lijst
+    
 print(reverse_word(['kat', 'boom']))
         
         
