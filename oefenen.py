@@ -1194,7 +1194,6 @@ def keep_first_occurence(s: str) -> str:
     string = ""
     for letter in s:
         for i in range(number):
-            
             string += str(letter)
     return string
 print(keep_first_occurence('bananen'))
