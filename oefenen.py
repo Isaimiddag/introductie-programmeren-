@@ -1090,7 +1090,8 @@ def group_by_length(words: list[str]) -> list[list[str]]:
         if len(word) >= 5:
             lang.append(word)
         else:
-            
+            kort.append(word)
+    return lang, kort
 
         
 
