@@ -1191,6 +1191,7 @@ def build_stairs(numbers):
         str(number[i]) +
         
 def keep_first_occurence(s: str) -> str:
+    string = ""
     
                 
         
