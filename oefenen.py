@@ -1183,7 +1183,7 @@ def peak_positions(values):
     if values[-1] > values[-2]:
         lijst.append(len(values)-1)
     return lijst
-print(peak_positions([3, 8, 5, 10, 11]))
+print(peak_positions([12, 8, 5, 10, 11]))
 
 # def build_stairs(numbers):
 #     string = ""
