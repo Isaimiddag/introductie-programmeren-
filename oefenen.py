@@ -1183,7 +1183,7 @@ def peak_positions(values):
     if values[-1] > values[-2]:
         lijst.append(-1)
     return lijst
-print()
+print(peak_positions())
                 
             
                 
