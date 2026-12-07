@@ -1159,7 +1159,7 @@ def common_letters(a, b):
         if letter in b and not string:
             string += letter
     return string
-print()
+print(common_letters("appel", "lepel"))
             
       
             
