@@ -1115,7 +1115,7 @@ def expand_numbers(numbers: list[int]) -> str:
     for i in range(len(numbers)):
         string += str(numbers[i]) * numbers[i]
     return string
-print(expand_numbers([12, 1, 0, 2]))      
+print(expand_numbers([1, 1, 0, 2]))      
  
       
             
