@@ -1171,7 +1171,7 @@ def ends_with_same(words):
         if word[0] == word[-1]:
             lijst.append(word)
     return lijst
-print()
+print(ends_with_same(['lepel', 'kat', 'kok', 'boom']))
       
             
     
