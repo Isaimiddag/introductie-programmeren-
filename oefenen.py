@@ -1186,8 +1186,9 @@ def peak_positions(values):
 print(peak_positions([3, 8, 5, 10, 4]))
 
 def build_stairs(numbers):
-    lijst = []
+    string = ""
     for number in numbers:
+        
         
         
                 
