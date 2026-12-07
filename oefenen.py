@@ -1164,7 +1164,8 @@
 #             string += letter
 #     return string
 # print(common_letters("appel", "lepel"))
-            
+
+def ends_with_same(words)
       
             
     
