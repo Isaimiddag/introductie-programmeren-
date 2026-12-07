@@ -1173,7 +1173,7 @@ def ends_with_same(words):
     return lijst
 print(ends_with_same(['lepel', 'kat', 'kok', 'boom']))
       
-def 
+def peak_positions(values)
                 
             
                 
