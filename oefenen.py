@@ -1128,7 +1128,7 @@ def remove_consecutive_duplicates(s: str) ->str:
     return string
 print(remove_consecutive_duplicates('aaabbbcca'))
 
-words_with_exactly(words: list[str], letter: str, n: int) -> list[str]:
+words_with_exactly(words: l, letter: str, n: int) -> list[str]:
     lijst = []
     for word in words:
         count = 0 
