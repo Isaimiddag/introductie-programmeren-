@@ -1175,7 +1175,8 @@ print(ends_with_same(['lepel', 'kat', 'kok', 'boom']))
       
 def peak_positions(values):
     for i in range(1, len(values) -1):
-        if values[i] > values[i+1] and values[i] > values[i-1] 
+        if values[i] > values[i+1] and values[i] > values[i-1]:
+            
                 
             
                 
