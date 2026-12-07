@@ -1209,8 +1209,7 @@ print(words_longer_than(['kat', 'fiets', 'aardbei', 'boom'],7))
 def reverse_word(words):
     lijst = []
     for i in range(len(words)-1,-1, -1):
-        for word in words:
-            lijst.append(words[i])
+        lijst.append(words[i])
     return lijst
 print(reverse_word(['kat', 'boom']))
         
