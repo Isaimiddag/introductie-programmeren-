@@ -791,164 +791,164 @@
    
    
 #1             
-def lowercase_words(words: list[str]) -> list[str]:
-    lijst = []
-    for word in words:
-            if word[0].islower():
-                lijst.append(word)
-    return lijst
-print(lowercase_words(["Appel", "banaan"]))
-#2
-def even_positions(numbers: list[int]) -> list[int]:
-    lijst = []
-    for i in range(len(numbers)):
-        if numbers[i] % 2 == 0:
-            lijst.append((i))
-    return lijst
-print(even_positions([1,2,3,4,8,2,1]))
+# def lowercase_words(words: list[str]) -> list[str]:
+#     lijst = []
+#     for word in words:
+#             if word[0].islower():
+#                 lijst.append(word)
+#     return lijst
+# print(lowercase_words(["Appel", "banaan"]))
+# #2
+# def even_positions(numbers: list[int]) -> list[int]:
+#     lijst = []
+#     for i in range(len(numbers)):
+#         if numbers[i] % 2 == 0:
+#             lijst.append((i))
+#     return lijst
+# print(even_positions([1,2,3,4,8,2,1]))
     
-#3
-def remove_digits(s: str) -> str:
-    string = ""
-    for char in s:
-        if char.isdigit():
-            string += char
+# #3
+# def remove_digits(s: str) -> str:
+#     string = ""
+#     for char in s:
+#         if char.isdigit():
+#             string += char
             
-    return string
-print(remove_digits("hallo121"))
+#     return string
+# print(remove_digits("hallo121"))
 
-#4 
-def count_long_words(sentence: str) -> int:
-    count_letter = 0
-    aantal_woorden = 0
-    for word in sentence:
-        huidig_woord
-        for letter in word:
-            count_letter += 1
-            if letter == " ":
-                hallo
-    if count_letter >= 5:
-        aantal_woorden +=1
-    return aantal_woorden
+# #4 
+# def count_long_words(sentence: str) -> int:
+#     count_letter = 0
+#     aantal_woorden = 0
+#     for word in sentence:
+#         huidig_woord
+#         for letter in word:
+#             count_letter += 1
+#             if letter == " ":
+#                 hallo
+#     if count_letter >= 5:
+#         aantal_woorden +=1
+#     return aantal_woorden
 
 
-#5
-def multiply_values(values: list[int], factors: list[int]) -> list[int]:
-    lijst = []
-    for i in range(len(values)):
-        antwoord = values[i] * factors[i]
-        lijst.append(antwoord)
-    return lijst
-print(multiply_values([2,4,5,7], [2,2,2,1]))
+# #5
+# def multiply_values(values: list[int], factors: list[int]) -> list[int]:
+#     lijst = []
+#     for i in range(len(values)):
+#         antwoord = values[i] * factors[i]
+#         lijst.append(antwoord)
+#     return lijst
+# print(multiply_values([2,4,5,7], [2,2,2,1]))
 
-#6
-def shorten_words(sentence: str) -> str:
-    string = ""
-    new_word = ""
-    for word in sentence:
-        if len(word) > 4:
-            new_word = word[-1] + word[0]
-            string += new_word
-        string += new_word
-    return string
-print(shorten_words("ik studeer kunstmatige intelligentie"))
+# #6
+# def shorten_words(sentence: str) -> str:
+#     string = ""
+#     new_word = ""
+#     for word in sentence:
+#         if len(word) > 4:
+#             new_word = word[-1] + word[0]
+#             string += new_word
+#         string += new_word
+#     return string
+# print(shorten_words("ik studeer kunstmatige intelligentie"))
         
         
-def count_words(s: str) -> int:
-    count = 0 
-    aantal_woorden = 0
-    huidig_woord = "" 
-    for letter in s:
-        if letter != " ":
-            count += 1
-            huidig_woord += letter
-        else:
-            if len(huidig_woord) >= 5:
-                aantal_woorden += 1
-            huidig_woord = ""
-    return aantal_woorden
-print(count_words("hallo allemaal ik ben isai"))    
-
-#oefentoets
-#1
-def split_long_words(words: list[str], n: int) -> list[list[str]]:
-    lang = []
-    rest = []
-    for word in words:
-        if len(word) > n:
-            lang.append(word)
-        else:
-            rest.append(word)
-    return lang, rest
-print(split_long_words(
-['fiets', 'kat', 'universiteit', 'boek'],
-    4
-))
-
-#2
-def valley_positions(values: list[int]) -> list[int]:
-    lijst = []
-    for i in range(1, len(values) -1):
-        if values[i] < values[i+1] and values[i] < values[i-1]:
-            lijst.append((i))
-    laatste = values[-1]
-    if laatste < values[-2]:
-        lijst.append(laatste)
-    eerste = values[0]
-    if eerste < values[1]:
-        lijst.append(eerste)
-    return lijst
-print(valley_positions([10, 3, 8, 2, 9]))
-        
-
+# def count_words(s: str) -> int:
+#     count = 0 
+#     aantal_woorden = 0
+#     huidig_woord = "" 
+#     for letter in s:
+#         if letter != " ":
+#             count += 1
+#             huidig_woord += letter
+#         else:
+#             if len(huidig_woord) >= 5:
+#                 aantal_woorden += 1
+#             huidig_woord = ""
+#     return aantal_woorden
+# print(count_words("hallo allemaal ik ben isai"))    
 
 # #oefentoets
 # #1
-# def hoofdletters(woorden):
-#     lijst = []
-#     for i in range(len(woorden)):
-#         if woorden[i][0].isupper():
-#             lijst.append(i)
-#     return lijst 
-# print(hoofdletters(["Amsterdam", "fiets", "Utrecht", "boot"]))
-        
-# #2
-# def studenten_en_cijfers(namen, cijfers):
-#     lijst = []
-#     for i in range(len(namen)):
-#         lijst.append(namen[i] + ":" + str(cijfers[i]))
-#     return lijst
-# print(studenten_en_cijfers(["Jan", "Piet", "Klaas"],[7.5, 4.5, 8.0]))
-
-# #3
-# def dubbele_letters(woord):
-#     lijst = []
-#     for i in range(len(woord)-1):
-#         if woord[i] == woord[i+1]:
-#             lijst.append(i)
-#     return lijst
-# print(dubbele_letters("kaassouffle"))
-
-# #4
-# def bevat_alle_letters(words, letters):
-#     lijst = []
+# def split_long_words(words: list[str], n: int) -> list[list[str]]:
+#     lang = []
+#     rest = []
 #     for word in words:
-#         alles_aanwezig = True
-#         for letter in letters:
-#             if letter not in word:
-#                 alles_aanwezig = False
-#         if alles_aanwezig:
-#             lijst.append(word)
-#     return lijst
-# print(bevat_alle_letters(["appel", "vla", "kaas", "fiets"], "la"))
+#         if len(word) > n:
+#             lang.append(word)
+#         else:
+#             rest.append(word)
+#     return lang, rest
+# print(split_long_words(
+# ['fiets', 'kat', 'universiteit', 'boek'],
+#     4
+# ))
 
-# #5
-# def pieken(getallen):
-#     lijst =[]
-#     for i in range(1, len(getallen)-1):
-#         if getallen[i] > getallen[i+1] and getallen[i] > getallen[i-1]:
+# #2
+# def valley_positions(values: list[int]) -> list[int]:
+#     lijst = []
+#     for i in range(1, len(values) -1):
+#         if values[i] < values[i+1] and values[i] < values[i-1]:
+#             lijst.append((i))
+#     laatste = values[-1]
+#     if laatste < values[-2]:
+#         lijst.append(laatste)
+#     eerste = values[0]
+#     if eerste < values[1]:
+#         lijst.append(eerste)
+#     return lijst
+# print(valley_positions([10, 3, 8, 2, 9]))
+        
+
+
+# # #oefentoets
+# # #1
+# # def hoofdletters(woorden):
+# #     lijst = []
+# #     for i in range(len(woorden)):
+# #         if woorden[i][0].isupper():
+# #             lijst.append(i)
+# #     return lijst 
+# # print(hoofdletters(["Amsterdam", "fiets", "Utrecht", "boot"]))
+        
+# # #2
+# # def studenten_en_cijfers(namen, cijfers):
+# #     lijst = []
+# #     for i in range(len(namen)):
+# #         lijst.append(namen[i] + ":" + str(cijfers[i]))
+# #     return lijst
+# # print(studenten_en_cijfers(["Jan", "Piet", "Klaas"],[7.5, 4.5, 8.0]))
+
+# # #3
+# # def dubbele_letters(woord):
+# #     lijst = []
+# #     for i in range(len(woord)-1):
+# #         if woord[i] == woord[i+1]:
 # #             lijst.append(i)
 # #     return lijst
+# # print(dubbele_letters("kaassouffle"))
+
+# # #4
+# # def bevat_alle_letters(words, letters):
+# #     lijst = []
+# #     for word in words:
+# #         alles_aanwezig = True
+# #         for letter in letters:
+# #             if letter not in word:
+# #                 alles_aanwezig = False
+# #         if alles_aanwezig:
+# #             lijst.append(word)
+# #     return lijst
+# # print(bevat_alle_letters(["appel", "vla", "kaas", "fiets"], "la"))
+
+# # #5
+# # def pieken(getallen):
+# #     lijst =[]
+# #     for i in range(1, len(getallen)-1):
+# #         if getallen[i] > getallen[i+1] and getallen[i] > getallen[i-1]:
+# # #             lijst.append(i)
+# # #     return lijst
 # # print(pieken([1, 5, 2, 8, 3]))
         
 # # #6
