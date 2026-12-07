@@ -1157,7 +1157,7 @@ def common_letters(a, b):
     string = ""
     for letter in a:
         if letter in b:
-            
+            string
       
             
     
