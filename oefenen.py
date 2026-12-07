@@ -1188,7 +1188,7 @@ print(peak_positions([3, 8, 5, 10, 4]))
 def build_stairs(numbers):
     string = ""
     for i in range(len(numbers)):
-        str(number[i])
+        str(number[i]) 
         
         
                 
