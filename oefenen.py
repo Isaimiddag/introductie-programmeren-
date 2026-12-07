@@ -1204,6 +1204,6 @@ def words_longer_than(words, n):
         if len(word) > n:
             lijst.append(word)
     return lijst
-print(words_longer_than(['kat', 'fiets', 'aardbei', 'boom'],1))
+print(words_longer_than(['kat', 'fiets', 'aardbei', 'boom'],7))
 
 
