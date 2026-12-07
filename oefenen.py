@@ -1083,7 +1083,8 @@ print(valley_positions([10, 3, 8, 2, 9]))
 # print(words_with_exactly_two_vowels(["fiets", "kat", "boom", "trein"]))
             
                 
-def group_by_length(words: list[str]) -> list[]        
+def group_by_length(words: list[str]) -> list[list[str]]:
+    
 
         
 
