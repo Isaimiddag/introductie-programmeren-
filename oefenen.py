@@ -1132,8 +1132,8 @@ def words_with_exactly(words, letter, n):
     lijst = []
     
     for word in words:
+        count = 0 
         for char in word:
-            count = 0 
             if char == letter:
                 count += 1
             if count == n:
