@@ -1101,7 +1101,7 @@ def valley_positions(values: list[int]) -> list[int]:
             lijst.append(values[i])
     laatste = values[-1]
     if laatste < values[-2]:
-        values
+        lijst.append
     return lijst
     
             
