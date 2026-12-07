@@ -1106,7 +1106,7 @@ def valley_positions(values: list[int]) -> list[int]:
     if eerste < values[1]:
         lijst.append(eerste)
     return lijst
-print(valley_positions[[10, 4, 9, 2, 7]])
+print(valley_positions([[10, 4, 9, 2, 7]])
     
             
             
