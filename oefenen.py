@@ -1111,7 +1111,7 @@ def valley_positions(values: list[int]) -> list[int]:
 print(valley_positions([10, 4, 9, 2, 7]))
 
 def expand_numbers(list[int]) -> str:
-    for i in range(len())
+    for i in range(len(numbers))
             
             
             
