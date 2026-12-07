@@ -1128,7 +1128,7 @@ def remove_consecutive_duplicates(s: str) ->str:
     return string
 print(remove_consecutive_duplicates('aaabbbcca'))
 
-def         
+def words_with      
             
         
       
