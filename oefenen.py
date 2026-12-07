@@ -1109,7 +1109,8 @@ def valley_positions(values: list[int]) -> list[int]:
         lijst.append(0)
     return lijst
 print(valley_positions([10, 4, 9, 2, 7]))
-    
+
+def 
             
             
             
