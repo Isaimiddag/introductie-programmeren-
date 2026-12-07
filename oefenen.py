@@ -1155,7 +1155,8 @@ print(mirror_digits([21, 704, 8]))
 #bonus 2
 def common_letters(a, b):
     string = ""
-    for letter in a
+    for letter in a:
+        if letter 
       
             
     
