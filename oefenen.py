@@ -1193,7 +1193,9 @@ def build_stairs(numbers):
 def keep_first_occurence(s: str) -> str:
     string = ""
     for letter in s:
-        if letter not in sring
+        if letter not in string:
+            string += letter
+    return string
                 
         
             
