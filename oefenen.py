@@ -1122,7 +1122,8 @@ def remove_consecutive_duplicates(s: str) ->:
     for i in range(len(s)):
         if s[i] != s[i+1]:
             string += s[i]
-    return 
+    return string
+print()
             
             
         
