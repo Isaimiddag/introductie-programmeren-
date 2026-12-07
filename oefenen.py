@@ -1110,7 +1110,7 @@ def valley_positions(values: list[int]) -> list[int]:
     return lijst
 print(valley_positions([10, 4, 9, 2, 7]))
 
-def expand
+def expand_numbers(list[int])
             
             
             
