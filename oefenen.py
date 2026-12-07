@@ -1138,7 +1138,7 @@ def words_with_exactly(words, letter, n):
                 if count == n:
                     lijst.append(word)
     return lijst
-print(words_with_exactly(['appel', 'peer', 'banaan', 'druif']))
+print(words_with_exactly(['appel', 'peer', 'banaan', 'druif'], 'a', 2))
         
             
         
