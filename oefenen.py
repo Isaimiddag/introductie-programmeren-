@@ -1094,7 +1094,7 @@ def group_by_length(words: list[str]) -> list[list[str]]:
     return [lang, kort]
 print(group_by_length(['kat', 'fiets', 'boom', 'aardbei']))
 
-def valley_positions(values: list[int])
+def valley_positions(values: list[int]) -> list[int]
         
 
 
