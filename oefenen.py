@@ -1204,7 +1204,79 @@ def words_longer_than(words, n):
         if len(word) > n:
             lijst.append(word)
     return lijst
-print(words_longer_than())
+print(words_longer_than(['kat', 'fiets', 'aardbei', 'boom'],
+4
+)
+
+geeft
+
+Python
+['fiets', 'aardbei']
+Verplicht gebruiken
+len
+append
+for-loop
+Niet gebruiken
+comprehensions
+filter
+Bonus 1 (1 punt)
+
+Implementeer:
+
+Python
+reverse_words(words: list[str]) -> list[str]
+
+Draai ieder woord om.
+
+Voorbeeld
+Python
+['kat', 'boom']
+
+geeft
+
+Python
+['tak', 'moob']
+Verplicht gebruiken
+loops
+stringopbouw
+Niet gebruiken
+Python
+[::-1]
+
+of
+
+Python
+reversed()
+Bonus 2 (2 punten)
+
+Implementeer:
+
+Python
+shared_characters(a: str, b: str) -> str
+
+Geef alle tekens die zowel in a als in b voorkomen.
+
+Een teken mag maar één keer in het resultaat staan.
+
+De volgorde moet dezelfde zijn als in a.
+
+Voorbeeld
+Python
+shared_characters("student", "tent")
+
+geeft
+
+Python
+"tent"
+Verplicht gebruiken
+geneste loops
+Niet gebruiken
+set
+sort
+
+Maximaal: 12 punten. Probeer hem eerst volledig zelfstandig te maken. Daarna kan ik hem precies zoals een docent nakijken en een cijfer geven.
+
+Geef alleen de opgaven zonder uitlegMaak een vergelijkbare toets met andere voorbeeldenVoeg geen bonusopgaven toe))
             
 
             
