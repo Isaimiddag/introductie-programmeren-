@@ -1193,7 +1193,7 @@ print(peak_positions([12, 8, 5, 10, 11]))
 def keep_first_occurence(s: str) -> str:
     string = ""
     for letter in s:
-        for i in
+        for i in range(numbere)
             string += letter
     return string
 print(keep_first_occurence('bananen'))
