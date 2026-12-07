@@ -1084,7 +1084,7 @@ print(valley_positions([10, 3, 8, 2, 9]))
             
                 
 def group_by_length(words: list[str]) -> list[list[str]]:
-    lijst_groter5 = []
+    lang = []
     kort = []
     for word in words:
         if 
