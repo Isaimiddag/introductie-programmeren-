@@ -1130,8 +1130,8 @@ print(remove_consecutive_duplicates('aaabbbcca'))
 
 def words_with_exactly(words, letter, n):
     lijst = []
+    count = 0 
     for word in words:
-        count = 0 
         for char in word:
             if char == letter:
                 count += 1
