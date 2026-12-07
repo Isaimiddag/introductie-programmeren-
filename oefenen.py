@@ -1210,7 +1210,7 @@ def reverse_word(words):
     lijst = []
     for i in range(len(words)-1,-1,-1):
         lijst.append[i]
-    return 
+    return lijst
         
         
         
