@@ -1087,7 +1087,8 @@ def group_by_length(words: list[str]) -> list[list[str]]:
     lang = []
     kort = []
     for word in words:
-        if len(word) 
+        if len(word) >= 5:
+            
 
         
 
