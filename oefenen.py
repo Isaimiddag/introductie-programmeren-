@@ -1118,10 +1118,9 @@ def expand_numbers(numbers: list[int]) -> str:
 print(expand_numbers([8, 1, 0, 2]))      
  
 def remove_consecutive_duplicates(s: str) ->str:
-    string = ""
     if s == "":
         return ""
-        
+    string = ""
     for i in range(len(s)-1):
         if s[i] != s[i+1]:
             string += s[i] 
