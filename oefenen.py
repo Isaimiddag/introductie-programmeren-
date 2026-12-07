@@ -1123,7 +1123,7 @@ def remove_consecutive_duplicates(s: str) ->str:
         if s[i] != s[i+1]:
             string += s[i] 
     laatste = s[-1]
-    string+= laatste
+    string += laatste
     
     return string
 print(remove_consecutive_duplicates('aaabbbcca'))
