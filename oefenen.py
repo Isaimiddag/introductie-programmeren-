@@ -1130,7 +1130,8 @@ print(remove_consecutive_duplicates('aaabbbcca'))
 
 words_with_exactly(words: list[str], letter: str, n: int) -> list[str]:
     lijst = []
-    for 
+    for word in words:
+        if 
             
         
       
