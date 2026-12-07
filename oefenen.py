@@ -1083,87 +1083,87 @@
 # print(words_with_exactly_two_vowels(["fiets", "kat", "boom", "trein"]))
             
                 
-def group_by_length(words: list[str]) -> list[list[str]]:
-    lang = []
-    kort = []
-    for word in words:
-        if len(word) >= 5:
-            lang.append(word)
-        else:
-            kort.append(word)
-    return [kort, lang]
-print(group_by_length(['kat', 'fiets', 'boom', 'aardbei']))
+# def group_by_length(words: list[str]) -> list[list[str]]:
+#     lang = []
+#     kort = []
+#     for word in words:
+#         if len(word) >= 5:
+#             lang.append(word)
+#         else:
+#             kort.append(word)
+#     return [kort, lang]
+# print(group_by_length(['kat', 'fiets', 'boom', 'aardbei']))
 
-def valley_positions(values: list[int]) -> list[int]:
-    if len(values) == 1:
-        return [0]
-    lijst = []
-    for i in range(1, len(values) -1):
-        if values[i] < values[i-1] and values[i] < values[i+1]:
-            lijst.append((i))
+# def valley_positions(values: list[int]) -> list[int]:
+#     if len(values) == 1:
+#         return [0]
+#     lijst = []
+#     for i in range(1, len(values) -1):
+#         if values[i] < values[i-1] and values[i] < values[i+1]:
+#             lijst.append((i))
             
-    laatste = values[-1]
-    if laatste < values[-2]:
-        lijst.append(-1)
+#     laatste = values[-1]
+#     if laatste < values[-2]:
+#         lijst.append(-1)
         
-    eerste = values[0]
-    if eerste < values[1]:
-        lijst.append(0)
-    return lijst
-print(valley_positions([10, 4, 9, 2, 7]))
+#     eerste = values[0]
+#     if eerste < values[1]:
+#         lijst.append(0)
+#     return lijst
+# print(valley_positions([10, 4, 9, 2, 7]))
 
-def expand_numbers(numbers: list[int]) -> str:
-    string = ""
-    for i in range(len(numbers)):
-        string += str(numbers[i]) * numbers[i]
-    return string
-print(expand_numbers([8, 1, 0, 2]))      
+# def expand_numbers(numbers: list[int]) -> str:
+#     string = ""
+#     for i in range(len(numbers)):
+#         string += str(numbers[i]) * numbers[i]
+#     return string
+# print(expand_numbers([8, 1, 0, 2]))      
  
-def remove_consecutive_duplicates(s: str) ->str:
-    if s == "":
-        return ""
-    string = ""
-    for i in range(len(s)-1):
-        if s[i] != s[i+1]:
-            string += s[i] 
-    laatste = s[-1]
-    string += laatste
+# def remove_consecutive_duplicates(s: str) ->str:
+#     if s == "":
+#         return ""
+#     string = ""
+#     for i in range(len(s)-1):
+#         if s[i] != s[i+1]:
+#             string += s[i] 
+#     laatste = s[-1]
+#     string += laatste
     
-    return string
-print(remove_consecutive_duplicates('aaabbbcca'))
+#     return string
+# print(remove_consecutive_duplicates('aaabbbcca'))
 
-def words_with_exactly(words, letter, n):
-    lijst = []
+# def words_with_exactly(words, letter, n):
+#     lijst = []
     
-    for word in words:
-        count = 0 
-        for char in word:
-            if char == letter:
-                count += 1
-        if count == n:
-            lijst.append(word)
-    return lijst
-print(words_with_exactly(['appel', 'peer', 'banaan', 'druif'], 'e', 2))
+#     for word in words:
+#         count = 0 
+#         for char in word:
+#             if char == letter:
+#                 count += 1
+#         if count == n:
+#             lijst.append(word)
+#     return lijst
+# print(words_with_exactly(['appel', 'peer', 'banaan', 'druif'], 'e', 2))
         
-#bonus 1
-def mirror_digits(values: list[int]) -> list[int]:
-    lijst = []
-    for value in values:
-        if value > 0:
-            value = str(value)[::-1]
-            new_value = value
-            lijst.append(new_value)
-    return lijst
-print(mirror_digits([21, 704, 8]))
+# #bonus 1
+# def mirror_digits(values: list[int]) -> list[int]:
+#     lijst = []
+#     for value in values:
+#         if value > 0:
+#             value = str(value)[::-1]
+#             new_value = value
+#             lijst.append(new_value)
+#     return lijst
+# print(mirror_digits([21, 704, 8]))
 
-#bonus 2
-def common_letters(a, b):
-    string = ""
-    for letter in a:
-        if letter in b and  letter not in string:
-            string += letter
-    return string
-print(common_letters("appel", "lepel"))
+# #bonus 2
+# def common_letters(a, b):
+#     string = ""
+#     for letter in a:
+#         if letter in b and  letter not in string:
+#             string += letter
+#     return string
+# print(common_letters("appel", "lepel"))
             
       
             
