@@ -1196,6 +1196,7 @@ def keep_first_occurence(s: str) -> str:
         if letter not in string:
             string += letter
     return string
+print(keep_first_occurence())
                 
         
             
