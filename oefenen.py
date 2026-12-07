@@ -1092,7 +1092,7 @@ def group_by_length(words: list[str]) -> list[list[str]]:
         else:
             kort.append(word)
     return lang, kort
-print
+print(group_by_length(['kat', 'fiets', 'boom', 'aardbei']))
 
         
 
