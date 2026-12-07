@@ -1193,7 +1193,7 @@ def build_stairs(numbers):
 def keep_first_occurence(s: str) -> str:
     string = ""
     for letter in s:
-        if letter
+        if letter 
                 
         
             
