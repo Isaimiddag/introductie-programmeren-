@@ -1201,7 +1201,8 @@ print(keep_first_occurence('bananen'))
 def words_longer_than(words, n):
     lijst = []
     for word in words:
-        if len(word)
+        if len(word) > n:
+            lijst.append(word)
             
 
             
