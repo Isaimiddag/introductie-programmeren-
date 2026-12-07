@@ -1180,7 +1180,7 @@ def peak_positions(values):
             lijst.append(i)
     if values[0] > values[1]:
         lijst.append(0)
-    if values
+    if values[-1]
                 
             
                 
