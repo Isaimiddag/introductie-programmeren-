@@ -1198,7 +1198,7 @@ def keep_first_occurence(s: str) -> str:
     return string
 print(keep_first_occurence('bananen'))
                 
-words_longer_than(words, n,)
+words_longer_than(words, n)
             
             
 
