@@ -1147,6 +1147,7 @@ def mirror_digits(values: list[int]) -> list[int]:
     for value in values:
         if value > 0:
             lijst.append(value)
+            
       
             
     
