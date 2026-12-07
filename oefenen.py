@@ -1166,7 +1166,7 @@
 # print(common_letters("appel", "lepel"))
 
 def ends_with_same(words):
-    
+    for 
       
             
     
