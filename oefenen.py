@@ -1123,7 +1123,7 @@ def remove_consecutive_duplicates(s: str) ->:
         if s[i] != s[i+1]:
             string += s[i]
     return string
-print()
+print(remove_consecutive_duplicates([]))
             
             
         
