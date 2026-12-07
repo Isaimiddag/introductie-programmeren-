@@ -1207,4 +1207,4 @@ def words_longer_than(words, n):
 print(words_longer_than(['kat', 'fiets', 'aardbei', 'boom'],7))
 
 def reverse_word(words):
-    
+    lijst = []
