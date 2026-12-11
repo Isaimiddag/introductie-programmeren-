@@ -1258,7 +1258,7 @@ def zip_strings(strs: list[str]) -> str:
     'appde'
     """
     string = ""
-    for i in range(len(strs[0])):
+    for i in range(len(strs)):
         for char in strs:
             string += char
     return string
