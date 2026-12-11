@@ -1253,6 +1253,7 @@ def zip_strings(strs: list[str]) -> str:
     >>> zip_strings(["a", "p"])
     'ap'
     >>> zip_strings([])
+    ''
     
         
         
