@@ -1227,6 +1227,7 @@
 ############        oefententamen            ##########
 def select_not_lower(strs: list[str]) -> list[object]:
     """
-    select_not_lower()
+    select_not_lower([])
+    
         
         
