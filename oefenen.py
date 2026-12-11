@@ -1245,6 +1245,8 @@ def select_not_lower(strs: list[str]) -> list[object]:
             gekozen.append(word)
     return [gekozen, aantal_overgeslagen]
 print(select_not_lower(["ha", "papa", "mama"]))
+
+def 
         
         
         
