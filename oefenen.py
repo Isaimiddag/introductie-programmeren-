@@ -1250,7 +1250,9 @@ def zip_strings(strs: list[str]) -> str:
     """
     >>> zip_strings(["ab", "p"])
     'apb'
-    >>> zip_strings(["ab", "p"])
+    >>> zip_strings(["a", "p"])
+    'ap'
+    
         
         
         
