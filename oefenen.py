@@ -1239,6 +1239,6 @@ def select_not_lower(strs: list[str]) -> list[object]:
     lijst_lower = []
     lijst_upper = []
     for word in strs:
-        
+        if word
         
         
