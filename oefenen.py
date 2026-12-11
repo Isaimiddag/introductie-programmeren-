@@ -1237,7 +1237,7 @@ def select_not_lower(strs: list[str]) -> list[object]:
     [[],3]
     """
     gekozen = []
-    lijst_upper = []
+    aantal_overgeslagen = 0
     for word in strs:
         if word
         
