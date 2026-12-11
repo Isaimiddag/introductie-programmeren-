@@ -1257,7 +1257,7 @@ def zip_strings(strs: list[str]) -> str:
     >>> zip_strings(["ad", "pe", "p"])
     'appde'
     """
-    
+    string = 
         
         
         
