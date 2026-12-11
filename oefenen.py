@@ -1246,7 +1246,7 @@ def select_not_lower(strs: list[str]) -> list[object]:
     return [gekozen, aantal_overgeslagen]
 print(select_not_lower(["ha", "papa", "mama"]))
 
-def 
+def zip_strings(strs: list)
         
         
         
