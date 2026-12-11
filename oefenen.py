@@ -1268,6 +1268,6 @@ print(zip_strings(["ad", "pe", "p"]))
 
 def remove_prefix(s: str, prefix: str) -> str:
     """
-    >>> remove_prefix
+    >>> remove_prefix()
 
         
