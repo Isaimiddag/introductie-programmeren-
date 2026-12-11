@@ -1273,7 +1273,8 @@ def remove_prefix(s: str, prefix: str) -> str:
     >>> remove_prefix("hallo", "h")
     'allo'
     >>> remove_prefix("")
-    
+    ''
+    >>>remove_prefix("toedeloe", "toe")
     
 
         
