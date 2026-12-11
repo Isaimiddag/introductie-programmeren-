@@ -1259,7 +1259,8 @@ def zip_strings(strs: list[str]) -> str:
     """
     string = ""
     for i in range(len(strs)):
-        for word in 
+        for word in strs:
+            
         
         
         
