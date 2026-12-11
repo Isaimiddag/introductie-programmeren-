@@ -1225,6 +1225,6 @@
         
         
 ############        oefententamen            ##########
-def select_not_lowercase()
+def select_not_lower()
         
         
