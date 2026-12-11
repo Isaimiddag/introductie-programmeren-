@@ -1248,7 +1248,8 @@ print(select_not_lower(["ha", "papa", "mama"]))
 
 def zip_strings(strs: list[str]) -> str:
     """
-    >>> zip_strings([])
+    >>> zip_strings(["ab", "p"])
+    
         
         
         
