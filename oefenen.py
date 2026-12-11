@@ -1225,6 +1225,6 @@
         
         
 ############        oefententamen            ##########
-def select_not_lower(strs: list[str]) -> list
+def select_not_lower(strs: list[str]) -> list[object]
         
         
