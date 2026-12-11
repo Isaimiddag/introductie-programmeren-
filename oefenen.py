@@ -1165,61 +1165,61 @@
 #     return string
 # print(common_letters("appel", "lepel"))
 
-def ends_with_same(words):
-    lijst = []
-    for word in words:
+# def ends_with_same(words):
+#     lijst = []
+#     for word in words:
         
-        if word[0] == word[-1]:
-            lijst.append(word)
-    return lijst
-print(ends_with_same(['lepel', 'kat', 'kok', 'boom']))
+#         if word[0] == word[-1]:
+#             lijst.append(word)
+#     return lijst
+# print(ends_with_same(['lepel', 'kat', 'kok', 'boom']))
       
-def peak_positions(values):
-    lijst = []
-    for i in range(1, len(values) -1):
-        if values[i] > values[i+1] and values[i] > values[i-1]:
-            lijst.append(i)
-    if values[0] > values[1]:
-        lijst.append(0)
-    if values[-1] > values[-2]:
-        lijst.append(len(values)-1)
-    return lijst
-print(peak_positions([12, 8, 5, 10, 11]))
+# def peak_positions(values):
+#     lijst = []
+#     for i in range(1, len(values) -1):
+#         if values[i] > values[i+1] and values[i] > values[i-1]:
+#             lijst.append(i)
+#     if values[0] > values[1]:
+#         lijst.append(0)
+#     if values[-1] > values[-2]:
+#         lijst.append(len(values)-1)
+#     return lijst
+# print(peak_positions([12, 8, 5, 10, 11]))
 
-def build_stairs(numbers):
-    string = ""
-    for number in numbers:
-        for i in range(number):
-            string += str(number)
-    return string
-print(build_stairs([1, 3, 2]))
+# def build_stairs(numbers):
+#     string = ""
+#     for number in numbers:
+#         for i in range(number):
+#             string += str(number)
+#     return string
+# print(build_stairs([1, 3, 2]))
         
-def keep_first_occurence(s: str) -> str:
-    string = ""
-    for letter in s:
-        if letter not in string:
-            string += letter
-    return string
-print(keep_first_occurence('bananen'))
+# def keep_first_occurence(s: str) -> str:
+#     string = ""
+#     for letter in s:
+#         if letter not in string:
+#             string += letter
+#     return string
+# print(keep_first_occurence('bananen'))
                 
-def words_longer_than(words, n):
-    lijst = []
-    for word in words:
-        if len(word) > n:
-            lijst.append(word)
-    return lijst
-print(words_longer_than(['kat', 'fiets', 'aardbei', 'boom'],7))
+# def words_longer_than(words, n):
+#     lijst = []
+#     for word in words:
+#         if len(word) > n:
+#             lijst.append(word)
+#     return lijst
+# print(words_longer_than(['kat', 'fiets', 'aardbei', 'boom'],7))
 
-def reverse_word(words):
-    lijst = []
-    for word in words:
-        reversed_word = ""
-        for i in range(len(word)-1,-1,-1,):
-            reversed_word += word[i]
-        lijst.append(reversed_word)
-    return lijst
+# def reverse_word(words):
+#     lijst = []
+#     for word in words:
+#         reversed_word = ""
+#         for i in range(len(word)-1,-1,-1,):
+#             reversed_word += word[i]
+#         lijst.append(reversed_word)
+#     return lijst
     
-print(reverse_word(['kat', 'boom']))
+# print(reverse_word(['kat', 'boom']))
         
         
         
