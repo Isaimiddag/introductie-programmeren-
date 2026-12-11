@@ -1261,7 +1261,7 @@ def zip_strings(strs: list[str]) -> str:
     for i in range(len(strs)):
         for char in strs:
             string += char
-
+print()
         
         
         
