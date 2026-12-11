@@ -1232,7 +1232,7 @@ def select_not_lower(strs: list[str]) -> list[object]:
     select_not_lower(["hallo", "Hoi"])
     [['Hoi'],1]
     >>> select_not_lower(["HOI", "papa", "mama"])
-    ['papa', 'mama'], 2]
+    ['HOI', 'mama'], 2]
     
         
         
