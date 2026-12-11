@@ -1237,6 +1237,6 @@ def select_not_lower(strs: list[str]) -> list[object]:
     [[],3]
     """
     lijst_lower = []
-    
+    lijst
         
         
