@@ -1236,6 +1236,7 @@ def select_not_lower(strs: list[str]) -> list[object]:
     >>> select_not_lower(["ha, "papa", "mama"])
     [[],3]
     """
-    lijst_lower = 
+    lijst_lower = []
+    
         
         
