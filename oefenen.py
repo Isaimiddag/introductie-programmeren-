@@ -1259,8 +1259,8 @@ def zip_strings(strs: list[str]) -> str:
     """
     string = ""
     for i in range(len(strs)):
-        for strs[0] in strs:
-            string += char
+        for strs[i] in strs:
+            string += 
     return string
 print(zip_strings(["ad", "pe", "p"]))
         
