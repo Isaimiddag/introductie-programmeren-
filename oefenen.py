@@ -1225,6 +1225,8 @@
         
         
 ############        oefententamen            ##########
+# Schrijf hier je code voor deel 1.
+# Als je tussentoets al gehaald hebt: dit deel NIET maken!
 def select_not_lower(strs: list[str]) -> list[object]:
     """
     >>> select_not_lower([])
@@ -1248,23 +1250,33 @@ print(select_not_lower(["ha", "papa", "mama"]))
 
 def zip_strings(strs: list[str]) -> str:
     """
-    >>> zip_strings(["ab", "p"])
-    'apb'
     >>> zip_strings(["a", "p"])
     'ap'
     >>> zip_strings([])
     ''
     >>> zip_strings(["ad", "pe", "p"])
     'appde'
+    >>> zip_strings(["abc", "def"])
+    'adbecf'
     """
     string = ""
-    for i in range(len(strs[0])):
-        for char in str:
-            string += strs[i]
-            
-    return string
-print(zip_strings(["ad", "pe", "p"]))
+    
 
+    string = ""
+    langste = 0
+
+    for word in strs:
+        if len(word) > langste:
+            langste = len(word)
+
+    for i in range(langste):
+        for word in strs:
+            if i < len(word):
+                string += word[i]
+
+    return string
+
+print(zip_strings(["ad", "pe", "p"]))
 
 def remove_prefix(s: str, prefix: str) -> str:
     """
@@ -1272,11 +1284,64 @@ def remove_prefix(s: str, prefix: str) -> str:
     'deloe'
     >>> remove_prefix("hallo", "h")
     'allo'
-    >>> remove_prefix("")
-    ''
+    >>> remove_prefix("hoi", "")
+    'hoi'
     >>>remove_prefix("hoi", "ho")
     'i'
+     """
+ 
     
-    
+def most_vowely_word(sentence: str) -> str:
+    """
+    >>> most_vowely_word("ik ben isai")
+    'isai'
+    >>> most_vowely_word("ik ben")
+    'ben'
+    >>> most_vowely_word("")
+    ''
+    >>> most_vowely_word("halloo ik")
+    'halloo'
+    """
+    klinkers = "aeiouAEIOU"
+    huidig_woord = ""
+    beste_woord = ""
+    aantal_klinkers = 0
+    hoogste_aantal = -1
 
+    for letter in sentence + " ":
+        if letter != " ":
+            huidig_woord += letter
+
+            if letter in klinkers:
+                aantal_klinkers += 1
+
+        else:
+            if aantal_klinkers > hoogste_aantal:
+                hoogste_aantal = aantal_klinkers
+                beste_woord = huidig_woord
+
+            huidig_woord = ""
+            aantal_klinkers = 0
+
+    return beste_woord
+print(most_vowely_word("halloo ik"))
+                
+def select_palindromes(srts:list[str]) -> list[str]:
+    """
+    >>> select_palindromes(["hallo", "hoi"])
+    []
+    >>> select_palindromes(["hallo", "ioi"])
+    ['ioi']
+    >>> select_palindromes(["hap", "lepel"])
+    ['lepel']
+    >>> select_palindromes(["lepel", "pap"])
+    ['lepel', 'pap']
+    
+    """
+    result = []
+    for word in srts:
+        if word == word[::-1]:
+            result.append(word)
         
+    return result
+print(select_palindromes(["lepel", "pa"]))
