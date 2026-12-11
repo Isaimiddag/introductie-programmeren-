@@ -1264,5 +1264,5 @@ def zip_strings(strs: list[str]) -> str:
     return string
 print(zip_strings(["ad", "pe", "p"]))
         
-        
+
         
