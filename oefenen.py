@@ -1266,6 +1266,8 @@ def zip_strings(strs: list[str]) -> str:
 print(zip_strings(["ad", "pe", "p"]))
 
 
-def remove_prefix(s: str, prefix: str)       
+def remove_prefix(s: str, prefix: str) -> str:
+    """
+    >>> remove_prefix
 
         
