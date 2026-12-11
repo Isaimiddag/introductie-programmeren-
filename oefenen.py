@@ -1275,6 +1275,8 @@ def remove_prefix(s: str, prefix: str) -> str:
     >>> remove_prefix("")
     ''
     >>>remove_prefix("hoi", "ho")
+    'i'
+    
     
 
         
