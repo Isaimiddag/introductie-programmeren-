@@ -1396,6 +1396,7 @@ def select_palindromes(strs):
 print(select_palindromes(["hallo", "pap", "mam", "hoi"]))
 
 def zip_strings(strs):
+    string = ""
     
                 
                 
