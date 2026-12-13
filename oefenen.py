@@ -1352,5 +1352,6 @@ def select_not_lower(strs):
     for word in strs:
         if word.islower():
             aantal_overgeslagen += 1
-            else
+        else:
+            
             
