@@ -1349,4 +1349,6 @@
 def select_not_lower(strs):
     gekozen = []
     overgeslagen = []
-    
+    for word in strs:
+        if word.islower():
+            
