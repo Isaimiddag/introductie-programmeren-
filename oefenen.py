@@ -1363,7 +1363,6 @@ print(select_not_lower(["Roep", "maar", "HALLo"]))
 #         for letter
         
 def most_vowely_word(sentence):
-    string = ""
     beste = ""
     huidige = ""
     klinkers = "aeiouAEIOU"
