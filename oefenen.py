@@ -1408,7 +1408,7 @@ print(zip_strings(["abc", "def", "ghi"]))
      for word in words:
          for letter in word:
              if letter in klinkers:
-                 word
+                 lijst.append(word)
                 
                 
                 
