@@ -1374,7 +1374,8 @@ def most_vowely_word(sentence):
                     beste = word
                     
 def select_palindromes(strs):
-    
+    lijst = []
+    for word in 
 
 
                 
