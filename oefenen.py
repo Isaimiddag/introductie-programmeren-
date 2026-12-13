@@ -1370,7 +1370,7 @@ def most_vowely_word(sentence):
     for word in sentence:
         beste = word[0]
         
-        for letter in word:
+        for letter in word[0]:
             if letter in klinkers:
                 count +=1 
                 
