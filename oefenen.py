@@ -1346,4 +1346,5 @@
 #     return result
 # print(select_palindromes(["lepel", "pa"]))
 
-def select_not_lower(strs)
+def select_not_lower(strs):
+    
