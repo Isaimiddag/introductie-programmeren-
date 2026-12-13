@@ -1375,7 +1375,9 @@ def most_vowely_word(sentence):
                     
 def select_palindromes(strs):
     lijst = []
-    for word in 
+    for word in strs:
+        if word[::-1] == word:
+            lijst.append(word)
 
 
                 
