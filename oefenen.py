@@ -1379,7 +1379,8 @@ def most_vowely_word(sentence):
                 huidige += letter
             if len(huidige) > len(beste):
                 beste = huidige
-                
+    return beste
+print()
 
                 
                 
