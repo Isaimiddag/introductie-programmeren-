@@ -1363,7 +1363,7 @@ def zip_strings(strs):
         for word in strs:
             string += word[i]
     return result 
-print
+print(zip_strings(["abc", "def", "ghi"]))
 def most_vowely_word(sentence):
     beste = ""
     huidige = ""
