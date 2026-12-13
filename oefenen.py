@@ -1413,4 +1413,5 @@ def count_equal_letters(words):
     return count
 print(count_equal_letters(["hallo", "boom"]))
             
+
                 
