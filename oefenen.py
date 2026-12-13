@@ -1353,5 +1353,5 @@ def select_not_lower(strs):
         if word.islower():
             aantal_overgeslagen += 1
         else:
-            
+            gekozen.append(word)
             
