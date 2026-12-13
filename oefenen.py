@@ -1415,6 +1415,7 @@ print(count_equal_letters(["hallo", "boom"]))
             
             
 def double_words(sentence):
-    for i in range(len(sentence:
+    for i in range(len(sentence)-1):
+        if 
         
                 
