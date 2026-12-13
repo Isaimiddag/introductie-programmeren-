@@ -1402,7 +1402,9 @@ def zip_strings(strs):
             string += word[i]
     return string
 print(zip_strings(["abc", "def", "ghi"]))
-                
+   
+   
+              
                 
                 
                 
