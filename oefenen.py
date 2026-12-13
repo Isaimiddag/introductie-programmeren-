@@ -1407,5 +1407,6 @@ print(zip_strings(["abc", "def", "ghi"]))
 def count_equal_letters(words):
     count = 0
     for i in range(len(words)):
-        
+        for letter in woord:
+            if 
                 
