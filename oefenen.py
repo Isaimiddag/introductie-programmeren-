@@ -1357,3 +1357,5 @@ def select_not_lower(strs):
     return [gekozen, aantal_overgeslagen]
 print(select_not_lower(["Roep", "maar", "HALLo"]))
 
+def zip_strings(strs):
+    
