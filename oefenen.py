@@ -1370,26 +1370,21 @@ def most_vowely_word(sentence):
 
     beste_woord = ""
     meeste_klinkers = 0
-
     woord = ""
-
     for letter in sentence + " ":
         if letter == " ":
             aantal = 0
-
             for c in woord:
                 if c in klinkers:
                     aantal += 1
-
             if aantal > meeste_klinkers:
                 meeste_klinkers = aantal
                 beste_woord = woord
-
             woord = ""
         else:
             woord += letter
-
     return beste_woord   
+    
 def select_palindromes(strs):
     lijst = []
     for word in strs:
