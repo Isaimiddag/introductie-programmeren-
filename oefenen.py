@@ -1408,5 +1408,6 @@ def count_equal_letters(words):
     count = 0
     for woord in words:
         for i in woord:
-            if woord[i] == letter[i+1]
+            if woord[i] == woord[i+1]
+            
                 
