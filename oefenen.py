@@ -1362,7 +1362,8 @@ def zip_strings(strs):
     for i in range(len(strs[0])):
         for word in strs:
             string += word[i]
-    return string 
+    return string
+    
 print(zip_strings(["abc", "def", "ghi"]))
 def most_vowely_word(sentence):
     beste = ""
