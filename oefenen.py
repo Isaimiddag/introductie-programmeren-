@@ -1349,3 +1349,4 @@
 def select_not_lower(strs):
     gekozen = []
     overgeslagen = []
+    
