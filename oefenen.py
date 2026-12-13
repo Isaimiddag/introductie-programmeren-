@@ -1374,7 +1374,8 @@ def most_vowely_word(sentence):
     for word in sentence:
         for letter in sentence:
             if letter in klinkers:
-                letter +=1
+                huidige += letter
+                if len()
 
                 
                 
