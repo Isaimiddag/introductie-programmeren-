@@ -1370,16 +1370,7 @@ def most_vowely_word(sentence):
     beste = ""
     for word in sentence:
         for letter in word[0]:
-            if letter in klinkers:
-                beste += letter
             
-    for word in sentence:
-        for letter in sentence:
-            if letter in klinkers:
-                huidige += letter
-            if len(huidige) > len(beste):
-                beste = huidige
-    return beste
 
 
                 
