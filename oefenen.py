@@ -1378,6 +1378,7 @@ def select_palindromes(strs):
     for word in strs:
         if word[::-1] == word:
             lijst.append(word)
+    return lijst
 
 
                 
