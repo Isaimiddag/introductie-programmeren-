@@ -1354,4 +1354,5 @@ def select_not_lower(strs):
             aantal_overgeslagen += 1
         else:
             gekozen.append(word)
-    return []
+    return [gekozen, aantal_overgeslagen]
+print(select_not_lower())
