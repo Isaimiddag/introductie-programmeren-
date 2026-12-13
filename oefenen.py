@@ -1360,7 +1360,8 @@ print(select_not_lower(["Roep", "maar", "HALLo"]))
 def zip_strings(strs):
     string = ""
     for i in range(len(strs[0])):
-        for letter
+        for word in strs:
+            
         
 def most_vowely_word(sentence):
     beste = ""
