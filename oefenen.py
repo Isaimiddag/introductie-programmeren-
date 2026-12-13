@@ -1375,8 +1375,8 @@ def most_vowely_word(sentence):
     for letter in sentence + " ":
         if letter == " ":
             aantal = 0
-            for c in woord:
-                if c in klinkers:
+            for char in woord:
+                if char in klinkers:
                     aantal += 1
             if aantal > meeste_klinkers:
                 meeste_klinkers = aantal
