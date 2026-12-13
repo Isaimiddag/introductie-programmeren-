@@ -1358,4 +1358,5 @@ def select_not_lower(strs):
 print(select_not_lower(["Roep", "maar", "HALLo"]))
 
 def zip_strings(strs):
+    string = ""
     
