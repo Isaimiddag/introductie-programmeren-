@@ -1359,4 +1359,4 @@ print(select_not_lower(["Roep", "maar", "HALLo"]))
 
 def zip_strings(strs):
     string = ""
-    
+    for i in 
