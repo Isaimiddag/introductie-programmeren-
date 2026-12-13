@@ -1370,7 +1370,7 @@ def most_vowely_word(sentence):
     huidige = ""
     klinkers = "aeiouAEIOU"
     for word in sentence:
-            if l in klinkers:
+            if woord in klinkers:
                 count += 1
                 if count > beste:
                     beste = word
