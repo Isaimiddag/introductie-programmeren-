@@ -1379,6 +1379,7 @@ def select_palindromes(strs):
         if word[::-1] == word:
             lijst.append(word)
     return lijst
+print(select_palindromes(["hallo", "pap", "mam", "hoi"]))
 
 
                 
