@@ -1365,7 +1365,7 @@ def zip_strings(strs):
 def most_vowely_word(sentence):
     string = ""
     beste = ""
-    huidige = 
+    huidige = ""
     klinkers = "aeiouAEIOU"
     beste = word[0]
     for letter in word[0]:
