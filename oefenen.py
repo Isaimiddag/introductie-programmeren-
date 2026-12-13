@@ -1227,121 +1227,126 @@
 ############        oefententamen            ##########
 # Schrijf hier je code voor deel 1.
 # Als je tussentoets al gehaald hebt: dit deel NIET maken!
-def select_not_lower(strs: list[str]) -> list[object]:
-    """
-    >>> select_not_lower([])
-    [[],]
-    select_not_lower(["hallo", "Hoi"])
-    [['Hoi'],1]
-    >>> select_not_lower(["HOI", "papa", "mama"])
-    [['HOI'], 2]
-    >>> select_not_lower(["ha", "papa", "mama"])
-    [[],3]
-    """
-    gekozen = []
-    aantal_overgeslagen = 0
-    for word in strs:
-        if word.islower():
-            aantal_overgeslagen += 1
-        else: 
-            gekozen.append(word)
-    return [gekozen, aantal_overgeslagen]
-print(select_not_lower(["ha", "papa", "mama"]))
+# def select_not_lower(strs: list[str]) -> list[object]:
+#     """
+#     >>> select_not_lower([])
+#     [[],]
+#     select_not_lower(["hallo", "Hoi"])
+#     [['Hoi'],1]
+#     >>> select_not_lower(["HOI", "papa", "mama"])
+#     [['HOI'], 2]
+#     >>> select_not_lower(["ha", "papa", "mama"])
+#     [[],3]
+#     """
+#     gekozen = []
+#     aantal_overgeslagen = 0
+#     for word in strs:
+#         if word.islower():
+#             aantal_overgeslagen += 1
+#         else: 
+#             gekozen.append(word)
+#     return [gekozen, aantal_overgeslagen]
+# print(select_not_lower(["ha", "papa", "mama"]))
 
-def zip_strings(strs: list[str]) -> str:
-    """
-    >>> zip_strings(["a", "p"])
-    'ap'
-    >>> zip_strings([])
-    ''
-    >>> zip_strings(["ad", "pe", "p"])
-    'appde'
-    >>> zip_strings(["abc", "def"])
-    'adbecf'
-    """
-    string = ""
+# def zip_strings(strs: list[str]) -> str:
+#     """
+#     >>> zip_strings(["a", "p"])
+#     'ap'
+#     >>> zip_strings([])
+#     ''
+#     >>> zip_strings(["ad", "pe", "p"])
+#     'appde'
+#     >>> zip_strings(["abc", "def"])
+#     'adbecf'
+#     """
+#     string = ""
     
 
-    string = ""
-    langste = 0
+#     string = ""
+#     langste = 0
 
-    for word in strs:
-        if len(word) > langste:
-            langste = len(word)
+#     for word in strs:
+#         if len(word) > langste:
+#             langste = len(word)
 
-    for i in range(langste):
-        for word in strs:
-            if i < len(word):
-                string += word[i]
+#     for i in range(langste):
+#         for word in strs:
+#             if i < len(word):
+#                 string += word[i]
 
-    return string
+#     return string
 
-print(zip_strings(["ad", "pe", "p"]))
+# print(zip_strings(["ad", "pe", "p"]))
 
-def remove_prefix(s: str, prefix: str) -> str:
-    """
-    >>> remove_prefix("toedeloe", "toe")
-    'deloe'
-    >>> remove_prefix("hallo", "h")
-    'allo'
-    >>> remove_prefix("hoi", "")
-    'hoi'
-    >>>remove_prefix("hoi", "ho")
-    'i'
-     """
+# def remove_prefix(s: str, prefix: str) -> str:
+#     """
+#     >>> remove_prefix("toedeloe", "toe")
+#     'deloe'
+#     >>> remove_prefix("hallo", "h")
+#     'allo'
+#     >>> remove_prefix("hoi", "")
+#     'hoi'
+#     >>>remove_prefix("hoi", "ho")
+#     'i'
+#      """
  
     
-def most_vowely_word(sentence: str) -> str:
-    """
-    >>> most_vowely_word("ik ben isai")
-    'isai'
-    >>> most_vowely_word("ik ben")
-    'ben'
-    >>> most_vowely_word("")
-    ''
-    >>> most_vowely_word("halloo ik")
-    'halloo'
-    """
-    klinkers = "aeiouAEIOU"
-    huidig_woord = ""
-    beste_woord = ""
-    aantal_klinkers = 0
-    hoogste_aantal = -1
+# def most_vowely_word(sentence: str) -> str:
+#     """
+#     >>> most_vowely_word("ik ben isai")
+#     'isai'
+#     >>> most_vowely_word("ik ben")
+#     'ben'
+#     >>> most_vowely_word("")
+#     ''
+#     >>> most_vowely_word("halloo ik")
+#     'halloo'
+#     """
+#     klinkers = "aeiouAEIOU"
+#     huidig_woord = ""
+#     beste_woord = ""
+#     aantal_klinkers = 0
+#     hoogste_aantal = -1
 
-    for letter in sentence + " ":
-        if letter != " ":
-            huidig_woord += letter
+#     for letter in sentence + " ":
+#         if letter != " ":
+#             huidig_woord += letter
 
-            if letter in klinkers:
-                aantal_klinkers += 1
+#             if letter in klinkers:
+#                 aantal_klinkers += 1
 
-        else:
-            if aantal_klinkers > hoogste_aantal:
-                hoogste_aantal = aantal_klinkers
-                beste_woord = huidig_woord
+#         else:
+#             if aantal_klinkers > hoogste_aantal:
+#                 hoogste_aantal = aantal_klinkers
+#                 beste_woord = huidig_woord
 
-            huidig_woord = ""
-            aantal_klinkers = 0
+#             huidig_woord = ""
+#             aantal_klinkers = 0
 
-    return beste_woord
-print(most_vowely_word("halloo ik"))
+#     return beste_woord
+# print(most_vowely_word("halloo ik"))
                 
-def select_palindromes(srts:list[str]) -> list[str]:
-    """
-    >>> select_palindromes(["hallo", "hoi"])
-    []
-    >>> select_palindromes(["hallo", "ioi"])
-    ['ioi']
-    >>> select_palindromes(["hap", "lepel"])
-    ['lepel']
-    >>> select_palindromes(["lepel", "pap"])
-    ['lepel', 'pap']
+# def select_palindromes(srts:list[str]) -> list[str]:
+#     """
+#     >>> select_palindromes(["hallo", "hoi"])
+#     []
+#     >>> select_palindromes(["hallo", "ioi"])
+#     ['ioi']
+#     >>> select_palindromes(["hap", "lepel"])
+#     ['lepel']
+#     >>> select_palindromes(["lepel", "pap"])
+#     ['lepel', 'pap']
     
-    """
-    result = []
-    for word in srts:
-        if word == word[::-1]:
-            result.append(word)
+#     """
+#     result = []
+#     for word in srts:
+#         if word == word[::-1]:
+#             result.append(word)
         
-    return result
-print(select_palindromes(["lepel", "pa"]))
+#     return result
+# print(select_palindromes(["lepel", "pa"]))
+
+
+
+
+
