@@ -1373,7 +1373,8 @@ def most_vowely_word(sentence):
                 if count > beste:
                     beste = word
                     
-def select_palindromes()
+def select_palindromes(strs):
+    
 
 
                 
