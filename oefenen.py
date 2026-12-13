@@ -1365,9 +1365,10 @@ def zip_strings(strs):
     return string
     
 print(zip_strings(["abc", "def", "ghi"]))
+
+
 def most_vowely_word(sentence):
     klinkers = "aeiouAEIOU"
-
     beste_woord = ""
     meeste_klinkers = 0
     woord = ""
