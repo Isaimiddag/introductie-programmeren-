@@ -1380,7 +1380,7 @@ def most_vowely_word(sentence):
             if len(huidige) > len(beste):
                 beste = huidige
     return beste
-print()
+print(most_vowely_word("de groene kamer"))
 
                 
                 
