@@ -1404,13 +1404,6 @@ def zip_strings(strs):
 print(zip_strings(["abc", "def", "ghi"]))
    
    
-def words_with_vowels(words):
-    lijst = []
-    klinkers = "aeiouAEIOU"
-    for word in words:
-        for letter in word:
-            if letter in klinkers:
-                lijst.append(word)
-    return lijst
-print(words_with_vowels(["brr", "kat", "hmm"]))
+def count_equal_letters(words):
+    
                 
