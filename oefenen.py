@@ -1411,6 +1411,6 @@ def count_equal_letters(words):
             if woord[i] == woord[i+1]:
                 count += 1
     return count
-
+print()
             
                 
