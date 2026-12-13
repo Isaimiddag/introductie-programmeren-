@@ -1357,9 +1357,9 @@ def select_not_lower(strs):
     return [gekozen, aantal_overgeslagen]
 print(select_not_lower(["Roep", "maar", "HALLo"]))
 
-# def zip_strings(strs):
-#     string = ""
-#     for i in range(len(strs)):
+def zip_strings(strs):
+    string = ""
+    for i in range(len(strs)):
 #         for letter
         
 def most_vowely_word(sentence):
