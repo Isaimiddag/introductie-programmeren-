@@ -1419,5 +1419,5 @@ def double_words(sentence):
         if sentence[i] == sentence[i+1]:
             return True
 print(double_words("ik ik ga naar huis"))
-        
+
                 
