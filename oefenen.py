@@ -1424,4 +1424,5 @@ print(double_words("ik ik ga naar huis"))
 # split_by_length(words: list[str]) -> list[list[str]]
 # Voorbeeld: ['huis', 'kat', 'school', 'a'] geeft 
 # [['huis', 'school'], ['kat', 'a']]
-def split_by_length()
+def split_by_length(words: list[str]) -> list[list[str]]:
+    
