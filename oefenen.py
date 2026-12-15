@@ -1420,7 +1420,16 @@ def double_words(sentence):
             return True
 print(double_words("ik ik ga naar huis"))
 
-
+1. split_by_length - 1ptSplits words in twee lijsten: woorden met lengte 4 of meer, en de rest.split_by_length(words: list[str]) -> list[list[str]]Voorbeeld: ['huis', 'kat', 'school', 'a'] geeft [['huis', 'school'], ['kat', 'a']]Verplicht: for-loop, len, append, return [lang, kort]
+Niet gebruiken: comprehensions2. valley_positions - 2ptGeef de posities van alle "dalen". Een dal is kleiner dan links én kleiner dan rechts. Eerste en laatste getal hebben maar 1 buur, daar hoeft het alleen kleiner te zijn dan die ene buur. Een lijst met 1 getal heeft 1 dal op positie 0.valley_positions(values: list[int]) -> list[int]Voorbeeld: [5, 1, 4, 0, 3] geeft [1, 3]Verplicht: loop met index, vergelijk per getal apart met buren, append
+Niet gebruiken: slicing, comprehensions, min en dergelijke3. repeat_words - 2ptMaak een nieuwe string waarin elk woord uit s zo vaak herhaald wordt als het getal op dezelfde positie in counts. Staan er niet genoeg getallen, dan gaan de resterende woorden 1 keer. Woorden zijn gescheiden door 1 spatie, er is geen punt.repeat_words(s: str, counts: list[int]) -> strVoorbeeld: 'aap noot mies' met counts [2, 0] geeft 'aap aap'Let op: als een woord 0 keer moet, komt er ook geen spatie voor. Het resultaat heeft geen spatie aan het begin of eind.Verplicht: loop over alle tekens, bouw huidig woord op, loop om te herhalen, +=
+Niet gebruiken: split, join, _ met strings, comprehensions4. reverse_short_words - 2ptMaak een nieuwe string waarin elk woord uit sentence achterstevoren staat als het korter is dan of gelijk aan n letters. Langere woorden blijven hetzelfde.reverse_short_words(sentence: str, n: int) -> strVoorbeeld: 'dit is een lange zin.' met n 3 geeft 'tid si een lange niz.'Uitgangspunt: leeg of eindigt met een punt, verder alleen letters en spaties, woorden gescheiden door 1 spatie.
+Verplicht: loop over alle tekens, bouw woord normaal en omgekeerd op, bij spatie/punt voeg je het juiste woord toe.
+Niet gebruiken: split, join, slicing, reversed5. select_without - 2ptGeef een nieuwe lijst met alleen de woorden uit words die GEEN van de letters uit letters bevatten.select_without(words: list[str], letters: str) -> list[str]Voorbeeld: ['kaas', 'appel', 'vla'] met letters 'k' geeft ['appel', 'vla']Uitgangspunt: alleen kleine letters, letters heeft geen dubbele letters, lege letters betekent dat alle woorden voldoen.
+Verplicht: for-loop voor de lijst, daarin for-loop over letters, in om te checken, append
+Niet gebruiken: comprehensions, find, count6. count_vowels_per_word - 2ptGeef een nieuwe lijst met per woord uit s hoeveel klinkers dat woord heeft. Klinkers zijn a, e, i, o, u.count_vowels_per_word(s: str) -> list[int]Voorbeeld: 'aap noot mies' geeft [2, 2, 2]
+Lege string geeft [].Verplicht: loop over alle tekens, teller per woord, bij spatie teller toevoegen en resetten, append
+Niet gebruiken: split, count, comprehensions
 
 
 
