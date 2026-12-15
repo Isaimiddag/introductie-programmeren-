@@ -1445,7 +1445,7 @@ def valley_positions(values: list[int]) -> list[int]:
     if values[0] > values[1]:
         dalen.append((values[0]))
     if values[-1] > values[-2]:
-        dalen.append(len(values-))
+        dalen.append(len(values)-1)
     return dalen
 print(valley_positions([5, 1, 4, 0, 3]))
     
