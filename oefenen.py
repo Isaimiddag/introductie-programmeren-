@@ -1435,6 +1435,6 @@ def split_by_length(words: list[str]) -> list[list[str]]:
     return [groter_dan_4, rest]
 print(split_by_length(['huis', 'kat', 'school', 'a']))
 
-valley_positions(values: list[int]) -> list[int]
-Voorbeeld: [5, 1, 4, 0, 3] geeft [1, 3]
+# valley_positions(values: list[int]) -> list[int]
+# Voorbeeld: [5, 1, 4, 0, 3] geeft [1, 3]
 def 
