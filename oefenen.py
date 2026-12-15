@@ -1428,4 +1428,5 @@ def split_by_length(words: list[str]) -> list[list[str]]:
     groter_dan_4 = []
     rest = []
     for word in words:
-        if len(word) > a 
+        if len(word) > 4:
+            g
