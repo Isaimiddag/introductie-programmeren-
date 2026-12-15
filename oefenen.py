@@ -1440,4 +1440,4 @@ print(split_by_length(['huis', 'kat', 'school', 'a']))
 def valley_positions(values: list[int]) -> list[int]:
     dalen = []
     for i in range(1, len(values), -1):
-        if values[i] > v
+        if values[i] > values[i+1] and values[i] > values[i]
