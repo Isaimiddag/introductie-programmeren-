@@ -1458,3 +1458,4 @@ print(valley_positions([5, 1, 4, 0, 3]))
 #         deze opdracht snap ik niet
 # print(repeat_words('aap noot mies', [2, 0]))
 
+reverse_short_words(sentence: str, n: int) -> strVoorbeeld: 'dit is een lange zin.' met n 3 geeft 'tid si een lange niz.'
