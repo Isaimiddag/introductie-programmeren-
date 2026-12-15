@@ -1439,7 +1439,7 @@ print(split_by_length(['huis', 'kat', 'school', 'a']))
 # Voorbeeld: [5, 1, 4, 0, 3] geeft [1, 3]
 def valley_positions(values: list[int]) -> list[int]:
     dalen = []
-    for i in range(1, len(values), -1):
+    for i in range(len(values), -1):
         if values[i] > values[i+1] and values[i] > values[i-1]:
             dalen.append(i)
     if values[0] > values[1]:
