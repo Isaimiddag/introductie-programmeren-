@@ -1461,9 +1461,9 @@ print(valley_positions([5, 1, 4, 0, 3]))
 # reverse_short_words(sentence: str, n: int) -> str
 # Voorbeeld: 'dit is een lange zin.' met n 3 geeft 'tid si een lange niz.'
 def reverse_short_words(sentence: str, n: int) -> str:
-    for word in sentence:
+    for letter in sentence:
         if word != " " or word != ".":
-            c 
+             
             if count < n:
                 word[::-1]
         else:
