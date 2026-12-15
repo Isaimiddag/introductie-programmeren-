@@ -1432,4 +1432,4 @@ def split_by_length(words: list[str]) -> list[list[str]]:
             groter_dan_4.append(word)
         else:
             rest.append(word)
-    
+    return [groter_dan_4, re]
