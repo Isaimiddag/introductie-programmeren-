@@ -1433,4 +1433,4 @@ def split_by_length(words: list[str]) -> list[list[str]]:
         else:
             rest.append(word)
     return [groter_dan_4, rest]
-print()
+print(split_by_length())
