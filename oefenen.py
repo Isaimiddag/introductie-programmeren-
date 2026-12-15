@@ -1452,4 +1452,5 @@ print(valley_positions([5, 1, 4, 0, 3]))
 # repeat_words(s: str, counts: list[int]) -> str
 # Voorbeeld: 'aap noot mies' met counts [2, 0] geeft 'aap aap'
     
-def repeat_words(s: str, counts: list[int]) -> str
+def repeat_words(s: str, counts: list[int]) -> str:
+    
