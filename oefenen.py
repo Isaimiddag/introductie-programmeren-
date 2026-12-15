@@ -1456,6 +1456,4 @@ def repeat_words(s: str, counts: list[int]) -> str:
     result = ""
     for i in range(len(s)):
         deze opdracht snap ik niet
-
-
 print(repeat_words('aap noot mies', [2, 0]))
