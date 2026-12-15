@@ -1470,4 +1470,4 @@ def reverse_short_words(sentence: str, n: int) -> str:
         else:
             result += letter
     return result
-print(reverse_short_words('dit is een lange zin.'))
+print(reverse_short_words('dit is een lange zin.') )
