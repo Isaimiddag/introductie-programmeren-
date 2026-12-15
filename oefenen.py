@@ -1483,5 +1483,5 @@ def select_without(words: list[str], letters: str) -> list[str]
     lijst = []
     for char in words:
         if char not in letters:
-            
+            lijst.append()
             
