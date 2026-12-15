@@ -1463,7 +1463,7 @@ print(valley_positions([5, 1, 4, 0, 3]))
 def reverse_short_words(sentence: str, n: int) -> str:
     for letter in sentence:
         if letter != " " or letter != ".":
-             
+            huidig_woord += letter
             if count < n:
                 word[::-1]
         else:
