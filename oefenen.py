@@ -1465,4 +1465,4 @@ def reverse_short_words(sentence: str, n: int) -> str:
         if word != " " or word != ".":
             count +=1 
             if count < n:
-                w
+                word[]
