@@ -1488,7 +1488,7 @@ def select_without(words: list[str], letters: str) -> list[str]:
                 bevat_letter = True
         if not bevat_letter:
             lijst.append(word)
-            lijst.append(word)
+          
     return lijst
 print(select_without(['kaas', 'appel', 'vla'], "k"))
             
