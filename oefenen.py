@@ -1485,6 +1485,6 @@ def select_without(words: list[str], letters: str) -> list[str]
         if word not in letters:
             lijst.append(word)
     return lijst
-print(select_without())
+print(select_without(['kaas', 'appel', 'vla'], "k"))
             
             
