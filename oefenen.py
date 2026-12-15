@@ -1464,6 +1464,8 @@ def reverse_short_words(sentence: str, n: int) -> str:
     result = ""
     for word in sentence:
         huidig_woord = ""
+        for letter in word:
+            if letter 
         if len(word) < n:
             result += word[::-1]
         else:
