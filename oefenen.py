@@ -1454,4 +1454,5 @@ print(valley_positions([5, 1, 4, 0, 3]))
     
 def repeat_words(s: str, counts: list[int]) -> str:
     string = ""
-    for i in range(len(s))
+    for i in range(len(s)):
+        
