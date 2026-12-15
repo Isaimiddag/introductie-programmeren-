@@ -1427,3 +1427,4 @@ print(double_words("ik ik ga naar huis"))
 def split_by_length(words: list[str]) -> list[list[str]]:
     for word in words:
         count = 0
+        
