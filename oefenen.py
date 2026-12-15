@@ -1467,6 +1467,6 @@ def reverse_short_words(sentence: str, n: int) -> str:
         if len(word) < n:
             result += word[::-1]
         else:
-        result += huidig_woord
+        result += word
     return result
 print(reverse_short_words(('dit is een lange zin.'),3))
