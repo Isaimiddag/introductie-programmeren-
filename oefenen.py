@@ -1482,7 +1482,7 @@ print(reverse_short_words(('dit is een lange zin.'), 3))
 def select_without(words: list[str], letters: str) -> list[str]:
     lijst = []
     for word in words:
-        if letter not in letters:
+        if word not in letters:
             lijst.append(word)
     return lijst
 print(select_without(['kaas', 'appel', 'vla'], "k"))
