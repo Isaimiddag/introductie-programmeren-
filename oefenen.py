@@ -1437,4 +1437,5 @@ print(split_by_length(['huis', 'kat', 'school', 'a']))
 
 # valley_positions(values: list[int]) -> list[int]
 # Voorbeeld: [5, 1, 4, 0, 3] geeft [1, 3]
-def 
+def valley_positions(values: list[int]) -> list[int]:
+    
