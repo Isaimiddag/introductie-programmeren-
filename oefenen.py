@@ -1449,5 +1449,5 @@ def valley_positions(values: list[int]) -> list[int]:
     return dalen
 print(valley_positions([5, 1, 4, 0, 3]))
 
-
+repeat_words(s: str, counts: list[int]) -> strVoorbeeld: 'aap noot mies' met counts [2, 0] geeft 'aap aap'
     
