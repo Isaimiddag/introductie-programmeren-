@@ -1466,3 +1466,4 @@ def reverse_short_words(sentence: str, n: int) -> str:
             count +=1 
             if count < n:
                 word[::-1]
+                
