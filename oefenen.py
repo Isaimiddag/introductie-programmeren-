@@ -1420,3 +1420,4 @@ def double_words(sentence):
             return True
 print(double_words("ik ik ga naar huis"))
 
+#1
