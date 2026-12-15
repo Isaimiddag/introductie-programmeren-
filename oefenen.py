@@ -1420,5 +1420,6 @@ def double_words(sentence):
             return True
 print(double_words("ik ik ga naar huis"))
 
-Splits words in twee lijsten: woorden met lengte 4 of meer, en de rest.split_by_length(words: list[str]) -> list[list[str]]Voorbeeld: ['huis', 'kat', 'school', 'a'] geeft [['huis', 'school'], ['kat', 'a']]Verplicht: for-loop, len, append, return [lang, kort]
+Splits words in twee lijsten: 
+woorden met lengte 4 of meer, en de rest.split_by_length(words: list[str]) -> list[list[str]]Voorbeeld: ['huis', 'kat', 'school', 'a'] geeft [['huis', 'school'], ['kat', 'a']]Verplicht: for-loop, len, append, return [lang, kort]
 Niet gebruiken: comprehensions
