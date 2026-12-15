@@ -1477,4 +1477,3 @@ def reverse_short_words(sentence: str, n: int) -> str:
     return result
 print(reverse_short_words(('dit is een lange zin.'), 3))
 
-
