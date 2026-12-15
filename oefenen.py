@@ -1480,3 +1480,4 @@ print(reverse_short_words(('dit is een lange zin.'), 3))
 # select_without(words: list[str], letters: str) -> list[str]
 # Voorbeeld: ['kaas', 'appel', 'vla'] met letters 'k' geeft ['appel', 'vla']
 def select_without(words: list[str], letters: str) -> list[str]
+    
