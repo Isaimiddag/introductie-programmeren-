@@ -1677,7 +1677,7 @@ print(select_unique_words(["appel", "fiets", "kat", "maan"]))
 
             
 def most_vowely_word(sentence):
-    huidige = ""
+ 
 
             
      
