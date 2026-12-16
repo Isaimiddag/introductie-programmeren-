@@ -1705,7 +1705,7 @@ def switch_case(s):
         if letter.isupper():
             string+= letter.lower()
         else:
-            
+            let
             
             
             
