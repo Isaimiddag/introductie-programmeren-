@@ -1619,10 +1619,8 @@ def alternate_strings(s1: str, s2: str) -> str:
 
     for i in range(len(s1)):
         string += s1[i]
-
         if i < len(s2):
             string += s2[i]
-
     for i in range(len(s1), len(s2)):
         string += s2[i]
 
