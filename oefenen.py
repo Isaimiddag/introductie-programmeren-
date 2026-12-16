@@ -1585,7 +1585,7 @@
 def split_by_digit(words: list[str]) -> list[list[str]]:
     lijst= []
     lijst2= []
-    for 
+    for char in words
 
      
             
