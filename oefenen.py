@@ -1541,7 +1541,8 @@ print(remove_duplicates("HAAAAllOo"))
 
 def first_letter(text):
     string = ""
-    for i in range(len(text))
+    for i in range(len(text)):
+        
 
             
             
