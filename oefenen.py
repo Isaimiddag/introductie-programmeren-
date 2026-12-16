@@ -1723,7 +1723,8 @@ def namen(s):
     lijst = []
     for woord in s:
         for i in range(len(woord)):
-            if woord[0]
+            if woord[0].isupper():
+                lijst.append(woord)
         
             
             
