@@ -1717,8 +1717,7 @@ def remove_numbers(s):
             lijst.append(char)
     return lijst
 
-print(remove_numbers(['1. these', '2. stories', '3. wear', 
-'4. scars', '5. stretchmarks', '6. wrinkles']))
+print(remove_numbers(['1. these', '2. stories', '3. wear']))
             
             
             
