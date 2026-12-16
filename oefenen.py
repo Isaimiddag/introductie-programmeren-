@@ -1568,13 +1568,20 @@ def longest_word(text):
     langste_woord = ""
     beste_tot_nu = 0
     huidig_woord = ""
-    for word in text:
-        if word == " " or word == ".":
-            huidig_woord += word
+
+    for letter in text:
+        if letter != " " and letter != ".":
+            huidig_woord += letter
+        else:
             if len(huidig_woord) > beste_tot_nu:
                 langste_woord = huidig_woord
-                beste_tot_nu = len(langste_woord)
-        huidig_woord = ""
+                beste_tot_nu = len(huidig_woord)
+
+            huidig_woord = ""
+
+    if len(huidig_woord) > beste_tot_nu:
+        langste_woord = huidig_woord
+
     return langste_woord
 print(longest_word("Hallo ik ben isaiiaidiia"))
                 
