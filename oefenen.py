@@ -1637,7 +1637,7 @@ def select_unique_words(words: list[str]) -> list[str]:
                 word += letter
                 lijst.append(word)
     return lijst
-print()  
+print(select_unique_words(["appel", "fiets", "kat", "maan"]))  
                 
             
             
