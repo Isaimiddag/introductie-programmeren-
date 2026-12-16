@@ -1569,6 +1569,7 @@ def longest_word(text):
     huidig_woord = ""
     for word in text:
         
+        
 
 
      
