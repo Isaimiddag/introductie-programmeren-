@@ -1709,7 +1709,7 @@ def switch_case(s):
     return string
 print(switch_case("HallO Ik ben ISAI!!!"))
 
-def remove
+def remove_numbers
 
 remove_numbers(['l. these', '2. stories', '3. wear', '4. scars', '5. stretchmarks', '6. wrinkles'])
             
