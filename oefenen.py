@@ -1633,6 +1633,7 @@ def select_unique_words(words: list[str]) -> list[str]:
     word = ""
     for word in words:
         for letter in word:
+            word += letter
             if letter not in word:
                 word += letter
                 lijst.append(word)
