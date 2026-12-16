@@ -1739,7 +1739,7 @@ print(replace_specials('hello, world!'))
 
 def volgorde(lst):
     for i in range(len(lst)):
-        if lst[i]
+        if lst[i] 
 print(volgorde( [1, 5, 4, 4, 1])) 
 
             
