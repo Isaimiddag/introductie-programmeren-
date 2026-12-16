@@ -1564,7 +1564,8 @@ def reverse_words(text: str) -> str:
 print(reverse_words("hallo wereld"))
 
 
-def longest_word(text)     
+def longest_word(text):
+    
 
 
      
