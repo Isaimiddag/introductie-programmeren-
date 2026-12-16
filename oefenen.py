@@ -1711,7 +1711,8 @@ print(switch_case("HallO Ik ben ISAI!!!"))
 
 def remove_numbers(numbers):
     for char in numbers:
-        if char.isalp
+        if char.isalpa():
+            
 
 remove_numbers(['1. these', '2. stories', '3. wear', 
 '4. scars', '5. stretchmarks', '6. wrinkles'])
