@@ -1616,6 +1616,7 @@ def rotate_long_words(sentence: str, n: int) -> str:
     string = ""
     huidig_woord = ""
     count = 0
+    eerste_letter = ""
     for letter in sentence:
         if letter != " ":
             huidig_woord += letter
