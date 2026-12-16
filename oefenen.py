@@ -1499,87 +1499,87 @@
 # Heb ik een lijst, string of teller nodig?
 # Kan ik het voorbeeld handmatig uitvoeren?
 # Kan ik het algoritme eerst in gewone Nederlandse zinnen opschrijven?      
-def count_words_with_letter(words, letter):
+# def count_words_with_letter(words, letter):
     
-    lijst = []
-    for word in words:
-        for char in word:
-            if char == letter and word not in lijst:
-                lijst.append(word)
-    count = len(lijst)
+#     lijst = []
+#     for word in words:
+#         for char in word:
+#             if char == letter and word not in lijst:
+#                 lijst.append(word)
+#     count = len(lijst)
                 
-    return count
-print(count_words_with_letter(["kaas", "appel", "vla"], "a"))
+#     return count
+# print(count_words_with_letter(["kaas", "appel", "vla"], "a"))
 
-def long_words(words: list[str], n: int) -> list[str]:
-    lijst = []
-    for word in words:
-        count = 0
-        for letter in word:
-            count += 1
-            if count >= n and word not in lijst:
-                lijst.append(word)
-    return lijst
-print(long_words(["kaas", "ei", "appel", "vis", "isai"], 4))
+# def long_words(words: list[str], n: int) -> list[str]:
+#     lijst = []
+#     for word in words:
+#         count = 0
+#         for letter in word:
+#             count += 1
+#             if count >= n and word not in lijst:
+#                 lijst.append(word)
+#     return lijst
+# print(long_words(["kaas", "ei", "appel", "vis", "isai"], 4))
             
-def count_vowels(text: str) -> int:
-    count = 0
-    klinkers = "aeiouAEIOU"
-    for letter in text:
-        if letter in klinkers:
-            count += 1
-    return count
-print(count_vowels("Hallo ik ben isai"))
+# def count_vowels(text: str) -> int:
+#     count = 0
+#     klinkers = "aeiouAEIOU"
+#     for letter in text:
+#         if letter in klinkers:
+#             count += 1
+#     return count
+# print(count_vowels("Hallo ik ben isai"))
     
-def remove_duplicates(text: str) -> str:
-    string = ""
-    for i in range(len(text) -1):
-        if text[i] != text[i +1 ]:
-            string += text[i]
-    return string
-print(remove_duplicates("HAAAAllOo"))
+# def remove_duplicates(text: str) -> str:
+#     string = ""
+#     for i in range(len(text) -1):
+#         if text[i] != text[i +1 ]:
+#             string += text[i]
+#     return string
+# print(remove_duplicates("HAAAAllOo"))
 
-def first_letter(text):
-    string = ""
-    string += text[0]
-    for i in range(len(text)):
-        if text[i] == " ":
-            string += text[i+1]
-    return string
-print(first_letter("kunstmatige intelligentie universiteit"))
-
-
-def reverse_words(text: str) -> str:
-    string = ""
-    woord = ""
-    for letter in text:
-        if letter == " " or letter == ".":
-            string += woord[::-1]
-            string += letter
-            woord = ""
-        else: 
-            woord += letter
-    string += woord[::-1]
-    return string
-print(reverse_words("hallo wereld"))
+# def first_letter(text):
+#     string = ""
+#     string += text[0]
+#     for i in range(len(text)):
+#         if text[i] == " ":
+#             string += text[i+1]
+#     return string
+# print(first_letter("kunstmatige intelligentie universiteit"))
 
 
-def longest_word(text):
-    langste_woord = ""
-    beste_tot_nu = 0
-    huidig_woord = ""
-    for letter in text:
-        if letter != " ":
-            huidig_woord += letter
-        else:
-            if len(huidig_woord) > beste_tot_nu:
-                langste_woord = huidig_woord
-                beste_tot_nu = len(langste_woord)
-            huidig_woord = ""
-    if len(huidig_woord) > beste_tot_nu:
-        langste_woord = huidig_woord
-    return langste_woord
-print(longest_word("Hallo ik ben voetbal"))
+# def reverse_words(text: str) -> str:
+#     string = ""
+#     woord = ""
+#     for letter in text:
+#         if letter == " " or letter == ".":
+#             string += woord[::-1]
+#             string += letter
+#             woord = ""
+#         else: 
+#             woord += letter
+#     string += woord[::-1]
+#     return string
+# print(reverse_words("hallo wereld"))
+
+
+# def longest_word(text):
+#     langste_woord = ""
+#     beste_tot_nu = 0
+#     huidig_woord = ""
+#     for letter in text:
+#         if letter != " ":
+#             huidig_woord += letter
+#         else:
+#             if len(huidig_woord) > beste_tot_nu:
+#                 langste_woord = huidig_woord
+#                 beste_tot_nu = len(langste_woord)
+#             huidig_woord = ""
+#     if len(huidig_woord) > beste_tot_nu:
+#         langste_woord = huidig_woord
+#     return langste_woord
+# print(longest_word("Hallo ik ben voetbal"))
                 
             
         
