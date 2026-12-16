@@ -1593,7 +1593,8 @@ def split_by_digit(words: list[str]) -> list[list[str]]:
     return [lijst1, lijst2]
 print(split_by_digit(["Hallio1", "hallo", "123", "poep"]))
 
-def 
+def record_positions(values: list[int]) -> list[int]:
+    
 
      
             
