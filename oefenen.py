@@ -1595,7 +1595,7 @@ print(split_by_digit(["Hallio1", "hallo", "123", "poep"]))
 
 def record_positions(values: list[int]) -> list[int]:
     toppen = []
-    for i in values:
+    for i in range(len(values:
 
      
             
