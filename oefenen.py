@@ -1737,9 +1737,8 @@ def replace_specials(s):
     return string
 print(replace_specials('hello, world!'))
 
->>> volgorde( [1, 5, 4, 4, 1]) 
-[1, 5] 
->» volgord
+print(volgorde( [1, 5, 4, 4, 1]) 
+
             
             
             
