@@ -1675,7 +1675,8 @@ def select_unique_words(words: list[str]) -> list[str]:
 
 print(select_unique_words(["appel", "fiets", "kat", "maan"]))
 
-def most_vowely_word(sentence): best_word = "" best_count = -1 current_word = ""
+def most_vowely_word(sentence): 
+    best_word = "" best_count = -1 current_word = ""
 
 for char in sentence + " ":
     if char != " ":
