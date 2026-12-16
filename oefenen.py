@@ -1694,7 +1694,7 @@ def most_vowely_word(sentence):
                 best_count = count
                 best_word = current_word
 
-        current_word = ""
+            current_word = ""
 
     return best_word
 print(most_vowely_word("de groene fie"))
