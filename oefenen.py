@@ -1510,7 +1510,8 @@ def count_words_with_letter(words, letter):
                 
     return count
     
-def 
+def long_words(words: list[str], n: int) -> list[str]:
+    
     
     
 
