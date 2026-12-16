@@ -1727,7 +1727,9 @@ def namen(s):
     return lijst 
 print(namen(['Felix', 'rubric', 'Mo', 'Kim', 'Felicity', 'onder', 'kind', 'Ferdinand']) 
 )
-        
+      
+>>> replace_specials('hello, world!') 
+'hello_world_'  
             
             
             
