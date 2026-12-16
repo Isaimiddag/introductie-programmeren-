@@ -1509,7 +1509,8 @@ def count_words_with_letter(words, letter):
     count = len(lijst)
                 
     return count
-    
+print(count_words_with_letter(["kaas", "appel", "vla"], "a"))
+
 def long_words(words: list[str], n: int) -> list[str]:
     lijst = []
     for word in words:
