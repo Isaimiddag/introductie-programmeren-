@@ -1537,7 +1537,7 @@ def remove_duplicates(text: str) -> str:
         if text[i] != text[i +1 ]:
             string += text[i]
     return string
-print()
+print(remove_duplicates("HAAAAllOo))
 
             
             
