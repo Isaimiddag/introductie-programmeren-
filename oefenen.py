@@ -1723,6 +1723,7 @@ def namen(s):
     lijst = []
     for woord in s:
         for i in range(len(woord)):
+            ifwoord
         
             
             
