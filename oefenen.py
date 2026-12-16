@@ -1731,6 +1731,7 @@ def replace_specials(s):
     string = ""
     for char in s:
         if char.isalpha() or char.isdigit():
+            string
             char = "_" 
             string += char
     return string
