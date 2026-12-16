@@ -1678,13 +1678,7 @@ print(select_unique_words(["appel", "fiets", "kat", "maan"]))
             
 def most_vowely_word(sentence):
     huidige = ""
-    beste = ""
-    aantal = 0
-    klinkers = "aeiouAEIOU"
-    for letter in sentence:
-        if letter != ""
-            if letter in klinkers:
-                aantal += 1
+
             
      
             
