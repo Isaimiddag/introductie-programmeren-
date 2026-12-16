@@ -1709,6 +1709,7 @@ def switch_case(s):
     return string
 print(switch_case("HallO Ik ben ISAI!!!"))
 
+def
             
             
             
