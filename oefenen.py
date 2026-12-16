@@ -1724,7 +1724,9 @@ def namen(s):
     for woord in s:
         for i in range(len(woord)):
             if woord[0].isupper():
-                lijst.append(woord)
+                lijst.append(woord.lower())
+    return lijst 
+
         
             
             
