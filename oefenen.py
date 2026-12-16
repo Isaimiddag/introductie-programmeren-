@@ -1730,7 +1730,8 @@ print(namen(['Felix', 'rubric', 'Mo', 'Kim', 'Felicity', 'onder', 'kind', 'Ferdi
 def replace_specials(s)
     string = ""
     for char in s:
-        if char != char.isalpha() and char != 
+        if char != char.isalpha() and char != char.isdigit():
+            char ==
 print(replace_specials('hello, world!'))
 
             
