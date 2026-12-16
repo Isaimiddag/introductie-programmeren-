@@ -1526,10 +1526,7 @@ def count_vowels(text: str) -> int:
     count = 0
     klinkers = "aeiouAEIOU"
     for letter in text:
-        if letter != " " and letter != ".":
-            woord += letter
-            for char in woord:
-                if char in klinkers:
+        if char in klinkers:
                     count += 1
     return count
 print(count_vowels("Hallo ik ben isai"))
