@@ -1562,7 +1562,7 @@ def reverse_words(text: str) -> str:
     string += woord[::-1]
     return string
 print(reverse_words("hallo wereld"))
-len(kunstmatige)
+print(len(kunstmatige"))
 
 
      
