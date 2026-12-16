@@ -1571,6 +1571,7 @@ def longest_word(text):
         beste_tot_nu = 0
         if word != " ":
             huidig_woord += word
+            if len(huidig_woord)
             
         
 
