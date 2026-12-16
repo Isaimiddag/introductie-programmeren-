@@ -1579,7 +1579,7 @@ def longest_word(text):
     if len(huidig_woord) > beste_tot_nu:
         langste_woord = huidig_woord
     return langste_woord
-print(longest_word("Hallo ik ben isaiiaidiia"))
+print(longest_word("Hallo ik ben isidiia"))
                 
             
         
