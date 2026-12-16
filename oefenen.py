@@ -1627,21 +1627,7 @@ def alternate_strings(s1: str, s2: str) -> str:
     return string
 print(alternate_strings("abcd", "xy"))
 
-def rotate_long_words(sentence: str, n: int) -> str:
-    string = ""
-    huidig_woord = ""
-    eerste_letter = ""
-    for letter in sentence:
-        if letter != " ":
-            huidig_woord += letter
-            eerste_letter = letter[0]
-            if len(huidig_woord) > n:
-                huidig_woord = huidig_woord[::-1-1]
-                string += huidig_woord
-            else:
-                string += huidig_woord
-    return string
-print(rotate_long_words("appel peer banaan.", 4))
+
 
 def select_unique_words(words: list[str]) -> list[str]:
     lijst = []
