@@ -1728,14 +1728,9 @@ def namen(s):
 print(namen(['Felix', 'rubric', 'Mo', 'Kim', 'Felicity', 'onder', 'kind', 'Ferdinand']) 
 )
 def replace_specials
-print(replace_specials('hello, world!') 
-'hello_world_'  
-            
-            
-            
-            
-            
-            
+
+print(replace_specials('hello, world!'))
+
             
             
             
