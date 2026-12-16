@@ -1611,7 +1611,6 @@ def record_positions(values: list[int]) -> list[int]:
             grootste = values[i]
     return posities
 
-
 print(record_positions([4, 7, 5, 6, 8]))
 
 def alternate_strings(s1: str, s2: str) -> str:
