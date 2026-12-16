@@ -1569,7 +1569,7 @@ def longest_word(text: str) -> str:
     for word in text:
         if word == " " or word == ".":
             woord += woord
-            if woord
+            if len(woord
 
 
      
