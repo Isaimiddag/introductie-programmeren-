@@ -1588,7 +1588,7 @@ def split_by_digit(words: list[str]) -> list[list[str]]:
     for word in words:
         for char in word:
             if char.isalpha():
-                
+                lijst1.append(word)
 
      
             
