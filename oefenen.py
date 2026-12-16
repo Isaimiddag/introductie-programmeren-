@@ -1506,7 +1506,7 @@ def count_words_with_letter(words, letter):
             if char == letter and word not in lijst:
                 count +=1
                 
-    return lijst
+    return count
     
     
 
