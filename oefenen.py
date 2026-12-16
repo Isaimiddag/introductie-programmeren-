@@ -1630,6 +1630,7 @@ print(rotate_long_words("appel peer banaan.", 4))
 
 def select_unique_words(words: list[str]) -> list[str]:
     lijst = []
+    word = ""
     for word in words:
         for letter in word:
             
