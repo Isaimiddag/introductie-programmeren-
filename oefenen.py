@@ -1727,7 +1727,7 @@ def namen(s):
     return lijst 
 print(namen(['Felix', 'rubric', 'Mo', 'Kim', 'Felicity', 'onder', 'kind', 'Ferdinand']) 
 )
-def replace_specials
+def replace_specials(s)
     string = ""
     for char in string
 print(replace_specials('hello, world!'))
