@@ -1629,6 +1629,7 @@ def rotate_long_words(sentence: str, n: int) -> str:
 print(rotate_long_words("appel peer banaan.", 4))
 
 def select_unique_words(words: list[str]) -> list[str]:
+    lijst = []
     
                 
             
