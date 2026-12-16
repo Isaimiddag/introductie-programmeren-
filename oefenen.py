@@ -1719,7 +1719,7 @@ def remove_numbers(s):
 
 print(remove_numbers(['1. these', '2. stories', '3. wear']))
             
-def namen()        
+def namen(s)        
             
             
             
