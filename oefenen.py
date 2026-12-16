@@ -1575,7 +1575,7 @@ def longest_word(text):
                 langste_woord = huidig_woord
                 huidig_woord = ""
     return langste_woord
-print()
+print(longest_word("Hallo ik ben ))
                 
             
         
