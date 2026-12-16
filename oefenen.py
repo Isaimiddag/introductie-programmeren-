@@ -1728,7 +1728,8 @@ def namen(s):
 print(namen(['Felix', 'rubric', 'Mo', 'Kim', 'Felicity', 'onder', 'kind', 'Ferdinand']) 
 )
 def replace_specials
-
+    string = ""
+    for 
 print(replace_specials('hello, world!'))
 
             
