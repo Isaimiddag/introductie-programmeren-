@@ -1545,6 +1545,7 @@ def first_letter(text):
     for i in range(len(text)):
         if text[i] == " ":
             string += text[i+1]
+    return string
     
             
             
