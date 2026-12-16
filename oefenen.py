@@ -1557,7 +1557,7 @@ def reverse_words(text: str) -> str:
             string += woord[::-1]
             woord = ""
     return string
-print(reverse_words())
+print(reverse_words("hallo wereld"))
     
             
             
