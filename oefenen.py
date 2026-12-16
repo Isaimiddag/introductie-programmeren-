@@ -1709,7 +1709,7 @@ def switch_case(s):
     return string
 print(switch_case("HallO Ik ben ISAI!!!"))
 
-def remove_numbers(numbers):
+def remove_numbers(s):
     lijst = []
     alfabet = "abcdefghijklmnopqrstuvwxyz"
     for c in numbers:
