@@ -1547,8 +1547,6 @@ def first_letter(text):
             string += text[i+1]
     return string
 print(first_letter("kunstmatige intelligentie universiteit"))
-
-c
     woord = ""
     for letter in text:
         woord += letter
