@@ -1546,7 +1546,7 @@ def first_letter(text):
         if text[i] == " ":
             string += text[i+1]
     return string
-print(first_letter())
+print(first_letter("kunstmatige intelligentie universiteit"))
     
             
             
