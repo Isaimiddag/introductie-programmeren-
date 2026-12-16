@@ -1596,17 +1596,21 @@ def split_by_digit(words: list[str]) -> list[list[str]]:
 
 print(split_by_digit(["Hallo1", "hallo", "123", "poep", ""]))
 
+
 def record_positions(values: list[int]) -> list[int]:
-    toppen = []
-    if values[0] > values[1]:
-        toppen.append(0)
-    for i in range(1,len(values)-1):
-        if values[i] > values[i-1] and values[i] > values[i+1]:
-            toppen.append(i)
-    if values[-1] > values[-2]:
-        toppen.append(len(values) -1)
-    return toppen
-print(record_positions([4, 2, 7, 5, 9, 3]))
+    posities = []
+    if len(values) == 0:
+        return posities
+    grootste = values[0]
+    posities.append(0)
+    for i in range(1, len(values)):
+        if values[i] > grootste:
+            posities.append(i)
+            grootste = values[i]
+    return posities
+
+
+print(record_positions([4, 7, 5, 6, 8]))
 
 def alternate_strings(s1: str, s2: str) -> str:
     string = ""
