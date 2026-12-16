@@ -1528,7 +1528,7 @@ def count_vowels(text: str) -> int:
     for letter in text:
         if letter != " " and letter != ".":
             woord += letter
-            if 
+            for 
     
     
 
