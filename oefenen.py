@@ -1599,8 +1599,10 @@ print(split_by_digit(["Hallo1", "hallo", "123", "poep", ""]))
 
 def record_positions(values: list[int]) -> list[int]:
     posities = []
+    
     if len(values) == 0:
         return posities
+        
     grootste = values[0]
     posities.append(0)
     for i in range(1, len(values)):
