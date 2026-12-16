@@ -1499,7 +1499,7 @@ print(select_without(['kaas', 'appel', 'vla'], "k"))
 # Heb ik een lijst, string of teller nodig?
 # Kan ik het voorbeeld handmatig uitvoeren?
 # Kan ik het algoritme eerst in gewone Nederlandse zinnen opschrijven?      
-            
+def 
             
             
             
