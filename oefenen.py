@@ -1586,7 +1586,7 @@ def split_by_digit(words: list[str]) -> list[list[str]]:
     lijst1 = []
     lijst2= []
     for word in words:
-            if word.isdigit(-1):
+            if word.isdigit():
                 lijst1.append(word)
             else:
                 lijst2.append(word)
