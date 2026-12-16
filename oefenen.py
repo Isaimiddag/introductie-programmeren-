@@ -1605,7 +1605,7 @@ def record_positions(values: list[int]) -> list[int]:
     return toppen
 print(record_positions([4, 2, 7, 5, 9, 3]))
 
-def 
+ 
      
             
             
