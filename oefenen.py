@@ -1539,7 +1539,8 @@ def remove_duplicates(text: str) -> str:
     return string
 print(remove_duplicates("HAAAAllOo"))
 
-def 
+def first_letter(text):
+    
 
             
             
