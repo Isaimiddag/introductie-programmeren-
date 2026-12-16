@@ -1597,7 +1597,8 @@ def record_positions(values: list[int]) -> list[int]:
     toppen = []
     for i in range(len(values)):
         if values[i] > values[i-1] and values[i] > values[i+1]:
-            toppen.append(values[i]
+            toppen.append(values[i])
+    if values
 
      
             
