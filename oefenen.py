@@ -1555,7 +1555,7 @@ def reverse_words(text: str) -> str:
         woord += letter
         if letter == " " or ".":
             string += woord[::-1]
-    woord = ""
+    
     return string
 print(reverse_words("hallo wereld"))
     
