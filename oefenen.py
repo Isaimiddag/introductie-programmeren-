@@ -1532,6 +1532,7 @@ def count_vowels(text: str) -> int:
                 if char in klinkers:
                     count +=1
     return count
+print
     
     
 
