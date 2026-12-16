@@ -1602,6 +1602,8 @@ def record_positions(values: list[int]) -> list[int]:
         toppen.append(0)
     if values[-1] > values[-2]:
         toppen.append(range(len(values) -1))
+    return toppen
+print(record-positions)
 
      
             
