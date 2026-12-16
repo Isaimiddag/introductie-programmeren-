@@ -1614,6 +1614,21 @@ def record_positions(values: list[int]) -> list[int]:
 print(record_positions([4, 7, 5, 6, 8]))
 
 
+def alternate_strings(s1: str, s2: str) -> str:
+    string = ""
+
+    for i in range(len(s1)):
+        string += s1[i]
+
+        if i < len(s2):
+            string += s2[i]
+
+    for i in range(len(s1), len(s2)):
+        string += s2[i]
+
+    return string
+print(alternate_strings("abcd", "xy"))
+print(alternate_strings("ab", "12345")
 
 def rotate_long_words(sentence: str, n: int) -> str:
     string = ""
