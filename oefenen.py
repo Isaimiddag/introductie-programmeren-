@@ -1553,7 +1553,6 @@ def reverse_words(text: str) -> str:
     string = ""
     woord = ""
     for letter in text:
-        woord += letter
         if letter == " " or letter == ".":
             string += woord[::-1]
             woord = ""
