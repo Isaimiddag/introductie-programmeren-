@@ -1635,7 +1635,6 @@ def select_unique_words(words: list[str]) -> list[str]:
         for letter in word:
             word += letter
             if letter not in word:
-                word += letter
                 lijst.append(word)
     return lijst
 print(select_unique_words(["appel", "fiets", "kat", "maan"]))  
