@@ -1738,7 +1738,7 @@ def replace_specials(s):
 print(replace_specials('hello, world!'))
 
 def volgorde(lst):
-    for nummer in lst:
+    for i in lst:
         if 
 print(volgorde( [1, 5, 4, 4, 1])) 
 
