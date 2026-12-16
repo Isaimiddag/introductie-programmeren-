@@ -1738,6 +1738,7 @@ def replace_specials(s):
 print(replace_specials('hello, world!'))
 
 def volgorde(lst):
+    lijst = []
     for i in range(len(lst)):
         if lst[i] > lst[i-1]:
             lijst.append(lst[i])
