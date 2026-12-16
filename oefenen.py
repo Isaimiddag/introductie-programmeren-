@@ -1682,8 +1682,9 @@ def most_vowely_word(sentence):
     aantal = 0
     klinkers = "aeiouAEIOU"
     for words in sentence:
+        
         if letter in klinkers:
-            
+            aantal += 1
             
      
             
