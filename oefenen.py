@@ -1620,6 +1620,7 @@ def rotate_long_words(sentence: str, n: int) -> str:
     for letter in sentence:
         if letter != " ":
             huidig_woord += letter
+            eerste_letter = 
             if len(huidig_woord) > n:
                 
             
