@@ -1552,9 +1552,8 @@ def reverse_words(text: str) -> str:
     string = ""
     for letter in text:
         woord = ""
-        if letter.isalpha():
-            woord += letter
-            string += woord[::-1]
+        woord += letter
+        string += woord[::-1]
            
     return string
 print(reverse_words("hallo wereld"))
