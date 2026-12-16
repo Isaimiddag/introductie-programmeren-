@@ -1712,7 +1712,7 @@ print(switch_case("HallO Ik ben ISAI!!!"))
 def remove_numbers(numbers):
     lijst = []
     for char in numbers:
-        if char.isalpa():
+        if char.isalpha():
             lijst.append(char)
     return lijst
 
