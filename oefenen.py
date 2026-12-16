@@ -1582,7 +1582,7 @@
 # print(longest_word("Hallo ik ben voetbal"))
                 
             ###oefentoets###
-def def split_by_digit(words: list[str]) -> list[list[str]]:
+def split_by_digit(words: list[str]) -> list[list[str]]:
 
      
             
