@@ -1344,153 +1344,153 @@
 #             result.append(word)
         
 #     return result
-# print(select_palindromes(["lepel", "pa"]))
+# # print(select_palindromes(["lepel", "pa"]))
 
-def select_not_lower(strs):
-    gekozen = []
-    aantal_overgeslagen = 0
-    for word in strs:
-        if word.islower():
-            aantal_overgeslagen += 1
-        else:
-            gekozen.append(word)
-    return [gekozen, aantal_overgeslagen]
-print(select_not_lower(["Roep", "maar", "HALLo"]))
+# def select_not_lower(strs):
+#     gekozen = []
+#     aantal_overgeslagen = 0
+#     for word in strs:
+#         if word.islower():
+#             aantal_overgeslagen += 1
+#         else:
+#             gekozen.append(word)
+#     return [gekozen, aantal_overgeslagen]
+# print(select_not_lower(["Roep", "maar", "HALLo"]))
 
-def zip_strings(strs):
-    string = ""
-    for i in range(len(strs[0])):
-        for word in strs:
-            string += word[i]
-    return string
+# def zip_strings(strs):
+#     string = ""
+#     for i in range(len(strs[0])):
+#         for word in strs:
+#             string += word[i]
+#     return string
     
-print(zip_strings(["abc", "def", "ghi"]))
+# print(zip_strings(["abc", "def", "ghi"]))
 
 
-def most_vowely_word(sentence):
-    klinkers = "aeiouAEIOU"
-    beste_woord = ""
-    meeste_klinkers = 0
-    woord = ""
-    for letter in sentence + " ":
-        if letter == " ":
-            aantal = 0
-            for char in woord:
-                if char in klinkers:
-                    aantal += 1
-            if aantal > meeste_klinkers:
-                meeste_klinkers = aantal
-                beste_woord = woord
-            woord = ""
-        else:
-            woord += letter
-    return beste_woord   
-print(most_vowely_word("de groene kamer"))
+# def most_vowely_word(sentence):
+#     klinkers = "aeiouAEIOU"
+#     beste_woord = ""
+#     meeste_klinkers = 0
+#     woord = ""
+#     for letter in sentence + " ":
+#         if letter == " ":
+#             aantal = 0
+#             for char in woord:
+#                 if char in klinkers:
+#                     aantal += 1
+#             if aantal > meeste_klinkers:
+#                 meeste_klinkers = aantal
+#                 beste_woord = woord
+#             woord = ""
+#         else:
+#             woord += letter
+#     return beste_woord   
+# print(most_vowely_word("de groene kamer"))
 
-def select_palindromes(strs):
-    lijst = []
-    for word in strs:
-        if word[::-1] == word:
-            lijst.append(word)
-    return lijst
-print(select_palindromes(["hallo", "pap", "mam", "hoi"]))
+# def select_palindromes(strs):
+#     lijst = []
+#     for word in strs:
+#         if word[::-1] == word:
+#             lijst.append(word)
+#     return lijst
+# print(select_palindromes(["hallo", "pap", "mam", "hoi"]))
 
-def zip_strings(strs):
-    string = ""
-    for i in range(len(strs[0])):
-        for word in strs:
-            string += word[i]
-    return string
-print(zip_strings(["abc", "def", "ghi"]))
+# def zip_strings(strs):
+#     string = ""
+#     for i in range(len(strs[0])):
+#         for word in strs:
+#             string += word[i]
+#     return string
+# print(zip_strings(["abc", "def", "ghi"]))
    
    
-def count_equal_letters(words):
-    count = 0
-    for woord in words:
-        for i in range(len(woord)-1):
-            if woord[i] == woord[i+1]:
-                count += 1
-    return count
-print(count_equal_letters(["hallo", "boom"]))
+# def count_equal_letters(words):
+#     count = 0
+#     for woord in words:
+#         for i in range(len(woord)-1):
+#             if woord[i] == woord[i+1]:
+#                 count += 1
+#     return count
+# print(count_equal_letters(["hallo", "boom"]))
             
             
-def double_words(sentence):
-    for i in range(len(sentence)-1):
-        if sentence[i] == sentence[i+1]:
-            return True
-print(double_words("ik ik ga naar huis"))
+# def double_words(sentence):
+#     for i in range(len(sentence)-1):
+#         if sentence[i] == sentence[i+1]:
+#             return True
+# print(double_words("ik ik ga naar huis"))
 
-#1
-# split_by_length(words: list[str]) -> list[list[str]]
-# Voorbeeld: ['huis', 'kat', 'school', 'a'] geeft 
-# [['huis', 'school'], ['kat', 'a']]
-def split_by_length(words: list[str]) -> list[list[str]]:
-    groter_dan_4 = []
-    rest = []
-    for word in words:
-        if len(word) > 4:
-            groter_dan_4.append(word)
-        else:
-            rest.append(word)
-    return [groter_dan_4, rest]
-print(split_by_length(['huis', 'kat', 'school', 'a']))
+# #1
+# # split_by_length(words: list[str]) -> list[list[str]]
+# # Voorbeeld: ['huis', 'kat', 'school', 'a'] geeft 
+# # [['huis', 'school'], ['kat', 'a']]
+# def split_by_length(words: list[str]) -> list[list[str]]:
+#     groter_dan_4 = []
+#     rest = []
+#     for word in words:
+#         if len(word) > 4:
+#             groter_dan_4.append(word)
+#         else:
+#             rest.append(word)
+#     return [groter_dan_4, rest]
+# print(split_by_length(['huis', 'kat', 'school', 'a']))
 
-# valley_positions(values: list[int]) -> list[int]
-# Voorbeeld: [5, 1, 4, 0, 3] geeft [1, 3]
-def valley_positions(values: list[int]) -> list[int]:
-    dalen = []
-    for i in range(1, len(values) -1):
-        if values[i] < values[i+1] and values[i] < values[i-1]:
-            dalen.append(i)
-    if values[0] < values[1]:
-        dalen.append(0)
-    if values[-1] < values[-2]:
-        dalen.append(len(values)-1)
-    return dalen
-print(valley_positions([5, 1, 4, 0, 3]))
+# # valley_positions(values: list[int]) -> list[int]
+# # Voorbeeld: [5, 1, 4, 0, 3] geeft [1, 3]
+# def valley_positions(values: list[int]) -> list[int]:
+#     dalen = []
+#     for i in range(1, len(values) -1):
+#         if values[i] < values[i+1] and values[i] < values[i-1]:
+#             dalen.append(i)
+#     if values[0] < values[1]:
+#         dalen.append(0)
+#     if values[-1] < values[-2]:
+#         dalen.append(len(values)-1)
+#     return dalen
+# print(valley_positions([5, 1, 4, 0, 3]))
 
-# repeat_words(s: str, counts: list[int]) -> str
-# Voorbeeld: 'aap noot mies' met counts [2, 0] geeft 'aap aap'
+# # repeat_words(s: str, counts: list[int]) -> str
+# # Voorbeeld: 'aap noot mies' met counts [2, 0] geeft 'aap aap'
     
-# def repeat_words(s: str, counts: list[int]) -> str:
+# # def repeat_words(s: str, counts: list[int]) -> str:
+# #     result = ""
+# #     for i in range(len(s)):
+# #         deze opdracht snap ik niet
+# # print(repeat_words('aap noot mies', [2, 0]))
+
+# # reverse_short_words(sentence: str, n: int) -> str
+# # Voorbeeld: 'dit is een lange zin.' met n 3 geeft 'tid si een lange niz.'
+# def reverse_short_words(sentence: str, n: int) -> str:
 #     result = ""
-#     for i in range(len(s)):
-#         deze opdracht snap ik niet
-# print(repeat_words('aap noot mies', [2, 0]))
+#     huidig_woord = ""
+#     for letter in sentence:
+#         if letter != " " and letter != ".":
+#             huidig_woord += letter
+#         else:
+#             if len(huidig_woord) < n:
+#                 result += huidig_woord[::-1]
+#             else:
+#                 result += huidig_woord
+#             result += letter
+#             huidig_woord = ""
 
-# reverse_short_words(sentence: str, n: int) -> str
-# Voorbeeld: 'dit is een lange zin.' met n 3 geeft 'tid si een lange niz.'
-def reverse_short_words(sentence: str, n: int) -> str:
-    result = ""
-    huidig_woord = ""
-    for letter in sentence:
-        if letter != " " and letter != ".":
-            huidig_woord += letter
-        else:
-            if len(huidig_woord) < n:
-                result += huidig_woord[::-1]
-            else:
-                result += huidig_woord
-            result += letter
-            huidig_woord = ""
+#     return result
+# print(reverse_short_words(('dit is een lange zin.'), 3))
 
-    return result
-print(reverse_short_words(('dit is een lange zin.'), 3))
-
-# select_without(words: list[str], letters: str) -> list[str]
-# Voorbeeld: ['kaas', 'appel', 'vla'] met letters 'k' geeft ['appel', 'vla']
-def select_without(words: list[str], letters: str) -> list[str]:
-    lijst = []
-    for word in words:
-        bevat_letter = False
-        for letter in letters:
-            if letter in word:
-                bevat_letter = True
-        if not bevat_letter:
-            lijst.append(word)
+# # select_without(words: list[str], letters: str) -> list[str]
+# # Voorbeeld: ['kaas', 'appel', 'vla'] met letters 'k' geeft ['appel', 'vla']
+# def select_without(words: list[str], letters: str) -> list[str]:
+#     lijst = []
+#     for word in words:
+#         bevat_letter = False
+#         for letter in letters:
+#             if letter in word:
+#                 bevat_letter = True
+#         if not bevat_letter:
+#             lijst.append(word)
           
-    return lijst
-print(select_without(['kaas', 'appel', 'vla'], "k"))
+#     return lijst
+# print(select_without(['kaas', 'appel', 'vla'], "k"))
 
 
 # Wat is de invoer?
