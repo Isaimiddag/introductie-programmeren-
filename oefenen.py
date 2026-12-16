@@ -1562,19 +1562,7 @@ def reverse_words(text: str) -> str:
     string += woord[::-1]
     return string
 print(reverse_words("hallo wereld"))
-def reverse_words(text: str) -> str:
-    string = ""
-    woord = ""
-    for letter in text:
-        if letter == " " or letter == ".":
-            string += woord[::-1]
-            string += letter
-            woord = ""
-        else:
-            woord += letter
-    string += woord[::-1]
-    return string
-print(reverse_words("hallo wereld"))
+
     
             
             
