@@ -1527,6 +1527,7 @@ def count_vowels(text: str) -> int:
     klinkers = "aeiouAEIOU"
     for letter in text:
         if letter != " " and letter != ".":
+            woord += letter
             
     
     
