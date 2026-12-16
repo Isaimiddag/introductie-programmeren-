@@ -1686,13 +1686,13 @@ def most_vowely_word(sentence):
         else:
             count = 0
 
-        for letter in current_word.lower():
-            if letter in "aeiou":
-                count += 1
+            for letter in current_word.lower():
+                if letter in "aeiou":
+                    count += 1
 
-        if count > best_count:
-            best_count = count
-            best_word = current_word
+            if count > best_count:
+                best_count = count
+                best_word = current_word
 
         current_word = ""
 
