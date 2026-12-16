@@ -1561,14 +1561,9 @@ print(reverse_words("hallo wereld"))
 
 def reverse_words(text: str) -> str:
     string = ""
-    woord = ""
-    for letter in text:
-        woord += letter
-        if letter == " " or letter == ".":
-            string += woord[::-1]
-            woord = ""
-    
-    return string
+    for i in range(len(text)):
+        string += 
+ 
 print(reverse_words("hallo wereld"))
 
     
