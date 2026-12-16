@@ -1562,7 +1562,7 @@ print(reverse_words("hallo wereld"))
 def reverse_words(text: str) -> str:
     string = ""
     for i in range(len(text)):
-        string += 
+        string += range(len(text))
  
 print(reverse_words("hallo wereld"))
 
