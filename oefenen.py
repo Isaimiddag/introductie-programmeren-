@@ -1513,191 +1513,191 @@
 
 # def long_words(words: list[str], n: int) -> list[str]:
 #     lijst = []
-#     for word in words:
-#         count = 0
-#         for letter in word:
-#             count += 1
-#             if count >= n and word not in lijst:
-#                 lijst.append(word)
-#     return lijst
-# print(long_words(["kaas", "ei", "appel", "vis", "isai"], 4))
+# #     for word in words:
+# #         count = 0
+# #         for letter in word:
+# #             count += 1
+# #             if count >= n and word not in lijst:
+# #                 lijst.append(word)
+# #     return lijst
+# # print(long_words(["kaas", "ei", "appel", "vis", "isai"], 4))
             
-# def count_vowels(text: str) -> int:
-#     count = 0
-#     klinkers = "aeiouAEIOU"
-#     for letter in text:
-#         if letter in klinkers:
-#             count += 1
-#     return count
-# print(count_vowels("Hallo ik ben isai"))
+# # def count_vowels(text: str) -> int:
+# #     count = 0
+# #     klinkers = "aeiouAEIOU"
+# #     for letter in text:
+# #         if letter in klinkers:
+# #             count += 1
+# #     return count
+# # print(count_vowels("Hallo ik ben isai"))
     
-# def remove_duplicates(text: str) -> str:
-#     string = ""
-#     for i in range(len(text) -1):
-#         if text[i] != text[i +1 ]:
-#             string += text[i]
-#     return string
-# print(remove_duplicates("HAAAAllOo"))
+# # def remove_duplicates(text: str) -> str:
+# #     string = ""
+# #     for i in range(len(text) -1):
+# #         if text[i] != text[i +1 ]:
+# #             string += text[i]
+# #     return string
+# # print(remove_duplicates("HAAAAllOo"))
 
-# def first_letter(text):
-#     string = ""
-#     string += text[0]
-#     for i in range(len(text)):
-#         if text[i] == " ":
-#             string += text[i+1]
-#     return string
-# print(first_letter("kunstmatige intelligentie universiteit"))
-
-
-# def reverse_words(text: str) -> str:
-#     string = ""
-#     woord = ""
-#     for letter in text:
-#         if letter == " " or letter == ".":
-#             string += woord[::-1]
-#             string += letter
-#             woord = ""
-#         else: 
-#             woord += letter
-#     string += woord[::-1]
-#     return string
-# print(reverse_words("hallo wereld"))
+# # def first_letter(text):
+# #     string = ""
+# #     string += text[0]
+# #     for i in range(len(text)):
+# #         if text[i] == " ":
+# #             string += text[i+1]
+# #     return string
+# # print(first_letter("kunstmatige intelligentie universiteit"))
 
 
-# def longest_word(text):
-#     langste_woord = ""
-#     beste_tot_nu = 0
-#     huidig_woord = ""
-#     for letter in text:
-#         if letter != " ":
-#             huidig_woord += letter
-#         else:
-#             if len(huidig_woord) > beste_tot_nu:
-#                 langste_woord = huidig_woord
-#                 beste_tot_nu = len(langste_woord)
-#             huidig_woord = ""
-#     if len(huidig_woord) > beste_tot_nu:
-#         langste_woord = huidig_woord
-#     return langste_woord
-# print(longest_word("Hallo ik ben voetbal"))
+# # def reverse_words(text: str) -> str:
+# #     string = ""
+# #     woord = ""
+# #     for letter in text:
+# #         if letter == " " or letter == ".":
+# #             string += woord[::-1]
+# #             string += letter
+# #             woord = ""
+# #         else: 
+# #             woord += letter
+# #     string += woord[::-1]
+# #     return string
+# # print(reverse_words("hallo wereld"))
+
+
+# # def longest_word(text):
+# #     langste_woord = ""
+# #     beste_tot_nu = 0
+# #     huidig_woord = ""
+# #     for letter in text:
+# #         if letter != " ":
+# #             huidig_woord += letter
+# #         else:
+# #             if len(huidig_woord) > beste_tot_nu:
+# #                 langste_woord = huidig_woord
+# #                 beste_tot_nu = len(langste_woord)
+# #             huidig_woord = ""
+# #     if len(huidig_woord) > beste_tot_nu:
+# #         langste_woord = huidig_woord
+# #     return langste_woord
+# # print(longest_word("Hallo ik ben voetbal"))
                 
-            ###oefentoets###
+#             ###oefentoets###
 
-def split_by_digit(words: list[str]) -> list[list[str]]:
-    lijst1 = []
-    lijst2 = []
-    for word in words:
-        if word != "" and word[len(word) - 1].isdigit():
-            lijst1.append(word)
-        else:
-            lijst2.append(word)
+# def split_by_digit(words: list[str]) -> list[list[str]]:
+#     lijst1 = []
+#     lijst2 = []
+#     for word in words:
+#         if word != "" and word[len(word) - 1].isdigit():
+#             lijst1.append(word)
+#         else:
+#             lijst2.append(word)
 
-    return [lijst1, lijst2]
+#     return [lijst1, lijst2]
 
-print(split_by_digit(["Hallo1", "hallo", "123", "poep", ""]))
+# print(split_by_digit(["Hallo1", "hallo", "123", "poep", ""]))
 
 
-def record_positions(values: list[int]) -> list[int]:
-    posities = []
+# def record_positions(values: list[int]) -> list[int]:
+#     posities = []
     
-    if len(values) == 0:
-        return posities
+#     if len(values) == 0:
+#         return posities
         
-    grootste = values[0]
-    posities.append(0)
-    for i in range(1, len(values)):
-        if values[i] > grootste:
-            posities.append(i)
-            grootste = values[i]
-    return posities
+#     grootste = values[0]
+#     posities.append(0)
+#     for i in range(1, len(values)):
+#         if values[i] > grootste:
+#             posities.append(i)
+#             grootste = values[i]
+#     return posities
 
-print(record_positions([4, 7, 5, 6, 8]))
-
-
-def alternate_strings(s1: str, s2: str) -> str:
-    string = ""
-
-    for i in range(len(s1)):
-        string += s1[i]
-        if i < len(s2):
-            string += s2[i]
-    for i in range(len(s1), len(s2)):
-        string += s2[i]
-
-    return string
-print(alternate_strings("abcd", "xy"))
+# print(record_positions([4, 7, 5, 6, 8]))
 
 
-def rotate_long_words(sentence: str, n: int) -> str:
-    string = ""
-    huidig_woord = ""
-    eerste_letter = ""
-    rest = ""
-    for letter in sentence:
-        if letter != " " and letter != ".":
-            if huidig_woord == "":
-                eerste_letter = letter
-            else:
-                rest += letter
+# def alternate_strings(s1: str, s2: str) -> str:
+#     string = ""
 
-            huidig_woord += letter
+#     for i in range(len(s1)):
+#         string += s1[i]
+#         if i < len(s2):
+#             string += s2[i]
+#     for i in range(len(s1), len(s2)):
+#         string += s2[i]
 
-        else:
-            if len(huidig_woord) > n:
-                string += rest + eerste_letter
-            else:
-                string += huidig_woord
-
-            string += letter
-
-            huidig_woord = ""
-            eerste_letter = ""
-            rest = ""
-    return string
-
-print(rotate_long_words("python is leuk.", 3))
-print(rotate_long_words("appel peer banaan.", 4))
+#     return string
+# print(alternate_strings("abcd", "xy"))
 
 
+# def rotate_long_words(sentence: str, n: int) -> str:
+#     string = ""
+#     huidig_woord = ""
+#     eerste_letter = ""
+#     rest = ""
+#     for letter in sentence:
+#         if letter != " " and letter != ".":
+#             if huidig_woord == "":
+#                 eerste_letter = letter
+#             else:
+#                 rest += letter
 
-def select_unique_words(words: list[str]) -> list[str]:
-    lijst = []
-    for word in words:
-        geldig = True
-        for i in range(len(word)):
-            for j in range(i):
-                if word[i] == word[j]:
-                    geldig = False
-        if geldig:
-            lijst.append(word)
+#             huidig_woord += letter
 
-    return lijst
+#         else:
+#             if len(huidig_woord) > n:
+#                 string += rest + eerste_letter
+#             else:
+#                 string += huidig_woord
 
-print(select_unique_words(["appel", "fiets", "kat", "maan"]))
+#             string += letter
 
-def most_vowely_word(sentence): 
-    best_word = "" 
-    best_count = -1 
-    current_word = ""
+#             huidig_woord = ""
+#             eerste_letter = ""
+#             rest = ""
+#     return string
 
-    for char in sentence + " ":
-        if char != " ":
-            current_word += char
-        else:
-            count = 0
+# print(rotate_long_words("python is leuk.", 3))
+# print(rotate_long_words("appel peer banaan.", 4))
 
-            for letter in current_word.lower():
-                if letter in "aeiou":
-                    count += 1
 
-            if count > best_count:
-                best_count = count
-                best_word = current_word
 
-            current_word = ""
+# def select_unique_words(words: list[str]) -> list[str]:
+#     lijst = []
+#     for word in words:
+#         geldig = True
+#         for i in range(len(word)):
+#             for j in range(i):
+#                 if word[i] == word[j]:
+#                     geldig = False
+#         if geldig:
+#             lijst.append(word)
 
-    return best_word
-print(most_vowely_word("de groene fie"))
+#     return lijst
+
+# print(select_unique_words(["appel", "fiets", "kat", "maan"]))
+
+# def most_vowely_word(sentence): 
+#     best_word = "" 
+#     best_count = -1 
+#     current_word = ""
+
+#     for char in sentence + " ":
+#         if char != " ":
+#             current_word += char
+#         else:
+#             count = 0
+
+#             for letter in current_word.lower():
+#                 if letter in "aeiou":
+#                     count += 1
+
+#             if count > best_count:
+#                 best_count = count
+#                 best_word = current_word
+
+#             current_word = ""
+
+#     return best_word
+# print(most_vowely_word("de groene fie"))
 
 def switch_case(s):
     string = ""
