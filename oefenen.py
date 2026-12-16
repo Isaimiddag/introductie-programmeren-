@@ -1707,7 +1707,7 @@ def switch_case(s):
         else:
             string += letter.upper()
     return string
-print(switch_case("HallO Ik ben ISAI"))
+print(switch_case("HallO Ik ben ISAI!!!"))
             
             
             
