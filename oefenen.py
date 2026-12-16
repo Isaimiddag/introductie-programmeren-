@@ -1732,8 +1732,8 @@ def replace_specials(s):
     for char in s:
         if char.isalpha() or char.isdigit():
             string += char
-            char = "_" 
-            string += char
+        else:
+            string += "_"
     return string
 print(replace_specials('hello, world!'))
 
