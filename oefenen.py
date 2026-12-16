@@ -1549,7 +1549,7 @@ def first_letter(text):
 print(first_letter("kunstmatige intelligentie universiteit"))
 
 
-
+reverse_words(text: str) -> str
     woord = ""
     for letter in text:
         woord += letter
