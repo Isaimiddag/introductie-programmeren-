@@ -1568,7 +1568,7 @@ def longest_word(text):
     langste_woord = ""
     huidig_woord = ""
     for word in text:
-        
+        beste
         if word != " ":
             huidig_woord += word
             
