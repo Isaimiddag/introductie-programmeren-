@@ -1628,6 +1628,39 @@ def alternate_strings(s1: str, s2: str) -> str:
 print(alternate_strings("abcd", "xy"))
 
 
+def rotate_long_words(sentence: str, n: int) -> str:
+    string = ""
+    huidig_woord = ""
+    eerste_letter = ""
+    rest = ""
+
+    for letter in sentence:
+        if letter != " " and letter != ".":
+            if huidig_woord == "":
+                eerste_letter = letter
+            else:
+                rest += letter
+
+            huidig_woord += letter
+
+        else:
+            if len(huidig_woord) > n:
+                string += rest + eerste_letter
+            else:
+                string += huidig_woord
+
+            string += letter
+
+            huidig_woord = ""
+            eerste_letter = ""
+            rest = ""
+
+    return string
+
+
+print(rotate_long_words("python is leuk.", 3))
+print(rotate_long_words("appel peer banaan.", 4))
+
 
 def select_unique_words(words: list[str]) -> list[str]:
     lijst = []
