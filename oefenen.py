@@ -1570,7 +1570,7 @@ def longest_word(text: str) -> str:
         if word == " " or word == ".":
             woord += woord
             woord = ""
-            
+            if woord
 
 
      
