@@ -1684,7 +1684,7 @@ def most_vowely_word(sentence):
         if char != " ":
         current_word += char
         else:
-        count = 0
+            count = 0
 
         for letter in current_word.lower():
             if letter in "aeiou":
