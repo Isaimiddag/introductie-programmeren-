@@ -1522,7 +1522,8 @@ def long_words(words: list[str], n: int) -> list[str]:
     return lijst
 print(long_words(["kaas", "ei", "appel", "vis", "isai"], 4))
             
-
+def count_vowels(text: str) -> int:
+    
     
     
 
