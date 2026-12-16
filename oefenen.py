@@ -1525,7 +1525,7 @@ print(long_words(["kaas", "ei", "appel", "vis", "isai"], 4))
 def count_vowels(text: str) -> int:
     count = 0
     klinkers = "aeiouAEIOU"
-    
+    for 
     
     
 
