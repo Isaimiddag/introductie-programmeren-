@@ -1737,7 +1737,11 @@ def replace_specials(s):
     return string
 print(replace_specials('hello, world!'))
 
-            
+
+
+
+>>> replace_specials('hello, world!') 
+'hello_world_'           
             
             
             
