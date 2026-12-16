@@ -1535,7 +1535,7 @@ def remove_duplicates(text: str) -> str:
     string = ""
     for i in range(len(text) -1):
         if text[i] != text[i +1 ]:
-            string += text[]
+            string += text[i]
 
 
             
