@@ -1565,7 +1565,7 @@ print(reverse_words("hallo wereld"))
 
 def longest_word(text: str) -> str:
     for word in text:
-        if word != 
+        if word.isalpha()
 
 
      
