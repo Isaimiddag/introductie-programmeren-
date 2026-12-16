@@ -1726,7 +1726,8 @@ def namen(s):
             if woord[0].isupper():
                 lijst.append(woord.lower())
     return lijst 
-
+print(>>> namen(['Felix', 'rubric', 'Mo', 'Kim', 'Felicity', 'onder', 'kind', 'Ferdinand']) 
+)
         
             
             
