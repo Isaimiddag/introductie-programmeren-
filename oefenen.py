@@ -1710,7 +1710,7 @@ def switch_case(s):
 print(switch_case("HallO Ik ben ISAI!!!"))
 
 def remove_numbers(numbers):
-    for 
+    for char in 
 
 remove_numbers(['1. these', '2. stories', '3. wear', 
 '4. scars', '5. stretchmarks', '6. wrinkles'])
