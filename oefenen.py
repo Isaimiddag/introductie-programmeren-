@@ -1659,18 +1659,22 @@ print(rotate_long_words("python is leuk.", 3))
 print(rotate_long_words("appel peer banaan.", 4))
 
 
+
 def select_unique_words(words: list[str]) -> list[str]:
     lijst = []
     for word in words:
-        word = ""
-        for letter in word:
-            if letter not in word:
-                word += letter
-                lijst.append(word)
+        geldig = True
+        for i in range(len(word)):
+            for j in range(i):
+                if word[i] == word[j]:
+                    geldig = False
+        if geldig:
+            lijst.append(word)
+
     return lijst
-print(select_unique_words(["appel", "fiets", "kat", "maan"]))  
-                
-            
+
+print(select_unique_words(["appel", "fiets", "kat", "maan"]))
+
             
         
      
