@@ -1525,7 +1525,6 @@ print(long_words(["kaas", "ei", "appel", "vis", "isai"], 4))
 
     
     
-    
 
 
             
