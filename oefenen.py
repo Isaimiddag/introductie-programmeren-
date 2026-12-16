@@ -1512,6 +1512,7 @@ def count_words_with_letter(words, letter):
     
 def long_words(words: list[str], n: int) -> list[str]:
     lijst = []
+    for words in letter:
     letters >= n
     
     
