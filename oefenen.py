@@ -1548,7 +1548,8 @@ def first_letter(text):
     return string
 print(first_letter("kunstmatige intelligentie universiteit"))
 
-def 
+def reverse_words(text: str) -> str:
+    
     
             
             
