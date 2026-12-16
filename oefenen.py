@@ -1740,7 +1740,7 @@ print(replace_specials('hello, world!'))
 def volgorde(lst):
     for i in range(len(lst)):
         if lst[i] > lst[i-1]:
-            lijst.append[]
+            lijst.append(lst[i])
 print(volgorde( [1, 5, 4, 4, 1])) 
 
             
