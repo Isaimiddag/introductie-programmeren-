@@ -1503,7 +1503,7 @@ def count_words_with_letter(words, letter):
     for word in word:
         for char in word:
             if char == letter:
-                
+                lijst.append(word)
     
     
     
