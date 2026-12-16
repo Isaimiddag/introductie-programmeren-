@@ -1703,7 +1703,7 @@ def switch_case(s):
     string = ""
     for letter in s:
         if letter.isupper():
-            string.
+            string+= letter.lower()
             
             
             
