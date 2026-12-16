@@ -1699,7 +1699,8 @@ def most_vowely_word(sentence):
     return best_word
 print(most_vowely_word("de groene fie"))
 
-def switch_case(s)         
+def switch_case(s):
+    
      
             
             
