@@ -1608,7 +1608,7 @@ print(record_positions([4, 2, 7, 5, 9, 3]))
 def alternate_strings(s1: str, s2: str) -> str:
     string = ""
     for i in range(len(s1)):
-        s1[i] += 
+        s1[i] += s
      
             
             
