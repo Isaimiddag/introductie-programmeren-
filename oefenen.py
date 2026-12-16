@@ -1493,10 +1493,10 @@ def select_without(words: list[str], letters: str) -> list[str]:
 print(select_without(['kaas', 'appel', 'vla'], "k"))
 
 
-Wat is de invoer?
-Wat is de uitvoer?
-Loop ik over woorden, letters of indexen?
-Heb ik een lijst, string of teller nodig?
-Kan ik het voorbeeld handmatig uitvoeren?
-Kan ik het algoritme eerst in gewone Nederlandse zinnen opschrijven?      
+# Wat is de invoer?
+# Wat is de uitvoer?
+# Loop ik over woorden, letters of indexen?
+# Heb ik een lijst, string of teller nodig?
+# Kan ik het voorbeeld handmatig uitvoeren?
+# Kan ik het algoritme eerst in gewone Nederlandse zinnen opschrijven?      
             
