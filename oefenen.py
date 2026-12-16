@@ -1566,7 +1566,7 @@ print(reverse_words("hallo wereld"))
 
 def longest_word(text):
     langste_woord = ""
-    beste_woord = ""
+    beste_tot_nu = ""
     for word in text:
         
         if word != " ":
