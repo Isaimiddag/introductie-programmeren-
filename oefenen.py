@@ -1624,7 +1624,8 @@ def rotate_long_words(sentence: str, n: int) -> str:
                 huidig_woord = huidig_woord[::-1-1]
                 string += huidig_woord
             else:
-                
+                string += huidig_woord
+        
                 
             
             
