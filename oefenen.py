@@ -1582,16 +1582,21 @@
 # print(longest_word("Hallo ik ben voetbal"))
                 
             ###oefentoets###
+
 def split_by_digit(words: list[str]) -> list[list[str]]:
     lijst1 = []
-    lijst2= []
+    lijst2 = []
+
     for word in words:
-        if word.isalpha():
+        if word != "" and word[len(word) - 1].isdigit():
             lijst1.append(word)
         else:
-                lijst2.append(word)
+            lijst2.append(word)
+
     return [lijst1, lijst2]
-print(split_by_digit(["Hallio1", "hallo", "123", "poep"]))
+
+
+print(split_by_digit(["Hallo1", "hallo", "123", "poep", ""]))
 
 def record_positions(values: list[int]) -> list[int]:
     toppen = []
