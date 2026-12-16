@@ -1722,9 +1722,8 @@ print(remove_numbers(['1. these', '2. stories', '3. wear']))
 def namen(s):
     lijst = []
     for woord in s:
-        for i in range(len(woord)):
-            if woord[0].isupper():
-                lijst.append(woord.lower())
+        if woord[0].isupper():
+            lijst.append(woord.lower())
     return lijst 
 print(namen(['Felix', 'rubric', 'Mo', 'Kim', 'Felicity', 'onder', 'kind', 'Ferdinand']) 
 )
