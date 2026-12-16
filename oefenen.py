@@ -1603,7 +1603,7 @@ def record_positions(values: list[int]) -> list[int]:
     if values[-1] > values[-2]:
         toppen.append(range(len(values) -1))
     return toppen
-print(record_positions)
+print(record_positions([]))
 
      
             
