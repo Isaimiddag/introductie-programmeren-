@@ -1727,7 +1727,7 @@ def namen(s):
     return lijst 
 print(namen(['Felix', 'rubric', 'Mo', 'Kim', 'Felicity', 'onder', 'kind', 'Ferdinand']) 
 )
-def replace_specials(s)
+def replace_specials(s):
     string = ""
     for char in s:
         if char != char.isalpha() and char != char.isdigit():
