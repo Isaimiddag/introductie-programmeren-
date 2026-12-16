@@ -1504,7 +1504,8 @@ def count_words_with_letter(words, letter):
     
     
     
-    
+
+print(count_words_with_letter(["kaas", "appel", "vla"], "a"))
             
             
             
