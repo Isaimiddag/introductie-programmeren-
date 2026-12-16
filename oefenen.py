@@ -1682,7 +1682,7 @@ def most_vowely_word(sentence):
 
     for char in sentence + " ":
         if char != " ":
-        current_word += char
+            current_word += char
         else:
             count = 0
 
