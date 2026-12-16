@@ -1729,7 +1729,7 @@ print(namen(['Felix', 'rubric', 'Mo', 'Kim', 'Felicity', 'onder', 'kind', 'Ferdi
 )
 def replace_specials
     string = ""
-    for 
+    for char in string
 print(replace_specials('hello, world!'))
 
             
