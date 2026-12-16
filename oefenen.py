@@ -1600,7 +1600,7 @@ def record_positions(values: list[int]) -> list[int]:
             toppen.append(values[i])
     if values[0] > values[1]:
         toppen.append(0)
-    if values[
+    if values[-1] > 
 
      
             
