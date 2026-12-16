@@ -1743,6 +1743,7 @@ def volgorde(lst):
     for i in range(len(lst)):
         if lst[i] > lst[i-1]:
             lijst.append(lst[i])
+    return lijst
 print(volgorde( [1, 5, 4, 4, 1])) 
 
             
