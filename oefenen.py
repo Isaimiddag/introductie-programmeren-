@@ -1628,7 +1628,6 @@ def alternate_strings(s1: str, s2: str) -> str:
 
     return string
 print(alternate_strings("abcd", "xy"))
-print(alternate_strings("ab", "12345")
 
 def rotate_long_words(sentence: str, n: int) -> str:
     string = ""
