@@ -1590,7 +1590,8 @@ def split_by_digit(words: list[str]) -> list[list[str]]:
             if char.isalpha():
                 lijst1.append(word)
             else:
-                
+                lijst2.append(word)
+    return lijst1
 
      
             
