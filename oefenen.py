@@ -1591,7 +1591,7 @@ def split_by_digit(words: list[str]) -> list[list[str]]:
                 lijst1.append(word)
             else:
                 lijst2.append(word)
-    return lijst1
+    return lijst1, lijst2]
 
      
             
