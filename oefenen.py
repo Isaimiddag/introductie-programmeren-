@@ -1532,6 +1532,7 @@ def count_vowels(text: str) -> int:
 print(count_vowels("Hallo ik ben isai"))
     
 def remove_duplicates(text: str) -> str:
+    string = ""
     for i in range(len(text) -1)
 
 
