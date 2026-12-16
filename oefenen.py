@@ -1606,7 +1606,8 @@ def record_positions(values: list[int]) -> list[int]:
 print(record_positions([4, 2, 7, 5, 9, 3]))
 
 def alternate_strings(s1: str, s2: str) -> str:
-    
+    string = ""
+    for i in range(len)
      
             
             
