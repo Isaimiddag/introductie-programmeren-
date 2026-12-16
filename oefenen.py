@@ -1519,7 +1519,7 @@ def long_words(words: list[str], n: int) -> list[str]:
             if count >= n:
                 lijst.append(word)
     return lijst
-
+print(long_words(["kaas", "ei", "appel", "vis"], 4))
             
  
     
