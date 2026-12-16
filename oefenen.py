@@ -1701,7 +1701,8 @@ print(most_vowely_word("de groene fie"))
 
 def switch_case(s):
     string = ""
-    for letter in 
+    for letter in s:
+        if letter.isupper()
             
             
             
