@@ -1744,7 +1744,7 @@ def volgorde(lst):
         if lst[i] > lst[i-1]:
             lijst.append(lst[i])
     return lijst
-print(volgorde( [1, 5, 4, 4, 1])) 
+print(volgorde( [5, 4, 6, 7, 8])) 
 
             
             
