@@ -1517,7 +1517,7 @@ def long_words(words: list[str], n: int) -> list[str]:
         count = 0
         for letter in word:
             count += 1
-            if count >= n:
+            if count >= n and word not in lijst:
                 lijst.append(word)
     return lijst
 print(long_words(["kaas", "ei", "appel", "vis"], 4))
