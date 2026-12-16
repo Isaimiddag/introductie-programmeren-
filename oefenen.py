@@ -1500,7 +1500,7 @@ print(select_without(['kaas', 'appel', 'vla'], "k"))
 # Kan ik het voorbeeld handmatig uitvoeren?
 # Kan ik het algoritme eerst in gewone Nederlandse zinnen opschrijven?      
 def count_words_with_letter(words, letter):
-    lijst = []
+    count = 0
     for word in words:
         for char in word:
             if char == letter and word not in lijst:
