@@ -1610,7 +1610,9 @@ def alternate_strings(s1: str, s2: str) -> str:
     for i in range(len(s1)):
         string += s1[i] + s2[i]
     return string
-    
+
+
+def rotate_long_words(sentence: str, n: int) -> str:
         
      
             
