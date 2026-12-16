@@ -1680,10 +1680,10 @@ def most_vowely_word(sentence):
     best_count = -1 
     current_word = ""
 
-for char in sentence + " ":
-    if char != " ":
+    for char in sentence + " ":
+        if char != " ":
         current_word += char
-    else:
+        else:
         count = 0
 
         for letter in current_word.lower():
