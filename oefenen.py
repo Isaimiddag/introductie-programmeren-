@@ -1609,6 +1609,8 @@ def alternate_strings(s1: str, s2: str) -> str:
     string = ""
     for i in range(len(s1)):
         string += s1[i] + s2[i]
+    return string
+    
         
      
             
