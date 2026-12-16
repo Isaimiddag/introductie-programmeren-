@@ -1681,7 +1681,7 @@ def most_vowely_word(sentence):
     beste = ""
     aantal = ""
     for words in sentence:
-        if letter != 
+        if letter != " "
      
             
             
