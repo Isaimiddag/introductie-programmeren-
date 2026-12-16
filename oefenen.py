@@ -1654,9 +1654,7 @@ def rotate_long_words(sentence: str, n: int) -> str:
             huidig_woord = ""
             eerste_letter = ""
             rest = ""
-
     return string
-
 
 print(rotate_long_words("python is leuk.", 3))
 print(rotate_long_words("appel peer banaan.", 4))
