@@ -1547,15 +1547,6 @@ def first_letter(text):
             string += text[i+1]
     return string
 print(first_letter("kunstmatige intelligentie universiteit"))
-    woord = ""
-    for letter in text:
-        woord += letter
-        if letter == " " or letter == ".":
-            string += woord[::-1]
-            woord = ""
-    string += text
-    return string
-print(reverse_words("hallo wereld"))
 
 def reverse_words(text: str) -> str:
     string = ""
