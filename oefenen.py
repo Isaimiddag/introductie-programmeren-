@@ -1721,7 +1721,7 @@ print(remove_numbers(['1. these', '2. stories', '3. wear']))
             
 def namen(s):
     lijst = []
-    for 
+    for woord in s:
     for i in range(len(woord)):
         
             
