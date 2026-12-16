@@ -1514,7 +1514,7 @@ def long_words(words: list[str], n: int) -> list[str]:
     lijst = []
     for word in words:
         count = 0
-        for letter in word:
+        for letters in word:
             
  
     
