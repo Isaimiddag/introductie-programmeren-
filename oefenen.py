@@ -1555,6 +1555,7 @@ def reverse_words(text: str) -> str:
         if letter != " " and letter != ".":
             woord += letter
             string += woord[::-1]
+            
     
             
             
