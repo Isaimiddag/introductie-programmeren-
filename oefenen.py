@@ -1550,9 +1550,14 @@ print(first_letter("kunstmatige intelligentie universiteit"))
 
 def reverse_words(text: str) -> str:
     string = ""
-    for i in range(len(text)):
-        string += (len(text) -1 -1-1)
- 
+        woord = ""
+    for letter in text:
+        woord += letter
+        if letter == " " or letter == ".":
+            string += woord[::-1]
+            woord = ""
+    string += text
+    return string
 print(reverse_words("hallo wereld"))
 
     
