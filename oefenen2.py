@@ -29,7 +29,7 @@ def hide_words(sentence: str, n: int) -> str:
             if len(huidig_woord) == n:
                 huidig_woord == "*" * n
                 string += huidig_woord
-    else:
+            else:
         string += huidig_woord
         huidig_woord = ""
     return string
