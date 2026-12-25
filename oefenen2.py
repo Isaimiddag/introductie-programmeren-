@@ -7,3 +7,7 @@ def select_multiples(words: list[str], n: int) -> list[str]:
             lijst.append(word)
     return lijst
 print(select_multiples(["kat", "fiets", "banaan", "", "huis"], 3))
+
+
+def longer_positions(first: list[str],
+                     second: list[str]) -> list[int]:
