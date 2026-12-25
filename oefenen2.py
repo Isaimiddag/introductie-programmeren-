@@ -12,7 +12,7 @@ print(select_multiples(["kat", "fiets", "banaan", "", "huis"], 3))
 def longer_positions(first: list[str], second: list[str]) -> list[int]:
     lijst = []
     for i in range(len(first)):
-        if first[i] > second[i]:
+        if len(first[i] > second[i]:
             lijst.append(i)
         if second[i] == "":
             lijst.append(i)
