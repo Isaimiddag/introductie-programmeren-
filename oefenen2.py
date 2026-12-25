@@ -11,3 +11,9 @@ print(select_multiples(["kat", "fiets", "banaan", "", "huis"], 3))
 
 def longer_positions(first: list[str], second: list[str]) -> list[int]:
     
+    
+    
+    
+print(>>> longer_positions(["appel", "ik", "fiets", "", "boom"],
+...                  ["peer", "jij", "fiets"])
+[0, 4])
