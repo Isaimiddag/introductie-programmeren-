@@ -1,4 +1,6 @@
 def select_multiples(words: list[str], n: int) -> list[str]:
     lijst = []
     for word in words:
-        if word 
+        if word % 3 == 0:
+            lijst.append(word)
+    return lijst
