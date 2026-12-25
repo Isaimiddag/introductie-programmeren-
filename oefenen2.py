@@ -24,3 +24,4 @@ def hide_words(sentence: str, n: int) -> str:
     string = ""
     for word in sentence:
         
+        
