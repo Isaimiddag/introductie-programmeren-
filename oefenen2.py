@@ -11,14 +11,17 @@ print(select_multiples(["kat", "fiets", "banaan", "", "huis"], 3))
 
 def longer_positions(first: list[str], second: list[str]) -> list[int]:
     lijst = []
-    for i in range(len(first)):
-        if len(first[i]) > len(second[i]):
-            lijst.append(i)
-        if second[i] == "":
-            lijst.append(i)
-    return lijst
-print(longer_positions(["appel", "ik", "fiets", "", "boom"],["peer", "jij", "fiets"]))
 
+    for i in range(len(first)):
+        if i < len(second):
+            lengte = len(second[i])
+        else:
+            lengte = 0
+
+        if len(first[i]) > lengte:
+            lijst.append(i)
+
+    return lijst
 
 def hide_words(sentence: str, n: int) -> str:
     string = ""
