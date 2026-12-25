@@ -31,5 +31,6 @@ def hide_words(sentence: str, n: int) -> str:
             else:
                 string += huidig_woord
                 huidig_woord = ""
-    return 
+    return string
+
         
