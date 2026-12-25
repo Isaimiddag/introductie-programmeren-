@@ -26,6 +26,7 @@ def hide_words(sentence: str, n: int) -> str:
     for letter in sentence:
         if letter != " " and letter != ".":
             huidig_woord += letter
-            if len(huidig_woord) == 3 
+            if len(huidig_woord) == 3:
+                
             
         
