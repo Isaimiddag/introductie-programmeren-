@@ -20,4 +20,5 @@ def longer_positions(first: list[str], second: list[str]) -> list[int]:
 print(longer_positions(["appel", "ik", "fiets", "", "boom"],["peer", "jij", "fiets"]))
 
 
-
+def hide_words(sentence: str, n: int) -> str:
+    
