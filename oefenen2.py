@@ -29,9 +29,9 @@ def hide_words(sentence: str, n: int) -> str:
             if len(huidig_woord) == n:
                 huidig_woord == "*" * n
                 string += huidig_woord
-        else:
-            string += huidig_woord
-            huidig_woord = ""
+    else:
+        string += huidig_woord
+        huidig_woord = ""
     return string
 print(hide_words("een kat loopt door het bos.", 3))
 
