@@ -14,7 +14,7 @@ def longer_positions(first: list[str], second: list[str]) -> list[int]:
     for i in range(len(first)):
         if first[i] > second[i]:
             lijst.append(i)
-        if len(first)
+        if len(first) > len(second)
     return lijst
     
     
