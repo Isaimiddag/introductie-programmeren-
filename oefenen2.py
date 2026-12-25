@@ -21,7 +21,7 @@ def longer_positions(first: list[str], second: list[str]) -> list[int]:
     return lijst
 
 print( longer_positions(["appel", "ik", "fiets", "", "boom"], ["peer", "jij", "fiets"])
-[0, 4])
+[])
 def hide_words(sentence: str, n: int) -> str:
     string = ""
     huidig_woord = ""
