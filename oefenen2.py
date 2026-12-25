@@ -28,6 +28,6 @@ def hide_words(sentence: str, n: int) -> str:
             huidig_woord += letter
             if len(huidig_woord) == 3:
                 huidig_woord == "***"
-                string
+                string +=
             
         
