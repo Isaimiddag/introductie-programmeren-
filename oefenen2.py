@@ -24,7 +24,7 @@ def hide_words(sentence: str, n: int) -> str:
     string = ""
     huidig_woord = ""
     for letter in sentence:
-        if letter != " " and letter != ".":
+        if letter.isalpha() != " " and letter != ".":
             huidig_woord += letter
             if len(huidig_woord) == n:
                 string += "*" * n
