@@ -6,5 +6,5 @@ def select_multiples(words: list[str], n: int) -> list[str]:
         if len(word) % n == 0:
             lijst.append(word)
     return lijst
->>> select_multiples(["kat", "fiets", "banaan", "", "huis"], 3)
+print(select_multiples(["kat", "fiets", "banaan", "", "huis"], 3)
 ['kat', 'banaan']
