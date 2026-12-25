@@ -16,6 +16,5 @@ def longer_positions(first: list[str], second: list[str]) -> list[int]:
             lijst.append(i)
         if second[i] == "":
             lijst.append(i)
-    
     return lijst
 print(longer_positions(["appel", "ik", "fiets", "", "boom"],["peer", "jij", "fiets"]))
