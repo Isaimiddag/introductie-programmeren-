@@ -18,4 +18,4 @@ def longer_positions(first: list[str], second: list[str]) -> list[int]:
     
     
     
-print(>>> longer_positions(["appel", "ik", "fiets", "", "boom"],["peer", "jij", "fiets"])
+print(longer_positions(["appel", "ik", "fiets", "", "boom"],["peer", "jij", "fiets"])
