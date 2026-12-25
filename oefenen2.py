@@ -25,16 +25,19 @@ print(longer_positions(["appel", "ik", "fiets", "", "boom"], ["peer", "jij", "fi
 def hide_words(sentence: str, n: int) -> str:
     string = ""
     huidig_woord = ""
+    sterren = ""
     for letter in sentence:
         if letter != " " and letter != ".":
             huidig_woord += letter
+            sterren += "*"
+        else:
             if len(huidig_woord) == n:
-                huidig_woord = "*" * n
-                string += huidig_woord
+                string += sterren
             else:
                 string += huidig_woord
-                huidig_woord = ""
+            string += letter
+            huidig_woord = ""
+            sterren = ""
     return string
-print(hide_words("een kat loopt door het bos.", 3))
 
         
