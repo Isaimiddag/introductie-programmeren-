@@ -40,4 +40,9 @@ def hide_words(sentence: str, n: int) -> str:
             sterren = ""
     return string
 print(hide_words("een kat loopt door het bos.", 3))
+
+
+def remove_long_words(sentence: str, n: int) -> str:
+    string = ""
+    
         
