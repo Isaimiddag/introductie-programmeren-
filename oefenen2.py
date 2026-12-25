@@ -45,6 +45,7 @@ print(hide_words("een kat loopt door het bos.", 3))
 def remove_long_words(sentence: str, n: int) -> str:
     string = ""
     huidig_woord = ""
+    streepje = ""
     for letter in sentence:
         if letter != " " and letter != ".":
             huidig_woord += letter
