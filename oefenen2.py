@@ -50,5 +50,5 @@ def remove_long_words(sentence: str, n: int) -> str:
             huidig_woord += letter
         else:
             if len(huidig_woord) > 5:
-                
+                huidig_woord = _
         
