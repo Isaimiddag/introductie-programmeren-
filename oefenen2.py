@@ -48,5 +48,5 @@ def remove_long_words(sentence: str, n: int) -> str:
     for letter in sentence:
         if letter != " " and letter != ".":
             huidig_woord += letter
-            
+        
         
