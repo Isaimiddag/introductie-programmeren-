@@ -3,7 +3,7 @@ def select_multiples(words: list[str], n: int) -> list[str]:
    
        
     for word in words:
-        if len(word) > and len(word) % n == 0:
+        if len(word) > 0 and len(word) % n == 0:
             lijst.append(word)
     return lijst
 print(select_multiples(["kat", "fiets", "banaan", "", "huis"], 3))
