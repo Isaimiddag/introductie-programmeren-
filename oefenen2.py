@@ -54,4 +54,5 @@ def remove_long_words(sentence: str, n: int) -> str:
                 string += huidig_woord
             else:
                 string += huidig_woord
+            
         
