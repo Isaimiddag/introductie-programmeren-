@@ -9,15 +9,15 @@ def select_multiples(words: list[str], n: int) -> list[str]:
 print(select_multiples(["kat", "fiets", "banaan", "", "huis"], 3))
 
 
-# def longer_positions(first: list[str], second: list[str]) -> list[int]:
-#     lijst = []
-#     for i in range(len(first)):
-#         if len(first[i]) > len(second[i]):
-#             lijst.append(i)
-#         if second[i] == "":
-#             lijst.append(i)
-#     return lijst
-# print(longer_positions(["appel", "ik", "fiets", "", "boom"],["peer", "jij", "fiets"]))
+def longer_positions(first: list[str], second: list[str]) -> list[int]:
+    lijst = []
+    for i in range(len(first)):
+        if len(first[i]) > len(second[i]):
+            lijst.append(i)
+        if second[i] == "":
+            lijst.append(i)
+    return lijst
+print(longer_positions(["appel", "ik", "fiets", "", "boom"],["peer", "jij", "fiets"]))
 
 
 def hide_words(sentence: str, n: int) -> str:
