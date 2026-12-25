@@ -55,6 +55,7 @@ def remove_long_words(sentence: str, n: int) -> str:
                 string += letter
             else:
                 string += huidig_woord
+                string += letter
             huidig_woord = ""
     return string
 print(remove_long_words("de kinderen spelen buiten.", 5))
