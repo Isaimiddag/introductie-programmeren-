@@ -22,6 +22,7 @@ print(longer_positions(["appel", "ik", "fiets", "", "boom"],["peer", "jij", "fie
 
 def hide_words(sentence: str, n: int) -> str:
     string = ""
+    huidig_woord = ""
     for word in sentence:
-        huidig_woord = ""
+        if 
         
