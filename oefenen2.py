@@ -20,7 +20,7 @@ def longer_positions(first: list[str], second: list[str]) -> list[int]:
             lijst.append(i)
     return lijst
 
-print( longer_positions(["appel", "ik", "fiets", "", "boom"], ["peer", "jij", "fiets"])
+print(longer_positions(["appel", "ik", "fiets", "", "boom"], ["peer", "jij", "fiets"])
 
 def hide_words(sentence: str, n: int) -> str:
     string = ""
