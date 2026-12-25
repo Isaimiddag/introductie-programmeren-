@@ -4,4 +4,4 @@ def select_multiples(words: list[str], n: int) -> list[str]:
         if word % n == 0:
             lijst.append(word)
     return lijst
-print(select_multiples(["hallo", "ppa", "voetba", "ha"]), n)
+print(select_multiples(["hallo", "ppa", "voetba", "ha"]) n)
