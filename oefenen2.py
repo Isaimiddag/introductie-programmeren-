@@ -30,8 +30,8 @@ def hide_words(sentence: str, n: int) -> str:
                 huidig_woord == "*" * n
                 string += huidig_woord
             else:
-        string += huidig_woord
-        huidig_woord = ""
+                string += huidig_woord
+                huidig_woord = ""
     return string
 print(hide_words("een kat loopt door het bos.", 3))
 
