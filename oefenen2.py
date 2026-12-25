@@ -39,5 +39,5 @@ def hide_words(sentence: str, n: int) -> str:
             huidig_woord = ""
             sterren = ""
     return string
-print()
+print(hide_words("een kat loopt door het bos.", 3))
         
