@@ -93,12 +93,12 @@ def biggest_drop(values: list[int]) -> list[int]:
 print(biggest_drop([12, 7, 9, 3, 8, 2, 5]))
             
 def best_round(changes: list[int]) -> list[int]:
-    actuele_stand = 0
+    actuele_stand = []
     hoogste_stand = 0
     ronde = 0
     
     for i in range(0, len(changes)):
-        actuele_stand = changes[i] + changes[i+1]
+        actuele_stand.append() changes[i] + changes[i+1]
         hoogste_stand = actuele_stand.max()
             
     return [ronde, hoogste_stand]
