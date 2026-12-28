@@ -128,6 +128,7 @@ def shortest_valid(sentence: str, n: int) -> list[object]:
 print(shortest_valid("de kleine kat loopt door het bos.", 4)
 )
 
+# dag 6
 
 
 
