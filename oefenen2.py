@@ -67,7 +67,8 @@ def length_groups(words: list[str], n: int) -> list[int]:
     groter = 0
     for word in words:
         if len(word) == n:
-            
+            gelijk += 1
+        elif len(word)
             
 
 
