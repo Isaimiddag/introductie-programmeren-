@@ -87,7 +87,7 @@ def biggest_drop(values: list[int]) -> list[int]:
             biggest_drop == waarde  
             
             
-    return [index_drop, biggest_drop]
+    return [ biggest_drop]
 print(biggest_drop([12, 7, 9, 3, 8, 2, 5]))
             
             
