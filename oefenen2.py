@@ -84,7 +84,6 @@ def biggest_drop(values: list[int]) -> list[int]:
     index = 0
     if len(values) == 0 or len(values) ==1:
         return [-1, 0]
-    
     for i in range(len(values)-1):
         waarde = values[i] - values[i+1] 
         if waarde >= biggest_drop:
