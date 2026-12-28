@@ -210,8 +210,9 @@ def unique_letters(text: str) -> str:
     return string
 print(unique_letters("programmeren"))
                 
-            
-
+def longest_increasing_runs(rows: list[list[int]]) -> list[int]:
+    lijst = []
+    for 
 
 
 
