@@ -403,6 +403,3 @@ print(digits_per_word(["ab12", "123", "fiets", "a1b2c3", ""]))
 
 
 
-
-
-
