@@ -215,7 +215,7 @@ def longest_increasing_runs(rows: list[list[int]]) -> list[int]:
     record = 0
     for row in range(len(rows)):
         teller = 0
-        for getal in range(len(rows)-1):
+        for getal in range(len(row)-1):
             if rows[j-1] > rows[j]:
                 teller += 1
             if teller > record:
