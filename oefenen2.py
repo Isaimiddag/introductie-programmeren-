@@ -126,5 +126,4 @@ def shortest_valid(sentence: str, n: int) -> list[object]:
 
             index += 1
             huidig_woord = ""
-
     return [record, record_index, aantal_woorden]
