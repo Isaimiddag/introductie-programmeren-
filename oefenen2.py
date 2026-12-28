@@ -92,7 +92,8 @@ def biggest_drop(values: list[int]) -> list[int]:
     return [index, biggest_drop]
 print(biggest_drop([12, 7, 9, 3, 8, 2, 5]))
             
-            
+def best_round(changes: list[int]) -> list[int]:
+    
 
 
 
