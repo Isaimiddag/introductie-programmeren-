@@ -144,7 +144,8 @@ print(capitals_per_word(["Hallo", "UvA", "PYTHON", "fiets", ""]))
 
 def limited_frequency(text: str, n: int) -> str:
     string = ""
-    for 
+    for letter in text:
+        
                 
 
 
