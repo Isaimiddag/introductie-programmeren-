@@ -77,8 +77,8 @@ def length_groups(words: list[str], n: int) -> list[int]:
         elif len(word) > n:
             groter += 1
     return [kleiner, gelijk, groter]
-print(length_groups([], 3))
-            
+print(>>> length_groups(["kat", "fiets", "ik", "boom", "", "zon"], 3)
+[2, 2, 2])
 
 
 
