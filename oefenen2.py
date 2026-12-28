@@ -142,7 +142,8 @@ def capitals_per_word(words: list[str]) -> list[int]:
     return lijst
 print(capitals_per_word(["Hallo", "UvA", "PYTHON", "fiets", ""]))
 
-
+def limited_frequency(text: str, n: int) -> str:
+    
                 
 
 
