@@ -100,7 +100,7 @@ def best_round(changes: list[int]) -> list[int]:
             return [0, 0]
             
     for i in range(len(changes)):
-        
+        ac
         
             
 
