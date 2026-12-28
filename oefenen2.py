@@ -130,7 +130,9 @@ print(shortest_valid("de kleine kat loopt door het bos.", 4)
 
 # dag 6
 def capitals_per_word(words: list[str]) -> list[int]:
-    
+    lijst  = []
+    for word in words:
+        for 
 
 
 
