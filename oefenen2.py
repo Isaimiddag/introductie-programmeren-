@@ -80,7 +80,7 @@ def length_groups(words: list[str], n: int) -> list[int]:
 print(length_groups(["kat", "fiets", "ik", "boom", "", "zon"], 3))
 
 def biggest_drop(values: list[int]) -> list[int]:
-    index
+    index = 
     biggest_drop = 0
     
     for i in values:
