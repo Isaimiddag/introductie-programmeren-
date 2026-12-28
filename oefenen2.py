@@ -108,7 +108,7 @@ def shortest_valid(sentence: str, n: int) -> list[object]:
     index = 0
     aantal_woorden = 0
     for i in range(len(sentence)):
-        if sentence
+        if sentence[i] >= 
         
 
 
