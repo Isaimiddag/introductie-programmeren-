@@ -112,7 +112,7 @@ def shortest_valid(sentence: str, n: int) -> list[object]:
     huidig_woord = ""
     record = 0
     for letter in sentence:
-        if letter != " " or letter != ".":
+        if letter != " " and letter != ".":
             huidig_woord += letter
             if len(huidig_woord) >= n:
                 aantal_woorden +=1
