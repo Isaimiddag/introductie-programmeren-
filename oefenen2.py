@@ -117,7 +117,7 @@ def shortest_valid(sentence: str, n: int) -> list[object]:
                 if huidig_woord - n <= record - n:
                     record = huidig_woord
     return [index, aantal_woorden, record]
-print
+print(shortest_valid("de kleine kat loopt door het bos.", 4))
                 
         
         
