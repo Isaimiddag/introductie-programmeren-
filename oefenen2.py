@@ -136,7 +136,7 @@ def capitals_per_word(words: list[str]) -> list[int]:
         for letter in word:
             if letter.isupper():
                 teller += 1
-                
+            
                 
 
 
