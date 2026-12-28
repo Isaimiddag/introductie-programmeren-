@@ -127,3 +127,21 @@ def shortest_valid(sentence: str, n: int) -> list[object]:
     return [record, record_index, aantal_woorden]
 print(shortest_valid("de kleine kat loopt door het bos.", 4)
 )
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
