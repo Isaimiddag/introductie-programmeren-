@@ -98,7 +98,7 @@ def best_round(changes: list[int]) -> list[int]:
     ronde = 0
     for i in range(len(changes)):
         if len(changes) == 0:
-            return []
+            return [0, 0]
 
             
     return [ronde, hoogste_stand]
