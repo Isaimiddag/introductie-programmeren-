@@ -212,18 +212,22 @@ print(unique_letters("programmeren"))
                 
 def longest_increasing_runs(rows: list[list[int]]) -> list[int]:
     lijst = []
-    record = 0
     for row in rows:
         teller = 0
-        for getal in range(1, len(row)):
-            if row[getal -1] > rows[getal]:
+        record = 0
+        for i in range(len(row)):
+            if i == 0:
+                teller = 1
+            elif row[i] > row[i - 1]:
                 teller += 1
+            else:
+                teller = 1
+
             if teller > record:
                 record = teller
         lijst.append(record)
-    return lijst
-print(longest_increasing_runs([[1, 2, 3, 1, 2], [5, 4, 3], [2, 4, 6, 8], []]))
-                
+
+    return lijst    
                     
             
 
