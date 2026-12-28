@@ -107,6 +107,7 @@ print(biggest_drop([12, 7, 9, 3, 8, 2, 5]))
 def shortest_valid(sentence: str, n: int) -> list[object]:
     index = 0
     aantal_woorden = 0
+    huidig_woord = ""
     for letter in sentence:
         if letter != " " or letter != ".":
             
