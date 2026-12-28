@@ -150,7 +150,7 @@ def limited_frequency(text: str, n: int) -> str:
 
 def longest_runs(words: list[str]) -> list[int]:
     for i in range(len(words)):
-        for j in 
+        for j in words
 
 
 
