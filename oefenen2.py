@@ -156,14 +156,11 @@ def matching_pairs(words: list[str]) -> list[list[int]]:
 
 def limited_frequency(text: str, n: int) -> str:
     string = ""
-
     for letter in text:
         teller = 0
-
         for andere_letter in text:
             if letter == andere_letter:
                 teller += 1
-
         if teller <= n:
             string += letter
 
