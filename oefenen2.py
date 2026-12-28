@@ -213,7 +213,7 @@ print(unique_letters("programmeren"))
 def longest_increasing_runs(rows: list[list[int]]) -> list[int]:
     lijst = []
     record = 0
-    for row in range(len(rows:
+    for row in rows:
         teller = 0
         for getal in range(1, len(row)):
             if row[getal -1] > rows[getal]:
