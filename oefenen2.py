@@ -139,7 +139,8 @@ def capitals_per_word(words: list[str]) -> list[int]:
         lijst.append(teller)
     return lijst
 print(capitals_per_word(["Hallo", "UvA", "PYTHON", "fiets", ""]))
-        
+
+   
                 
 
 
