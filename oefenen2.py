@@ -144,7 +144,7 @@ print(capitals_per_word(["Hallo", "UvA", "PYTHON", "fiets", ""]))
 
 def matching_pairs(words: list[str]) -> list[list[int]]:
     lijst = []
-    for i in words:
+    for i in range(len(words)):
         for letter in word:
             if letter
                 
