@@ -98,7 +98,7 @@ def best_round(changes: list[int]) -> list[int]:
     ronde = 0
     
     for i in range(0, len(changes)):
-        actuele_stand =  changes[i] > hoogste_stand:
+        actuele_stand =  changes[i] + changes[i:
             hoogste_stand = actuele_stand + changes[i]
             ronde = i
             
