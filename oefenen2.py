@@ -220,6 +220,7 @@ def longest_increasing_runs(rows: list[list[int]]) -> list[int]:
                 teller += 1
                 if teller > record:
                     record = teller
+                    
             
 
 
