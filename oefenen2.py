@@ -110,34 +110,21 @@ def shortest_valid(sentence: str, n: int) -> list[object]:
     index = 0
     aantal_woorden = 0
     huidig_woord = ""
-    record = 0
+    record = ""
+    record_index = -1
+
     for letter in sentence:
         if letter != " " and letter != ".":
             huidig_woord += letter
+        else:
             if len(huidig_woord) >= n:
-                aantal_woorden +=1
-                if len(huidig_woord) - n <= record - n:
+                aantal_woorden += 1
+
+                if record == "" or len(huidig_woord) < len(record):
                     record = huidig_woord
-    return [index, aantal_woorden, record]
-print(shortest_valid("de kleine kat loopt door het bos.", 4))
-                
-        
-        
-            
-            
-        
+                    record_index = index
 
+            index += 1
+            huidig_woord = ""
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+    return [record, record_index, aantal_woorden]
