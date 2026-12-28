@@ -92,17 +92,17 @@ def biggest_drop(values: list[int]) -> list[int]:
     return [index, biggest_drop]
 print(biggest_drop([12, 7, 9, 3, 8, 2, 5]))
             
-# def best_round(changes: list[int]) -> list[int]:
-#     actuele_stand = 0
-#     hoogste_stand = 0
-#     ronde = 0
-#     if len(changes) == 0:
-#             return [0, 0]
+def best_round(changes: list[int]) -> list[int]:
+    actuele_stand = 0
+    hoogste_stand = 0
+    ronde = 0
+    if len(changes) == 0:
+            return [0, 0]
             
-#     for i in range(len(changes)):
-#     # leg deze opgave duidelijk uit
+    for i in range(len(changes)):
+    # leg deze opgave duidelijk uit
         
-#     return [ronde, hoogste_stand]
+    return [ronde, hoogste_stand]
           
 def shortest_valid(sentence: str, n: int) -> list[object]:
     index = 0
