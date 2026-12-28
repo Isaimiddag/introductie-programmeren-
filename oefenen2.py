@@ -206,7 +206,9 @@ def unique_letters(text: str) -> str:
             if letter == andere_letter:
                 teller += 1
             if teller <= 1:
-                
+                string += letter
+    return string
+print()
                 
             
 
