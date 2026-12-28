@@ -99,7 +99,8 @@ def best_round(changes: list[int]) -> list[int]:
     lijst = []
 
     for] i in range(len(changes)):
-        if actuele_stand + 
+        if actuele_stand + changes[i] > hoogste_stand:
+            
 
 
 
