@@ -228,7 +228,7 @@ def longest_increasing_runs(rows: list[list[int]]) -> list[int]:
         lijst.append(record)
 
     return lijst    
-print(longest_increasing_runs([1,2,4,5,6,7,8,7,6,5,4,3]))
+print(longest_increasing_runs([1,2,4,5,6,7,8,7,6,5,4,3], [1,2,3]))
 
 
 
