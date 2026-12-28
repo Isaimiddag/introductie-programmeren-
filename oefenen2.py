@@ -146,7 +146,7 @@ def matching_pairs(words: list[str]) -> list[list[int]]:
     lijst = []
     for i in range(len(words)):
         for j in range(len(words)):
-            if letter
+            if 
                 
 
 
