@@ -198,7 +198,9 @@ def digits_per_word(words: list[str]) -> list[int]:
     return lijst 
 print(digits_per_word(["ab12", "123", "fiets", "a1b2c3", ""]))
 
-
+def unique_letters(text: str) -> str:
+    string = ""
+    for 
 
 
 
