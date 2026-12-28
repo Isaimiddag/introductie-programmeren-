@@ -81,7 +81,7 @@ print(length_groups(["kat", "fiets", "ik", "boom", "", "zon"], 3))
 
 def biggest_drop(values: list[int]) -> list[int]:
     for i in values:
-        if 
+        if values[i]
 
 
 
