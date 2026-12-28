@@ -96,13 +96,15 @@ def best_round(changes: list[int]) -> list[int]:
     actuele_stand = 0
     hoogste_stand = 0
     ronde = 0
-    if len(changes) == 0:
-            return [0, 0]
-            
+
     for i in range(len(changes)):
-    # leg deze opgave duidelijk uit
-        
-    return [ronde, hoogste_stand]
+        actuele_stand += changes[i]
+
+        if actuele_stand > hoogste_stand:
+            hoogste_stand = actuele_stand
+            ronde = i + 1
+
+    return [hoogste_stand, ronde]
           
 def shortest_valid(sentence: str, n: int) -> list[object]:
     index = 0
