@@ -114,7 +114,7 @@ def shortest_valid(sentence: str, n: int) -> list[object]:
             huidig_woord += letter
             if huidig_woord >= n:
                 aantal_woorden +=1
-                if huidig_woord - n < record -n
+                if huidig_woord - n < record -n 
                 
         
         
