@@ -103,7 +103,7 @@ def best_round(changes: list[int]) -> list[int]:
             ronde = i
             
     return [ronde, hoogste_stand]
-            
+print(best_round([4, -2, 7, -5, 5, -3]))            
 
 
 
