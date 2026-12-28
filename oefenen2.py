@@ -169,11 +169,9 @@ def limited_frequency(text: str, n: int) -> str:
 
 def longest_runs(words: list[str]) -> list[int]:
     lijst = []
-
     for word in words:
         teller = 0
         record = 0
-
         for j in range(len(word)):
             if j == 0:
                 teller = 1
@@ -184,7 +182,6 @@ def longest_runs(words: list[str]) -> list[int]:
 
             if teller > record:
                 record = teller
-
         lijst.append(record)
 
     return lijst
