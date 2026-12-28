@@ -195,7 +195,7 @@ def digits_per_word(words: list[str]) -> list[int]:
             if char.isdigit():
                 teller += 1
     return lijst 
-print()
+print(digits_per_word(["ab12", "123", "fiets", "a1b2c3", ""]))
 
 
 
