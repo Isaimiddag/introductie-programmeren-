@@ -98,6 +98,7 @@ def best_round(changes: list[int]) -> list[int]:
     ronde = 0
     if len(changes) == 0:
             return [0, 0]
+            
     for i in range(len(changes)):
         
             
