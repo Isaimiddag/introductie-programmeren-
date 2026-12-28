@@ -208,7 +208,7 @@ def unique_letters(text: str) -> str:
             if teller <= 1:
                 string += letter
     return string
-print()
+print(unique_letters("programmeren"))
                 
             
 
