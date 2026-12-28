@@ -61,6 +61,8 @@ def remove_long_words(sentence: str, n: int) -> str:
 print(remove_long_words("de kinderen spelen buiten.", 5))
 
 # dag 5
+def length_groups(words: list[str], n: int) -> list[int]:
+    
 
 
 
