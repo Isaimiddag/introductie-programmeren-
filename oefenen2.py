@@ -200,7 +200,7 @@ print(digits_per_word(["ab12", "123", "fiets", "a1b2c3", ""]))
 
 def unique_letters(text: str) -> str:
     string = ""
-    for letter in string: 
+    for letter in text: 
         teller = 0 
         for andere_letter in string:
             if letter == andere_letter:
