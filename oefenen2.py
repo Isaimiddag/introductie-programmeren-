@@ -205,8 +205,8 @@ def unique_letters(text: str) -> str:
         for andere_letter in string:
             if letter == andere_letter:
                 teller += 1
-                if teller == 1:
-                    string += letter
+        if teller == 1:
+            string += letter
     return string
 print(unique_letters("programmeren"))
                 
