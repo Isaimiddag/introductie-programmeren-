@@ -228,8 +228,7 @@ def longest_increasing_runs(rows: list[list[int]]) -> list[int]:
         lijst.append(record)
 
     return lijst    
-                    
-            
+print()
 
 
 
