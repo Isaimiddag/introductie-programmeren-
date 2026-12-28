@@ -185,6 +185,8 @@ def longest_runs(words: list[str]) -> list[int]:
         lijst.append(record)
 
     return lijst
+    
+    
 def digits_per_word(words: list[str]) -> list[int]:
 
 
