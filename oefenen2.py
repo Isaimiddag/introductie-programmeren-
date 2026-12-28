@@ -100,7 +100,7 @@ def best_round(changes: list[int]) -> list[int]:
     for i in range(0, len(changes)):
         actuele_stand.append(changes[i] + changes[i+1])
         for i in range(len(actuele_stand)):
-            if actuele_stand[i] > getal[i-1]:
+            if actuele_stand[i] > actuele_stand[i-1]:
                 hoogste_stand = getal[i]
                 ronde = i
             
