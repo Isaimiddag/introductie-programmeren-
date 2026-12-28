@@ -105,8 +105,10 @@ print(biggest_drop([12, 7, 9, 3, 8, 2, 5]))
 #     return [ronde, hoogste_stand]
           
 def shortest_valid(sentence: str, n: int) -> list[object]:
-    
+    index = 0
+    aantal_woorden = 0
     for i in range(len(sentence)):
+        
         
 
 
