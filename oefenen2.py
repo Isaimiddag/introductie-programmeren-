@@ -202,7 +202,7 @@ def unique_letters(text: str) -> str:
     string = ""
     for letter in text: 
         teller = 0 
-        for andere_letter in string:
+        for andere_letter in text:
             if letter == andere_letter:
                 teller += 1
         if teller <= 1:
