@@ -222,7 +222,7 @@ def longest_increasing_runs(rows: list[list[int]]) -> list[int]:
                 record = teller
         lijst.append(record)
     return lijst
-
+print(longest_increasing_runs([[1, 2, 3, 1, 2], [5, 4, 3], [2, 4, 6, 8], []]))
                 
                     
             
