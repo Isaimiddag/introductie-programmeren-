@@ -152,7 +152,7 @@ def longest_runs(words: list[str]) -> list[int]:
     for i in range(len(words)):
         for j in range(len(words[i])):
             if words[i][j] == words[i][j+1]:
-                t
+                
 
 
 
