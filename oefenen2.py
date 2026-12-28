@@ -142,7 +142,17 @@ def capitals_per_word(words: list[str]) -> list[int]:
     return lijst
 print(capitals_per_word(["Hallo", "UvA", "PYTHON", "fiets", ""]))
 
+def matching_pairs(words: list[str]) -> list[list[int]]:
+    lijst = []
 
+    for i in range(len(words)):
+        for j in range(len(words)):
+            if i != j:
+                if len(words[i]) > 0 and len(words[j]) > 0:
+                    if words[i][-1] == words[j][0]:
+                        lijst.append([i, j])
+
+    return lijst
 
 def limited_frequency(text: str, n: int) -> str:
     string = ""
