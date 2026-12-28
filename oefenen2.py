@@ -62,6 +62,7 @@ print(remove_long_words("de kinderen spelen buiten.", 5))
 
 # dag 5
 def length_groups(words: list[str], n: int) -> list[int]:
+    gelijk = 
     for word in words:
         if len(word) == n:
             
