@@ -261,7 +261,7 @@ def build_message(a: str, b: str, instructions: str) -> str:
             print(a[i], b[i])
         else:
             if instructions is A:
-                string += 
+                string += a[i]
             
 
 
