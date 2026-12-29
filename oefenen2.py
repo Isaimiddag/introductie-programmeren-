@@ -279,7 +279,7 @@ def mask_longest_runs(words: list[str]) -> list[str]:
         string = ""
         record = 0
         for i in range(len(word)):
-            if 
+            if letter
 
 
 
