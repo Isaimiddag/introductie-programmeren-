@@ -251,7 +251,7 @@ def separate_duplicates(text: str, separator: str) -> str:
         else:
             string += text[i]
     return 
-
+print(separate_duplicates("appel", "-"))
             
 
 
