@@ -240,7 +240,7 @@ def move_digits(text: str) -> str:
         else:
             string += char
     return string
-print()
+print(move_digits("a1bc2d3e"))
 
 
 
