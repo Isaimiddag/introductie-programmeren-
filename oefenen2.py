@@ -264,7 +264,7 @@ def build_message(a: str, b: str, instructions: str) -> str:
         elif instructions == "X":
             string += a[i] + b[i]
         else:
-        if i < len(a):
+            if i < len(a):
             print(a[i])
         elif i < len(b):
             print(b[i])
