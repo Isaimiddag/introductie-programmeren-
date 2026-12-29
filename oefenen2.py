@@ -265,37 +265,48 @@ def build_message(a: str, b: str, instructions: str) -> str:
 print(build_message("abcdef", "1234", "AXBXBA"))
             
 def mask_longest_runs(words: list[str]) -> list[str]:
-    
     lijst = []
+
     for word in words:
         teller = 0
-        string = ""
         record = 0
+        string = ""
+        reeks = ""
+
+        # Fase 1: bepaal de maximale lengte
         for i in range(len(word)):
-            if letter[i] == letter[i+1]:
-                teller += 1 
-                string += letter[i]
-            if teller >= record:
-                string == "*"
-                lijst.append(string)
+            if i == 0:
+                teller = 1
+            elif word[i] == word[i-1]:
+                teller += 1
             else:
-                lijst.append(letter[i])
+                teller = 1
+
+            if teller > record:
+                record = teller
+
+        # Fase 2: bouw de nieuwe string
+        for i in range(len(word)):
+            if i == 0 or word[i] == word[i-1]:
+                reeks += word[i]
+            else:
+                if len(reeks) == record:
+                    string += "*"
+                else:
+                    string += reeks
+
+                reeks = word[i]
+
+        # Verwerk de laatste reeks
+        if reeks != "":
+            if len(reeks) == record:
+                string += "*"
+            else:
+                string += reeks
+
+        lijst.append(string)
+
     return lijst
-
-                
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
