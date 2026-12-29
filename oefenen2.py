@@ -284,7 +284,9 @@ def mask_longest_runs(words: list[str]) -> list[str]:
                 string += letter[i]
             if teller >= record:
                 string == "*"
+                lijst.append(string)
             else:
+                lijst.append(letter[i])
                 
 
 
