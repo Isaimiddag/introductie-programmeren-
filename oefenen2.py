@@ -340,14 +340,6 @@ def longest_run_text(words: list[str]) -> list[str]:
                 record = huidige_reeks
         lijst.append(record)
     return lijst
-
-    
-        
-    
-    
-    
-    
-
 print(longest_run_text(["aaabbc", "appel", "aabb", "fiets", ""]))
 
 
