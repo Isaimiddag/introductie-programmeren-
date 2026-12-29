@@ -312,10 +312,10 @@ def mark_changes(text: str, separator: str) -> str:
             string += text[i]
         else:
             string += text[i]
-
-        
     return string
 print(mark_changes("aaabbc", "-"))
+
+
 
 
 
