@@ -319,7 +319,12 @@ print(mark_changes("aaabbc", "-"))
 def select_characters(a: str, b: str, choices: list[int]) -> str:
     string = ""
     for i in range(len(choices)):
-        
+        if (instructions[i] == "A" or instructions[i] == "X") and i < len(a):
+            string += a[i]
+
+        if (instructions[i] == "B" or instructions[i] == "X") and i < len(b):
+            string += b[i]
+    return string
 
 
 
