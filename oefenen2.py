@@ -506,3 +506,5 @@ print(select_characters("ab", "1234", [3, 3, 3, 3]))
 
 
 
+
+
