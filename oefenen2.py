@@ -334,7 +334,7 @@ def longest_run_text(words: list[str]) -> list[str]:
         record = ""
         huidige_reeks = ""
         for i in range(len(word)):
-            if word[i-1] == word[i]:
+            if word[i] == word[i]:
                 huidige_reeks += word[i-1]
                 
             if len(huidige_reeks) > len(record):
