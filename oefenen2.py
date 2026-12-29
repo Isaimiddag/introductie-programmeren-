@@ -309,7 +309,9 @@ def mark_changes(text: str, separator: str) -> str:
     for i in range(len(text)-1):
         if text[i] != text[i+1]:
             string += separator
-        string += 
+        string += text[i]
+    return string
+print()
 
 
 
