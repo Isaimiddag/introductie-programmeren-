@@ -329,7 +329,10 @@ def select_characters(a: str, b: str, choices: list[int]) -> str:
 print(select_characters("ab", "1234", [3, 3, 3, 3]))
 
 def longest_run_text(words: list[str]) -> list[str]:
+    lijst = []
     for word in words:
+        record = 0
+        
         
     
     
