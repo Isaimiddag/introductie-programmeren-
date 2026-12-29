@@ -265,8 +265,8 @@ def build_message(a: str, b: str, instructions: str) -> str:
             string += a[i] + b[i]
         else:
             if i < len(a):
-            print(a[i])
-        elif i < len(b):
+                print(a[i])
+            elif i < len(b):
             print(b[i])
     return string
 print(build_message("abcdef", "1234", "AXBXBA"))
