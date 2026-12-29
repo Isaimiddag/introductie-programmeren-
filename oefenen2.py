@@ -283,7 +283,7 @@ def mask_longest_runs(words: list[str]) -> list[str]:
                 teller += 1 
                 string += letter[i]
             if teller > record:
-                string 
+                string == 
 
 
 
