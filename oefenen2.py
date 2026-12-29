@@ -267,7 +267,7 @@ def build_message(a: str, b: str, instructions: str) -> str:
             elif instructions == X:
                 string += a[i] + b[i]
     return string
-print()
+print(build_message("abcdef", "1234", "AXBXBA"))
             
 
 
