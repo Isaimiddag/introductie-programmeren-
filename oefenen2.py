@@ -247,9 +247,8 @@ def separate_duplicates(text: str, separator: str) -> str:
     for i in range(len(text)):
         if i > 0 and text[i-1] == text[i]:
             string += separator
-            string += text[i]
-        else:
-            string += text[i]
+        string += text[i]
+        
     return string
 print(separate_duplicates("aaabbcccc", "*"))
       
