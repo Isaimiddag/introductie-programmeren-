@@ -237,7 +237,10 @@ def move_digits(text: str) -> str:
     for char in text:
         if char.isdigit():
             string += char += string 
-            
+        else:
+            string += char
+    return string
+print()
 
 
 
