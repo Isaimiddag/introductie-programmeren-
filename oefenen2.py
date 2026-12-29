@@ -258,7 +258,8 @@ def build_message(a: str, b: str, instructions: str) -> str:
     string = ""
     for i in range(len(instructions)):
         if i < len(a):
-            print(a[i], b[i])
+            print(a[i])
+        elif 
         else:
             if instructions == "A":
                 string += a[i]
