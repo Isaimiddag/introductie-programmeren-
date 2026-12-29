@@ -307,7 +307,7 @@ def mask_longest_runs(words: list[str]) -> list[str]:
 def mark_changes(text: str, separator: str) -> str:
     string = ""
     for i in range(len(text)):
-        if i 
+        if text[i] != text
 
 
 
