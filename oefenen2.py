@@ -330,6 +330,11 @@ print(select_characters("ab", "1234", [3, 3, 3, 3]))
 
 def longest_run_text(words: list[str]) -> list[str]:
     
+    
+    
+    
+
+print(longest_run_text(["aaabbc", "appel", "aabb", "fiets", ""]))
 
 
 
