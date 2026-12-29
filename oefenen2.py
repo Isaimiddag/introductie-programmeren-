@@ -306,11 +306,11 @@ def mask_longest_runs(words: list[str]) -> list[str]:
 
 def mark_changes(text: str, separator: str) -> str:
     string = ""
-    for i in range(len(text)-1):
+    for i in range(len(text)):
         if text[i] != text[i+1]:
             string += separator
         string += text[i]
-        string += text[i-1] 
+        
     return string
 print(mark_changes("aaabbc", "-"))
 
