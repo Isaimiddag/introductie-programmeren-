@@ -308,8 +308,9 @@ def mark_changes(text: str, separator: str) -> str:
     string = ""
     for i in range(len(text)):
         if text[i] == text[i+1]:
-            
-        string += text[i]
+            string += text[i]
+        else:
+            string += separator
         
     return string
 print(mark_changes("aaabbc", "-"))
