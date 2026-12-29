@@ -332,7 +332,7 @@ def longest_run_text(words: list[str]) -> list[str]:
     lijst = []
     for word in words:
         record = 0
-        
+        huidige_reeks = ""
         
     
     
