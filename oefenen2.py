@@ -311,7 +311,7 @@ def mark_changes(text: str, separator: str) -> str:
             string += separator
         string += text[i]
     return string
-print()
+print(mark_changes("aaabbc", "-"))
 
 
 
