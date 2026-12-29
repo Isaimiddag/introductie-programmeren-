@@ -296,16 +296,13 @@ def mask_longest_runs(words: list[str]) -> list[str]:
                     string += reeks
 
                 reeks = word[i]
-
         # Verwerk de laatste reeks
         if reeks != "":
             if len(reeks) == record:
                 string += "*"
             else:
                 string += reeks
-
         lijst.append(string)
-
     return lijst
 
 
