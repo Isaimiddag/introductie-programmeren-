@@ -257,7 +257,7 @@ print(separate_duplicates("aaabbcccc", "*"))
 def build_message(a: str, b: str, instructions: str) -> str:
     string = ""
     for i in range(len(a)):
-        if len(a) < len(b):
+        if i < len(b):
             
 
 
