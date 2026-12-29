@@ -281,7 +281,7 @@ def mask_longest_runs(words: list[str]) -> list[str]:
         for i in range(len(word)):
             if letter[i] == letter[i+1]:
                 teller +=1 
-                
+                if 
 
 
 
