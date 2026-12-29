@@ -310,8 +310,6 @@ def mark_changes(text: str, separator: str) -> str:
         if text[i-1] != text[i]:
             string += text[i]
             string += separator
-            
-    
         else:
             string += separator
             string += text[i]
