@@ -312,6 +312,7 @@ def mark_changes(text: str, separator: str) -> str:
     
         else:
             string += separator
+            
         
     return string
 print(mark_changes("aaabbc", "-"))
