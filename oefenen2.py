@@ -244,7 +244,7 @@ print(move_digits("a1bc2d3e"))
 
 def separate_duplicates(text: str, separator: str) -> str:
     string = ""
-    for i in text:
+    for i in range(len(text:
         if char 
 
 
