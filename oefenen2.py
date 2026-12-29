@@ -331,7 +331,7 @@ print(select_characters("ab", "1234", [3, 3, 3, 3]))
 def longest_run_text(words: list[str]) -> list[str]:
     lijst = []
     for word in words:
-        record = 0
+        record = ""
         huidige_reeks = ""
         for i in range(len(word)-1):
             if word[i] == word[i+1]:
