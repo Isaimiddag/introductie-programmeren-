@@ -323,7 +323,8 @@ def select_characters(a: str, b: str, choices: list[int]) -> str:
             string += b[i]
         if (choices[i] == 1 or choices[i] == 3) and i < len(a):
             string += a[i]
-        if choices[i] == 0 or cho
+        if choices[i] == 0:
+            
     return string
 
 
