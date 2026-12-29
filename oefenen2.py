@@ -273,9 +273,10 @@ print(build_message("abcdef", "1234", "AXBXBA"))
             
 def mask_longest_runs(words: list[str]) -> list[str]:
     record = 0
+    lijst = []
     for word in words:
         teller = 0
-        string = 
+        string = ""
 
 
 
