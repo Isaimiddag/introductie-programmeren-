@@ -314,7 +314,7 @@ def mark_changes(text: str, separator: str) -> str:
         else:
             string += text[i]
     return string
-print(mark_changes("abc", "*"))
+print(mark_changes(mark_changes("", "-")))
 
 
 
