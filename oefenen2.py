@@ -252,8 +252,9 @@ def separate_duplicates(text: str, separator: str) -> str:
             string += text[i]
     return string
 print(separate_duplicates("aaabbcccc", "*"))
+      
             
-
+def build_message(a: str, b: str, instructions: str) -> str:
 
 
 
