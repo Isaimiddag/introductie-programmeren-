@@ -311,7 +311,6 @@ def mark_changes(text: str, separator: str) -> str:
             string += text[i]
             string += separator
         else:
-            string += separator
             string += text[i]
 
         
