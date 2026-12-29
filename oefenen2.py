@@ -326,7 +326,7 @@ def select_characters(a: str, b: str, choices: list[int]) -> str:
         if choices[i] == 0:
             string += ""
     return string
-
+print(select_characters("abcd", "123", [1, 3, 0, 3]))
 
 
 
