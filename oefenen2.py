@@ -255,18 +255,14 @@ print(separate_duplicates("aaabbcccc", "*"))
             
 def build_message(a: str, b: str, instructions: str) -> str:
     string = ""
+
     for i in range(len(instructions)):
-        if i < len(a):
-                print(a[i])
-            elif i < len(b):
-                print(b[i])
-        else:
-            if instructions[i] == "A":
-                string += a[i]
-            elif instructions[i] == "B":
-                string += b[i]
-            elif instructions[i] == "X":
-                string += a[i] + b[i]
+        if (instructions[i] == "A" or instructions[i] == "X") and i < len(a):
+            string += a[i]
+
+        if (instructions[i] == "B" or instructions[i] == "X") and i < len(b):
+            string += b[i]
+
     return string
 print(build_message("abcdef", "1234", "AXBXBA"))
             
