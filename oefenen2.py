@@ -318,7 +318,7 @@ print(mark_changes("aaabbc", "-"))
 
 def select_characters(a: str, b: str, choices: list[int]) -> str:
     string = ""
-    for i in range(len())
+    for i in range(len(a))
 
 
 
