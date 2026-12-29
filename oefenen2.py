@@ -288,7 +288,7 @@ def mask_longest_runs(words: list[str]) -> list[str]:
             else:
                 lijst.append(letter[i])
     return lijst
-print()
+
                 
 
 
