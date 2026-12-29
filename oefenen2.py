@@ -250,6 +250,8 @@ def separate_duplicates(text: str, separator: str) -> str:
             string += separator
         else:
             string += text[i]
+    return 
+
             
 
 
