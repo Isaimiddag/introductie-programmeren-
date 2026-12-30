@@ -375,7 +375,7 @@ def two_capital_positions(sentence: str) -> list[int]:
     lijst = []
     for i in range(len(sentence)):
         if sentence[i] != " " and sentence[i] != ".":
-            if 
+            
             if string
             
             
