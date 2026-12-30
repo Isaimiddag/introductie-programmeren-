@@ -367,7 +367,7 @@ def middle_letters(sentence: str) -> str:
         tijdelijke = ""
      
     return string
-print()
+print(middle_letters("Hallo ik ben isai en ike vind voetbal tof"))
             
 
             
