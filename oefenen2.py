@@ -356,6 +356,7 @@ for letter in zin:
     else:
         print(woord)
         woord = ""
+        
 def middle_letters(sentence: str) -> str:
   
 
