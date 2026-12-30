@@ -355,6 +355,7 @@ def woord_maken(text):
         else:
             print(woord)
             woord = ""
+    return woord
 print(woord_maken("De kat slaapt."))
 
 
