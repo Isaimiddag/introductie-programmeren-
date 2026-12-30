@@ -365,6 +365,8 @@ def middle_letters(sentence: str) -> str:
             tijdelijke += letter
             if 
             
+
+            
   
 
 
