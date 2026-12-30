@@ -350,7 +350,7 @@ print(longest_run_text(["aaabbc", "appel", "aabb", "fiets", ""]))
 
 woord = ""
 zin = "De kat slaapt."
-for letter in woord: 
+for letter in zin: 
     if letter != " " and letter != ".":
         woord += letter
     else:
