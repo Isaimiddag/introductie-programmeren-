@@ -350,7 +350,9 @@ print(longest_run_text(["aaabbc", "appel", "aabb", "fiets", ""]))
 def word_maken(text):
     woord = ""
     for letter in woord: 
-        if letter != " " and 
+        if letter != " " and letter != ".":
+            woord += letter
+            
 
 
 
