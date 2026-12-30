@@ -371,6 +371,42 @@ def middle_letters(sentence: str) -> str:
 print(middle_letters("Hallo ik ben isai en ike vind voetbal tof"))
 
 
+def two_capital_positions(sentence: str) -> list[int]:
+    lijst = []
+    
+    for i in range(len(sentence)):
+        if sentence[i] != " " and sentence[i] != ".":
+            if 
+            if string
+            
+            
+
+            
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
