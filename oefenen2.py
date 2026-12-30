@@ -357,7 +357,6 @@ for letter in woord:
         print(woord)
         woord = ""
   
-print(woord_maken("De kat slaapt."))
 
 
 
