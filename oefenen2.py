@@ -348,16 +348,17 @@ def longest_run_text(words: list[str]) -> list[str]:
 print(longest_run_text(["aaabbc", "appel", "aabb", "fiets", ""]))
 
 
-woord = ""
-zin = "De kat slaapt."
-for letter in zin: 
-    if letter != " " and letter != ".":
-        woord += letter
-    else:
-        print(woord)
-        woord = ""
+# woord = ""
+# zin = "De kat slaapt."
+# for letter in zin: 
+#     if letter != " " and letter != ".":
+#         woord += letter
+#     else:
+#         print(woord)
+#         woord = ""
         
 def middle_letters(sentence: str) -> str:
+    
   
 
 
