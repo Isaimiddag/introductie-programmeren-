@@ -347,14 +347,14 @@ def longest_run_text(words: list[str]) -> list[str]:
     return lijst
 print(longest_run_text(["aaabbc", "appel", "aabb", "fiets", ""]))
 
-def woord_maken(text):
-    woord = ""
-    for letter in woord: 
-        if letter != " " and letter != ".":
-            woord += letter
-        else:
-            print(woord)
-            woord = ""
+
+woord = ""
+for letter in woord: 
+    if letter != " " and letter != ".":
+        woord += letter
+    else:
+        print(woord)
+        woord = ""
     return woord
 print(woord_maken("De kat slaapt."))
 
