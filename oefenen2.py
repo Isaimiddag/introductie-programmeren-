@@ -387,7 +387,7 @@ def two_capital_positions(sentence: str) -> list[int]:
             
         else:
             if teller == 2:
-                lijst.append
+                lijst.append(index)
             teller = 0
             woord = ""
 
