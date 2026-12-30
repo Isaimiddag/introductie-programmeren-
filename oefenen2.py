@@ -392,7 +392,7 @@ def two_capital_positions(sentence: str) -> list[int]:
             teller = 0
           
     return lijst 
-print(two_capital_positions("HAllo ik Ben IsaI"))
+print(two_capital_positions("HAllo ik Ben IsaI."))
             
 
             
