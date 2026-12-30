@@ -349,13 +349,14 @@ print(longest_run_text(["aaabbc", "appel", "aabb", "fiets", ""]))
 
 
 woord = ""
+zin = "De kat slaapt."
 for letter in woord: 
     if letter != " " and letter != ".":
         woord += letter
     else:
         print(woord)
         woord = ""
-    return woord
+  
 print(woord_maken("De kat slaapt."))
 
 
