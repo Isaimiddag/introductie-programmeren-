@@ -354,7 +354,7 @@ def word_maken(text):
             woord += letter
         else:
             print(woord)
-            
+            woord = ""
 
 
 
