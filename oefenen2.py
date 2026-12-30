@@ -352,6 +352,8 @@ def word_maken(text):
     for letter in woord: 
         if letter != " " and letter != ".":
             woord += letter
+        else:
+            print(woord)
             
 
 
