@@ -372,7 +372,7 @@ def middle_letters(sentence: str) -> str:
             tijdelijke = ""
 
     return string
-print(middle_letters("Hallo ik ben isai en ike vind voetbal tof"))
+print(middle_letters("Hallo ik ben isai en ike vind voetbal tof."))
 
 
 def two_capital_positions(sentence: str) -> list[int]:
