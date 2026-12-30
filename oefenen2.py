@@ -386,7 +386,7 @@ def two_capital_positions(sentence: str) -> list[int]:
             woord = ""
 
     return lijst 
-print(two_capital_positions())
+print(two_capital_positions("HAllo ik Ben IsaI"))
             
 
             
