@@ -379,7 +379,8 @@ def two_capital_positions(sentence: str) -> list[int]:
             woord += sentence[i]
             if woord.isupper():
                 teller +=1 
-                if teller == 2
+                if teller == 2:
+                    
             if string
             
             
