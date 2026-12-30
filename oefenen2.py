@@ -356,6 +356,7 @@ for letter in woord:
     else:
         print(woord)
         woord = ""
+    
   
 
 
