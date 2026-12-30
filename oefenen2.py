@@ -382,7 +382,7 @@ def two_capital_positions(sentence: str) -> list[int]:
     index = 0
     for letter in sentence:
         if letter != " " and letter != ".":
-            woord += sentence[i]
+            woord += letter
             
         else:
             if sentence[i].isupper():
