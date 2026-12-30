@@ -367,6 +367,7 @@ def middle_letters(sentence: str) -> str:
         tijdelijke = ""
      
     return string
+print()
             
 
             
