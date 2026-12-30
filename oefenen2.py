@@ -355,9 +355,7 @@ print(longest_run_text(["aaabbc", "appel", "aabb", "fiets", ""]))
 #         woord += letter
 #     else:
 #         print(woord)
-#         woord = ""
-   
-print(%5)     
+     
 
             
 
