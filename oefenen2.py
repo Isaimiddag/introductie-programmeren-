@@ -356,7 +356,7 @@ for letter in zin:
     else:
         print(woord)
         woord = ""
-    
+
   
 
 
