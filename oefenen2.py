@@ -357,16 +357,21 @@ print(longest_run_text(["aaabbc", "appel", "aabb", "fiets", ""]))
 #         print(woord)
      
 def middle_letters(sentence: str) -> str:
+def middle_letters(sentence: str) -> str:
     string = ""
     tijdelijke = ""
+
     for i in range(len(sentence)):
         if sentence[i] != " " and sentence[i] != ".":
             tijdelijke += sentence[i]
+
+        else:
             if len(tijdelijke) % 2 == 1:
                 midden = len(tijdelijke) // 2
                 string += tijdelijke[midden]
-        tijdelijke = ""
-     
+
+            tijdelijke = ""
+
     return string
 print(middle_letters("Hallo ik ben isai en ike vind voetbal tof"))
 
