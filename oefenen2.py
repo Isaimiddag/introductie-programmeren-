@@ -360,7 +360,7 @@ print(longest_run_text(["aaabbc", "appel", "aabb", "fiets", ""]))
 def middle_letters(sentence: str) -> str:
     string = ""
     for letter in sentence:
-        if letter 
+        if letter != 
   
 
 
