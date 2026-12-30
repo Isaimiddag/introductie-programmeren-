@@ -365,7 +365,7 @@ def middle_letters(sentence: str) -> str:
             if len(tijdelijke) % 2 == 1:
                 string += len(tijdelijke) // 2
                 
-    tijdelijke = ""
+            tijdelijke = ""
      
     return string
 print(middle_letters("Hallo ik ben isai en ike vind voetbal tof"))
