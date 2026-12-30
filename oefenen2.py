@@ -387,9 +387,10 @@ def two_capital_positions(sentence: str) -> list[int]:
         else:
             if teller == 2:
                 lijst.append(index)
+                
+            index += 1
             teller = 0
-           
-
+          
     return lijst 
 print(two_capital_positions("HAllo ik Ben IsaI"))
             
