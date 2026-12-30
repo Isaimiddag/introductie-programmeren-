@@ -360,7 +360,7 @@ def middle_letters(sentence: str) -> str:
     string = ""
     for i in range(len(sentence):
         tijdelijke = ""
-        if sentence[i] != " " and letter != ".":
+        if sentence[i] != " " and sentence[i] != ".":
             tijdelijke += letter
             if len(tijdelijke) % 2 == 1:
                 midden = len(tijdelijke) // 2
