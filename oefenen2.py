@@ -357,7 +357,6 @@ print(longest_run_text(["aaabbc", "appel", "aabb", "fiets", ""]))
 #         print(woord)
      
 def middle_letters(sentence: str) -> str:
-def middle_letters(sentence: str) -> str:
     string = ""
     tijdelijke = ""
 
