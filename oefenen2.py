@@ -381,7 +381,7 @@ def two_capital_positions(sentence: str) -> list[int]:
     teller = 0
     index = 0
     for letter in sentence:
-        if letter != " " and sentence[i] != ".":
+        if letter != " " and letter != ".":
             woord += sentence[i]
             
         else:
