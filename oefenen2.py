@@ -372,7 +372,8 @@ print(middle_letters("Hallo ik ben isai en ike vind voetbal tof"))
 
 
 def two_capital_positions(sentence: str) -> list[int]:
-    
+    lijst = []
+    for 
 
             
   
