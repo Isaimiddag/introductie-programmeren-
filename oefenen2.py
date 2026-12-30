@@ -362,7 +362,7 @@ def middle_letters(sentence: str) -> str:
         tijdelijke = ""
         if letter != " " and letter != ".":
             tijdelijke += letter
-            if tijdelijke %
+            if tijdelijke % == 1
             
 
             
