@@ -458,7 +458,7 @@ def longer_than_neighbours(sentence: str) -> list[int]:
         if letter != "." and letter != " ":
             huidig_woord += letter 
         else:
-            if len(huidig_woord)  
+            if len(huidig_woord) >  
 
 
 
