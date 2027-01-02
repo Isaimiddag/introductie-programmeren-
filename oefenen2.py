@@ -448,7 +448,7 @@ def unstable_measurements(values: list[int], n: int) -> list[object]:
         else:
             teller += 1
     return [lijst, teller]
-print(unstable_measurements([2, 9, 3, 5, 12, 4], -100))
+print(unstable_measurements([2, 9, 3, 5, 12, 4], 5))
             
 
 
