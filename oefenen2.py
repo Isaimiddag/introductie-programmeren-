@@ -417,7 +417,7 @@ print(almost_palindrome("abca"))
 def sign_changes(values: list[int]) -> list[int]:
     lijst = []
     for i in range(len(values)):
-        if values[i]
+        if values[i] > 0 and values
 
 
 
