@@ -413,6 +413,9 @@ def almost_palindrome(word: str) -> bool:
         return False
 print(almost_palindrome("abca"))
 
+# dag 11
+def sign_changes(values: list[int]) -> list[int]:
+    
 
 
 
