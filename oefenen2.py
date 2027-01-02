@@ -454,7 +454,6 @@ def longer_than_neighbours(sentence: str) -> list[int]:
     lijst = []
     huidig_woord = ""
     woord_index = 0
-
     links = 0
     midden = 0
     for letter in sentence:
