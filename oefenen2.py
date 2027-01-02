@@ -452,7 +452,9 @@ print(unstable_measurements([2, 9, 3, 5, 12, 4], 5))
             
 def longer_than_neighbours(sentence: str) -> list[int]:
     lijst = []
-    hui
+    huidig_woord = ""
+    woord_index = 0
+    for 
 
 
 
