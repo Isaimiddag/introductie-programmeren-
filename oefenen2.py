@@ -397,7 +397,7 @@ print(two_capital_positions("HAllo ik Ben IsaI."))
 def sandwich_positions(text: str) -> list[int]:
     lijst = []
     for i in range(len(text)):
-        if text[0] == 
+        if text[i][0] == 
             
   
 
