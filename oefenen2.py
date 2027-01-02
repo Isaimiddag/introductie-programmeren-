@@ -407,10 +407,10 @@ def almost_palindrome(word: str) -> bool:
     for i in range(len(word) // 2):
         if word[i] != word[len(word)-1-i]:
             teller += 1
-        if teller == 1:
-            return True 
-        else:
-            return False
+    if teller == 1:
+        return True 
+    else:
+        return False
 print(almost_palindrome("abca"))
 
 
