@@ -400,7 +400,7 @@ def sandwich_positions(text: str) -> list[int]:
         if text[i] == text[i+3] and text[i + 1] == text[i + 2] and text[i] != text[i + 1]:
             lijst.append(i)
     return lijst
-print(sandwich_positions("abbaccabba"))
+print(sandwich_positions("aaaa"))
             
   
 
