@@ -455,7 +455,10 @@ def longer_than_neighbours(sentence: str) -> list[int]:
     huidig_woord = ""
     woord_index = 0
     for letter in sentence:
-        if letter != "." and letter != 
+        if letter != "." and letter != " ":
+            huidig_woord += letter 
+        else:
+            
 
 
 
