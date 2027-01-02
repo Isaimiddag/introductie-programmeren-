@@ -398,7 +398,10 @@ def sandwich_positions(text: str) -> list[int]:
     lijst = []
     for i in range(len(text) -3):
         if text[i] == text[i+3] and text[i + 1] == text[i + 2]
-        and text[i] != text[i + 1]
+        and text[i] != text[i + 1]:
+            lijst.append(i)
+    return lijst
+print(sandwich_positions())
             
   
 
