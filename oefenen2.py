@@ -428,7 +428,7 @@ print(sign_changes([4, -2, -7, 3, 0, -5, 8]))
 def isolated_parity(values: list[int]) -> list[int]:
     lijst = []
     for i in range(len(values)):
-        if values[i] % 2 == 0 and values[i-1] 
+        if values[i] % 2 == 0 and values[i-1] % 2 != 0 and 
 
 
 
