@@ -415,7 +415,8 @@ print(almost_palindrome("abca"))
 
 # dag 11
 def sign_changes(values: list[int]) -> list[int]:
-    
+    lijst = []
+    for i in range(len(values))
 
 
 
