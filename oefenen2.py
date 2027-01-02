@@ -447,7 +447,7 @@ def unstable_measurements(values: list[int], n: int) -> list[object]:
             lijst.append(i)
         else:
             teller += 1
-    return [lijst
+    return [lijst, teller]
         
             
 
