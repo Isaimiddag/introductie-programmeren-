@@ -439,8 +439,7 @@ def isolated_parity(values: list[int]) -> list[int]:
     return lijst 
 print(isolated_parity([2, 5, 8, 10, 3, 6]))
 
-def unstable_measurements(values: list[int],
-                          n: int) -> list[object]:
+def unstable_measurements(values: list[int], n: int) -> list[object]:
 
 
 
