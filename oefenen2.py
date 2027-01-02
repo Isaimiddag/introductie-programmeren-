@@ -442,7 +442,7 @@ print(isolated_parity([2, 5, 8, 10, 3, 6]))
 def unstable_measurements(values: list[int], n: int) -> list[object]:
     lijst = []
     for i in range(len(values)):
-        if values[i] - 
+        if values[i] - values[]
 
 
 
