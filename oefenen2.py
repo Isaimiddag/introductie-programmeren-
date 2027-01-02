@@ -451,7 +451,8 @@ def unstable_measurements(values: list[int], n: int) -> list[object]:
 print(unstable_measurements([2, 9, 3, 5, 12, 4], 5))
             
 def longer_than_neighbours(sentence: str) -> list[int]:
-    
+    lijst = []
+    for sentence
 
 
 
