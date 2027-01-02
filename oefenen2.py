@@ -404,7 +404,7 @@ print(sandwich_positions("aaaa"))
             
 def almost_palindrome(word: str) -> bool:
     for i in range(len(word)):
-        if word[0] != 
+        if word[0] != word[-1]
 
 
 
