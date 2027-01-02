@@ -411,7 +411,7 @@ def almost_palindrome(word: str) -> bool:
             return True 
         else:
             return False
-
+print(almost_palindrome("))
 
 
 
