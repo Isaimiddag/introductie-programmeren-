@@ -402,7 +402,7 @@ def sandwich_positions(text: str) -> list[int]:
     return lijst
 print(sandwich_positions("aaaa"))
             
-def 
+ 
 
 
 
