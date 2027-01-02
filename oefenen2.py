@@ -418,7 +418,7 @@ def sign_changes(values: list[int]) -> list[int]:
     lijst = []
     for i in range(len(values)-1):
         if values[i] > 0 and values[i+1] < 0 or values[i] < 0 and values[i+1] > 0:
-            lijst.append(i)
+            lijst.append(i+1)
         
             
     return lijst 
