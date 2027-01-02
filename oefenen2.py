@@ -403,9 +403,8 @@ def sandwich_positions(text: str) -> list[int]:
 print(sandwich_positions("aaaa"))
             
 def almost_palindrome(word: str) -> bool:
-    for i in range(len(word)):
-        if word[0] != word[-1]
-
+    for i in range(len(word) // 2):
+        if word[i] != word[len(word)-1-i]:
 
 
 
