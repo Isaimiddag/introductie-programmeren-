@@ -401,7 +401,7 @@ def sandwich_positions(text: str) -> list[int]:
         and text[i] != text[i + 1]:
             lijst.append(i)
     return lijst
-print(sandwich_positions())
+print(sandwich_positions("abbaccabba"))
             
   
 
