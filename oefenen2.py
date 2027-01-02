@@ -434,7 +434,7 @@ def isolated_parity(values: list[int]) -> list[int]:
             lijst.append(i)
         elif values[i] % 2 != 0 and values[i-1] % 2 == 0 and values[i+1] % 2 == 0:
             lijst.append(i)
-    if values[-1] % 2 == 0 and values[-2] 
+    if values[-1] % 2 == 0 and values[-2] % != 0
     return lijst 
 print(isolated_parity([2, 5, 8, 10, 3, 6]))
 
